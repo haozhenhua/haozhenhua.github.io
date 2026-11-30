@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "notes": "每期早报写入一条 snapshot，供后一期计算涨跌。同一序列只与同源、同口径的上一期读数比较，不要跨接口混算。黄金与市场化参考汇率的接口通常不提供涨跌，必须以本档案的相邻快照计算，并在变化栏标明「较上一期早报」及上一期采集时间。人民币中间价和 A 股若来源已给出官方涨跌（上一发布日中间价、昨收），变化栏以官方口径为主，同时仍要把本期读数写入档案。若写稿时当日官方中间价或 A 股收盘尚未公布，快照必须写入最近一次已公布的官方读数（上一发布日中间价、最近一个交易日收盘价），并在 note 或 session 中标明，不要把尚未公布写成缺数字。",
   "series": {
     "xau_usd": {
@@ -1295,6 +1295,91 @@
           "low": 10075.83,
           "session": "weekday_preopen_last_close",
           "note": "今天是星期一，写稿时尚未开盘，本期采用 11 月 27 日（星期五）收盘价。新浪财经交叉核对一致。东方财富返回 502。"
+        }
+      }
+    },
+    {
+      "brief_date": "2026-12-01",
+      "permalink": "/2026/12/01/daily-brief/",
+      "collected_at": "2026-12-01 07:50:00 Asia/Shanghai (UTC+8)",
+      "quotes": {
+        "xau_usd": {
+          "value": 3655.870117,
+          "display": "3,655.87",
+          "as_of": "2026-11-30T23:32:31Z",
+          "as_of_shanghai": "2026-12-01 07:32:31 Asia/Shanghai (UTC+8)",
+          "source": "Gold-API",
+          "url": "https://api.gold-api.com/price/XAU",
+          "change_from_previous_brief": {
+            "previous_brief_date": "2026-11-30",
+            "previous_value": 3717.199951,
+            "previous_as_of_shanghai": "2026-11-30 07:32:59 Asia/Shanghai (UTC+8)",
+            "delta": -61.32983400000012,
+            "change_pct": -1.6498933285388964
+          }
+        },
+        "usd_cny_cfets_mid": {
+          "value": 6.708,
+          "display": "6.7080",
+          "date": "2026-11-30",
+          "as_of_shanghai": "2026-12-01 07:32:40 Asia/Shanghai (UTC+8)",
+          "source": "CFETS / ChinaMoney CCPR",
+          "url": "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=&endDate=&currency=USD/CNY&pageNum=1&pageSize=5",
+          "official_previous": {
+            "date": "2026-11-27",
+            "value": 6.7075,
+            "delta": 0.0005
+          },
+          "note": "今天是星期二，写稿时当日中间价尚未公布，本条为 11 月 30 日已公布的官方中间价。"
+        },
+        "usd_cny_midmarket": {
+          "value": 6.663913,
+          "display": "6.663913",
+          "as_of": "2026-11-30T00:02:32Z",
+          "as_of_shanghai": "2026-11-30 08:02:32 Asia/Shanghai (UTC+8)",
+          "source": "ExchangeRate-API",
+          "url": "https://open.er-api.com/v6/latest/USD",
+          "time_last_update_utc": "Mon, 30 Nov 2026 00:02:32 +0000",
+          "note": "接口日更为 11 月 30 日；time_next_update_utc 为 Tue, 01 Dec 2026 00:35:42 +0000，采集时尚未到达。",
+          "change_from_previous_brief": {
+            "previous_brief_date": "2026-11-30",
+            "previous_value": 6.674992,
+            "previous_as_of_shanghai": "2026-11-29 08:02:31 Asia/Shanghai (UTC+8)",
+            "delta": -0.011078999999999617,
+            "change_pct": -0.16597772701449856
+          }
+        },
+        "sse_000001": {
+          "value": 3674.49,
+          "display": "3674.49",
+          "as_of_shanghai": "2026-12-01 07:32:40 Asia/Shanghai (UTC+8)",
+          "quote_timestamp": "20261130161427",
+          "source": "Eastmoney, cross-checked with Tencent Finance and Sina Finance",
+          "url": "https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&invt=2&secids=1.000001,0.399001&fields=f2,f3,f4,f12,f14,f15,f16,f17,f18",
+          "previous_close": 3606.49,
+          "change": 68,
+          "change_pct": 1.89,
+          "open": 3600.54,
+          "high": 3674.49,
+          "low": 3592.51,
+          "session": "weekday_preopen_last_close",
+          "note": "今天是星期二，写稿时尚未开盘，本期采用 11 月 30 日（星期一）收盘价。东方财富、腾讯财经与新浪财经价格一致。"
+        },
+        "szse_399001": {
+          "value": 11153.74,
+          "display": "11153.74",
+          "as_of_shanghai": "2026-12-01 07:32:40 Asia/Shanghai (UTC+8)",
+          "quote_timestamp": "20261130161403",
+          "source": "Eastmoney, cross-checked with Tencent Finance and Sina Finance",
+          "url": "https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&invt=2&secids=1.000001,0.399001&fields=f2,f3,f4,f12,f14,f15,f16,f17,f18",
+          "previous_close": 10814.02,
+          "change": 339.72,
+          "change_pct": 3.14,
+          "open": 10853.29,
+          "high": 11178.3,
+          "low": 10708.01,
+          "session": "weekday_preopen_last_close",
+          "note": "今天是星期二，写稿时尚未开盘，本期采用 11 月 30 日（星期一）收盘价。三家接口交叉核对一致。"
         }
       }
     }
