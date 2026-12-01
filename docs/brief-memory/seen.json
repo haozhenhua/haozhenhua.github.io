@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
-  "source_brief": "/2026/12/01/daily-brief/",
+  "updated": "2026-12-02",
+  "source_brief": "/2026/12/02/daily-brief/",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -72,7 +72,7 @@
       "title": "英伟达董事会宣布黄仁勋立即复任总裁、CEO 和董事",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo",
       "first_brief": "2026-11-16",
-      "last_brief": "2026-11-25",
+      "last_brief": "2026-12-02",
       "status": "update",
       "urls": [
         "https://www.theguardian.com/technology/2026/nov/16/megaspeed-company-breaks-slience-nvidia-jensen-huang-alice-huang",
@@ -93,9 +93,13 @@
         "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo",
         "https://www.nytimes.com/2026/11/24/world/nvidia-trump-stocks-china-books.html",
         "https://www.nytimes.com/2026/11/24/business/stocks-sp500-huang-nvidia.html",
-        "https://www.nytimes.com/2026/11/24/world/asia/jensen-huang-nvidia-china.html"
+        "https://www.nytimes.com/2026/11/24/world/asia/jensen-huang-nvidia-china.html",
+        "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+        "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/simp",
+        "https://x.com/VOAChinese/status/2127751948745200120",
+        "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E7%A9%BF%E8%A5%BF%E8%A3%85%E6%89%93%E9%A2%86%E5%B8%A6%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A"
       ],
-      "note": "2026-11-25 续报：司法部长 Todd Blanche 回避是否调查黄仁勋的提问；BBC 称股价下跌 7%。独立董事调查与国会听证、Megaspeed 实体清单此前已写。"
+      "note": "2026-12-02 续报：12 月 1 日出席众议院两个委员会闭门质询，会前书面说明称不认为向黄乐提供敏感信息、不认为对方是间谍；计划 12 月 3 日出席参议院银行委员会公开听证。复任与调查传闻此前已写。"
     },
     {
       "id": "story:iran-bahrain-attacks",
@@ -10283,11 +10287,15 @@
         "https://efe.com/english/latest-news/2026-11-29/spanish-conservatives-far-right-win-absolute-majority-in-snap-election/",
         "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
         "https://www.bbc.co.uk/news/articles/c9kgmz28x484o",
-        "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
+        "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+        "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo",
+        "https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/simp",
+        "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html"
       ],
       "first_brief": "2026-11-28",
-      "last_brief": "2026-12-01",
-      "status": "update"
+      "last_brief": "2026-12-02",
+      "status": "update",
+      "note": "2026-12-02 续报：费霍称要组建稳定政府、不惜一切抓住权力；PP 称已有多数所需席位的 72%，仍需与 Vox 谈判。计票与桑切斯辞职已于前两期写过。"
     },
     {
       "id": "story:canada-supreme-court-quebec-bill-21",
@@ -10956,12 +10964,15 @@
       "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
       "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
       "first_brief": "2026-11-29",
-      "last_brief": "2026-11-30",
+      "last_brief": "2026-12-02",
       "status": "update",
       "urls": [
         "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
-        "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
-      ]
+        "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+        "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+        "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html"
+      ],
+      "note": "2026-12-02 续报：纽约时报 RSS 称艾森科特已与反对内塔尼亚胡的政党谈妥联合协议，投票和交接可能在数日内到来。正文页 403，只按标题与摘要记录。此前谈判未完成已写过。"
     },
     {
       "id": "news:https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
@@ -12184,14 +12195,17 @@
     {
       "id": "story:kim-jong-un-china-visit-2026-12",
       "type": "story",
-      "title": "Kim Jong Un to visit China, says state media",
+      "title": "China's Xi Jinping vows firm support to Kim Jong Un on first day of state visit",
       "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
       "urls": [
-        "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
+        "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+        "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/simp",
+        "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html"
       ],
       "first_brief": "2026-12-01",
-      "last_brief": "2026-12-01",
-      "status": "covered"
+      "last_brief": "2026-12-02",
+      "status": "update",
+      "note": "2026-12-02 续报：国事访问首日会谈，习近平称坚定支持不会改变；欢迎仪式在人民大会堂举行。出发行程已于 12 月 1 日写过。"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
@@ -12750,6 +12764,580 @@
       "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
       "first_brief": "2026-12-01",
       "last_brief": "2026-12-01",
+      "status": "covered"
+    },
+    {
+      "id": "story:warren-buffett-death-2026-12",
+      "type": "story",
+      "title": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50722372",
+        "https://x.com/i/trending/2127905855760749037",
+        "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96"
+      ]
+    },
+    {
+      "id": "news:https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "type": "news",
+      "title": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50722372",
+      "type": "hn",
+      "title": "Warren Buffett has Died",
+      "url": "https://news.ycombinator.com/item?id=50722372",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:巴菲特去世",
+      "type": "weibo",
+      "title": "巴菲特去世",
+      "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "story:michael-caine-death-2026-12",
+      "type": "story",
+      "title": "Michael Caine Dead: Oscar-Winning Actor Of 'Hannah And Her Sisters', 'Alfie' Was 93.",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50717648"
+      ]
+    },
+    {
+      "id": "news:https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "type": "news",
+      "title": "Michael Caine Dead: Oscar-Winning Actor Of 'Hannah And Her Sisters', 'Alfie' Was 93.",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50717648",
+      "type": "hn",
+      "title": "Michael Caine has died",
+      "url": "https://news.ycombinator.com/item?id=50717648",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+      "type": "news",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmn907005893o",
+      "type": "news",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html"
+      ]
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+      "type": "news",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html"
+      ]
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o",
+      "type": "news",
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmn50lx161g2o",
+      "type": "news",
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50718402",
+      "type": "hn",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://news.ycombinator.com/item?id=50718402",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://www.aboutamazon.com/amazon-ergo"
+      ]
+    },
+    {
+      "id": "news:https://www.aboutamazon.com/amazon-ergo",
+      "type": "news",
+      "title": "Introducing Amazon Ergo",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50716305",
+      "type": "hn",
+      "title": "Cryptopocalypse",
+      "url": "https://news.ycombinator.com/item?id=50716305",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://www.argmin.net/p/cryptopocalypse"
+      ]
+    },
+    {
+      "id": "hn:50717444",
+      "type": "hn",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://news.ycombinator.com/item?id=50717444",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://astral.sh/blog/ty-1.0"
+      ]
+    },
+    {
+      "id": "hn:50717029",
+      "type": "hn",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://news.ycombinator.com/item?id=50717029",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+      ]
+    },
+    {
+      "id": "hn:50698717",
+      "type": "hn",
+      "title": "Advent of Code 2026",
+      "url": "https://news.ycombinator.com/item?id=50698717",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://adventofcode.com/"
+      ]
+    },
+    {
+      "id": "hn:50713342",
+      "type": "hn",
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://news.ycombinator.com/item?id=50713342",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://adam.ci/train/goals-do-not-work/"
+      ]
+    },
+    {
+      "id": "hn:50715275",
+      "type": "hn",
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://news.ycombinator.com/item?id=50715275",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://hugo0.com/micromorts"
+      ]
+    },
+    {
+      "id": "hn:50719485",
+      "type": "hn",
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://news.ycombinator.com/item?id=50719485",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+      ]
+    },
+    {
+      "id": "hn:50717614",
+      "type": "hn",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://news.ycombinator.com/item?id=50717614",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+      ]
+    },
+    {
+      "id": "hn:50720975",
+      "type": "hn",
+      "title": "GTA 6 and the weaponization of copyright",
+      "url": "https://news.ycombinator.com/item?id=50720975",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/"
+      ]
+    },
+    {
+      "id": "hn:50710127",
+      "type": "hn",
+      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "url": "https://news.ycombinator.com/item?id=50710127",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50681678",
+      "type": "hn",
+      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "url": "https://news.ycombinator.com/item?id=50681678",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50720734",
+      "type": "hn",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://news.ycombinator.com/item?id=50720734",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50715208",
+      "type": "hn",
+      "title": "The invention of the supermarket",
+      "url": "https://news.ycombinator.com/item?id=50715208",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50720630",
+      "type": "hn",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://news.ycombinator.com/item?id=50720630",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50720969",
+      "type": "hn",
+      "title": "Unnatural Maths",
+      "url": "https://news.ycombinator.com/item?id=50720969",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50721097",
+      "type": "hn",
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "url": "https://news.ycombinator.com/item?id=50721097",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50721160",
+      "type": "hn",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://news.ycombinator.com/item?id=50721160",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50687515",
+      "type": "hn",
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://news.ycombinator.com/item?id=50687515",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50713737",
+      "type": "hn",
+      "title": "Baggins End",
+      "url": "https://news.ycombinator.com/item?id=50713737",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50611496",
+      "type": "hn",
+      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
+      "url": "https://news.ycombinator.com/item?id=50611496",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "yt:69lmLakvDdE",
+      "type": "youtube",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "yt:5SLCzk56hb8",
+      "type": "youtube",
+      "title": "Why AI Could Help Players Build the Next Minecraft?",
+      "url": "https://www.youtube.com/watch?v=5SLCzk56hb8",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "yt:RxhG9QCs7bI",
+      "type": "youtube",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261201_4837706.shtml",
+      "type": "news",
+      "district": "haidian",
+      "title": "区委召开北部片区街镇工作座谈会议",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261201_4837706.shtml",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202611/t20261130_4837427.shtml",
+      "type": "news",
+      "district": "haidian",
+      "title": "区委召开西部片区街镇工作座谈会议",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202611/t20261130_4837427.shtml",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202611/t20261130_4837434.shtml",
+      "type": "news",
+      "district": "haidian",
+      "title": "2026中关村两院科技创新和产业创新融合发展论坛举办",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202611/t20261130_4837434.shtml",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202611/t20261130_4837431.shtml",
+      "type": "news",
+      "district": "haidian",
+      "title": "北京市学习贯彻党的二十届五中全会精神宣讲团海淀区报告会举行",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202611/t20261130_4837431.shtml",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202611/t20261130_4837430.shtml",
+      "type": "news",
+      "district": "haidian",
+      "title": "区委理论学习中心组召开学习（扩大）会议",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202611/t20261130_4837430.shtml",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261201_4837845.shtml",
+      "type": "news",
+      "district": "haidian",
+      "title": "征地公告-京（海）政地征〔2026〕21-1号-海淀区安阳西路（西六环-北清路）道路工程项目(北安河村)",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261201_4837845.shtml",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered",
+      "urls": [
+        "https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261201_4837844.shtml",
+        "https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261201_4837847.shtml",
+        "https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261201_4837846.shtml"
+      ]
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026120116313082488/index.html",
+      "type": "news",
+      "district": "changping",
+      "title": "未来科学城党工委2026年第四次全体（扩大）会议召开",
+      "url": "https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026120116313082488/index.html",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120109254463368/index.html",
+      "type": "news",
+      "district": "changping",
+      "title": "北七家镇冠华苑西区社区 用心织密冬日民生保障网",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120109254463368/index.html",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120115045829255/index.html",
+      "type": "news",
+      "district": "changping",
+      "title": "天通苑南街道「小苹果」亲子小屋公益课堂开课啦",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120115045829255/index.html",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026113014035969833/index.html",
+      "type": "news",
+      "district": "changping",
+      "title": "2026「创新链接」系列活动AI赋能生物医用材料与产业落地国际研讨会举办",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026113014035969833/index.html",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026113013563353512/index.html",
+      "type": "news",
+      "district": "changping",
+      "title": "昌平新材料领域成果转化沙龙举办 助力新材料科研成果落地生根",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026113013563353512/index.html",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026120115130581459/index.html",
+      "type": "news",
+      "district": "changping",
+      "title": "区城管委召开「以租代建」模式推广会",
+      "url": "https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026120115130581459/index.html",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#朱德同志的一生是光辉战斗的一生#",
+      "type": "weibo",
+      "title": "#朱德同志的一生是光辉战斗的一生#",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9C%B1%E5%BE%B7%E5%90%8C%E5%BF%97%E7%9A%84%E4%B8%80%E7%94%9F%E6%98%AF%E5%85%89%E8%BE%89%E6%88%98%E6%96%97%E7%9A%84%E4%B8%80%E7%94%9F%23",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:DeepSeek开源昇腾推理代码",
+      "type": "weibo",
+      "title": "DeepSeek开源昇腾推理代码",
+      "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%BC%80%E6%BA%90%E6%98%87%E8%85%BE%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:半导体设备千亿订单待国产核心零部件",
+      "type": "weibo",
+      "title": "半导体设备千亿订单待国产核心零部件",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%AE%BE%E5%A4%87%E5%8D%83%E4%BA%BF%E8%AE%A2%E5%8D%95%E5%BE%85%E5%9B%BD%E4%BA%A7%E6%A0%B8%E5%BF%83%E9%9B%B6%E9%83%A8%E4%BB%B6",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:日本推人事件致3.8万人受影响",
+      "type": "weibo",
+      "title": "日本推人事件致3.8万人受影响",
+      "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E6%8E%A8%E4%BA%BA%E4%BA%8B%E4%BB%B6%E8%87%B43.8%E4%B8%87%E4%BA%BA%E5%8F%97%E5%BD%B1%E5%93%8D",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:Anthropic到底给了唐飞虎多大筹码",
+      "type": "weibo",
+      "title": "Anthropic到底给了唐飞虎多大筹码",
+      "url": "https://s.weibo.com/weibo?q=Anthropic%E5%88%B0%E5%BA%95%E7%BB%99%E4%BA%86%E5%94%90%E9%A3%9E%E8%99%8E%E5%A4%9A%E5%A4%A7%E7%AD%B9%E7%A0%81",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2127905855760749037",
+      "type": "x",
+      "title": "X news summary: Warren Buffett Dies at 96, Ending an Investing Era",
+      "url": "https://x.com/i/trending/2127905855760749037",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2127200850527539638",
+      "type": "x",
+      "title": "X news summary: Amazon Releases Ergo, Top U.S. Open AI Model for Coding",
+      "url": "https://x.com/i/trending/2127200850527539638",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "x:status:2127751948745200120",
+      "type": "x",
+      "title": "VOA Chinese on Jensen Huang closed-door congressional questioning",
+      "url": "https://x.com/VOAChinese/status/2127751948745200120",
+      "first_brief": "2026-12-02",
+      "last_brief": "2026-12-02",
       "status": "covered"
     }
   ]
