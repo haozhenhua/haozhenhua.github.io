@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
-  "source_brief": "/2026/12/02/daily-brief/",
+  "updated": "2026-12-03",
+  "source_brief": "/2026/12/03/daily-brief/",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -10892,11 +10892,12 @@
       "urls": [
         "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad",
         "https://www.bbc.com/zhongwen/articles/ck0jxz70e4z5o/trad",
-        "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html"
+        "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+        "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/simp"
       ],
       "first_brief": "2026-11-29",
-      "last_brief": "2026-11-29",
-      "status": "covered"
+      "last_brief": "2026-12-03",
+      "status": "update"
     },
     {
       "id": "story:itlos-rejects-argentina-falklands-oil",
@@ -12200,10 +12201,12 @@
       "urls": [
         "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
         "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/simp",
-        "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html"
+        "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+        "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo",
+        "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad"
       ],
       "first_brief": "2026-12-01",
-      "last_brief": "2026-12-02",
+      "last_brief": "2026-12-03",
       "status": "update",
       "note": "2026-12-02 续报：国事访问首日会谈，习近平称坚定支持不会改变；欢迎仪式在人民大会堂举行。出发行程已于 12 月 1 日写过。"
     },
@@ -12876,8 +12879,12 @@
       "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
       "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o",
       "first_brief": "2026-12-02",
-      "last_brief": "2026-12-02",
-      "status": "covered"
+      "last_brief": "2026-12-03",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/videos/cqy80jm9497go",
+        "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cmn50lx161g2o",
@@ -13338,6 +13345,960 @@
       "url": "https://x.com/VOAChinese/status/2127751948745200120",
       "first_brief": "2026-12-02",
       "last_brief": "2026-12-02",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261202_4837910.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261202_4837910.shtml",
+      "title": "2026第二届“人工智能+”产业生态大会举行",
+      "urls": [
+        "https://zyk.bjhd.gov.cn/ywdt/hdyw/202612/t20261202_4837917.shtml"
+      ],
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261201_4837844.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261201_4837844.shtml",
+      "title": "征地公告-京（海）政地征〔2026〕21-2号-海淀区安阳西路（西六环-北清路）道路工程项目(周家巷村)",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261201_4837847.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261201_4837847.shtml",
+      "title": "征地公告-京（海）政地征〔2026〕22号-海淀区HD00-0205街区0116地块市政综合服务站项目",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261201_4837846.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261201_4837846.shtml",
+      "title": "征地公告-京（海）政地征〔2026〕23号-海淀区HD00-0205街区0084地块市政综合服务站项目",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120119094210420/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120119094210420/index.html",
+      "title": "京蒙协作结硕果 昌太同心谱新篇",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120110530286075/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120110530286075/index.html",
+      "title": "中德生命健康产业跨境合作（昌平）交流会成功举办",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120119055036422/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120119055036422/index.html",
+      "title": "区政府与区总工会联席会议暨推进产业工人队伍建设改革协调小组工作会召开",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120110514716933/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120110514716933/index.html",
+      "title": "高雅艺术唱响科创之城 国家大剧院百场公益演出走进未来科学城",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120115353596344/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120115353596344/index.html",
+      "title": "老城街道空间美学指引研究启动 续写魅力永安新章",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "urls": [
+        "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
+      ],
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "story:kyiv-strikes-german-embassy-2026-12-02",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
+      "title": "Russian strikes kill at least 25 across Ukraine; German embassy in Kyiv damaged",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c3174x15x75wo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "story:us-scotus-ar15-assault-weapon-bans-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo",
+      "title": "US Supreme Court hears arguments on state bans of AR-15-style rifles",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/simp",
+      "title": "美国国防部称中国测试新型太空武器，可击中卫星",
+      "urls": [
+        "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad"
+      ],
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "story:us-says-china-tested-kinetic-space-weapon-2026-10",
+      "type": "story",
+      "url": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/simp",
+      "title": "Pentagon says China tested a space weapon system; Reuters cites anonymous kinetic-weapon account",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c6y80j3yexgyo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo",
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo",
+      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+      "title": "Spanish Police Ask to Investigate Pedro Sánchez",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+      "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.xinhuanet.com/politics/20261202/3cc2039f69094d109a09d5421f47b418/c.html",
+      "type": "news",
+      "url": "https://www.news.cn/politics/20261202/3cc2039f69094d109a09d5421f47b418/c.html",
+      "title": "十四届全国人大社会建设委员会副主任委员沈晓明接受审查调查",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "story:shen-xiaoming-ccd-investigation-2026-12-02",
+      "type": "story",
+      "url": "https://www.news.cn/politics/20261202/3cc2039f69094d109a09d5421f47b418/c.html",
+      "title": "沈晓明涉嫌严重违纪违法，接受中央纪委国家监委审查调查",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkauhky9293431.shtml",
+      "type": "news",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkauhky9293431.shtml",
+      "title": "两办发文将探索延长义务教育年限",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "story:china-explore-extending-compulsory-education-2026-12",
+      "type": "story",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkauhky9293431.shtml",
+      "title": "中办国办印发基础教育高质量发展意见，提出探索延长义务教育年限",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkauacf0845252.shtml",
+      "type": "news",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkauacf0845252.shtml",
+      "title": "华为授予超6万名员工“鸿蒙生态团队”集体大功，工资升一等",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "story:huawei-harmonyos-collective-award-pay-grade-2026-12-02",
+      "type": "story",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkauacf0845252.shtml",
+      "title": "华为鸿蒙生态团队集体大功：约6.2万名员工工资升一等",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50730738",
+      "type": "hn",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50734452",
+      "type": "hn",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "title": "What to Make of the NSA Advisory",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50736464",
+      "type": "hn",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50735572",
+      "type": "hn",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50732864",
+      "type": "hn",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "title": "The end of freelance web development",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50730556",
+      "type": "hn",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50729675",
+      "type": "hn",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50731512",
+      "type": "hn",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50733215",
+      "type": "hn",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "title": "AI adoption is an org design problem",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50731215",
+      "type": "hn",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50734745",
+      "type": "hn",
+      "url": "https://www.openssh.org/pq.html",
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50716606",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50716605",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50716605",
+      "title": "Ask HN: Who wants to be hired? (December 2026)",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50733552",
+      "type": "hn",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50733624",
+      "type": "hn",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "title": "Zig gets improved float parser/formatter",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50732761",
+      "type": "hn",
+      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "title": "Subminute CI",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50733083",
+      "type": "hn",
+      "url": "https://github.com/laravel/go",
+      "title": "Laravel Go",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50733838",
+      "type": "hn",
+      "url": "https://github.com/finiteloop/truss",
+      "title": "Truss: A programming language optimized for agent-written software",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50719276",
+      "type": "hn",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50733695",
+      "type": "hn",
+      "url": "https://jonchurch.com/npm-global-trend/",
+      "title": "NPM crossed 1T monthly downloads in September",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50733106",
+      "type": "hn",
+      "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+      "title": "Kagi Us-East4 Outage",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50730306",
+      "type": "hn",
+      "url": "https://pryzmera.com/",
+      "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50736019",
+      "type": "hn",
+      "url": "https://therightsmonster.org/",
+      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50735630",
+      "type": "hn",
+      "url": "https://lsrx.net/blog/the-uberization-of-software",
+      "title": "The Uberization of Software",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50735795",
+      "type": "hn",
+      "url": "https://guitarist.tools",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50701715",
+      "type": "hn",
+      "url": "https://go.dev/blog/ismmkeynote",
+      "title": "Getting to Go: The Journey of Go's Garbage Collector (2018)",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50703811",
+      "type": "hn",
+      "url": "https://www.atlasobscura.com/places/canard-digerateur-de-vaucanson-vaucansons-digesting-duck",
+      "title": "Canard Digérateur de Vaucanson (Vaucanson's Digesting Duck)",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50727977",
+      "type": "hn",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50726701",
+      "type": "hn",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Vera-Rubin-NVL72-Space-Computing-Platform-in-Partnership-With-SpaceX/default.aspx",
+      "type": "news",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Vera-Rubin-NVL72-Space-Computing-Platform-in-Partnership-With-SpaceX/default.aspx",
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "story:nvidia-spacex-space-datacenters-2026-12",
+      "type": "story",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "title": "Nvidia partners with SpaceX on space-based datacenters / Vera Rubin NVL72 space platform",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "story:nsa-immediate-pqc-transition-2026-12-02",
+      "type": "story",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "title": "NSA advises immediate transition to post-quantum cryptography for National Security Systems",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "yt:78uR65ljtUU",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
+      "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "yt:wFj0jbgSJmU",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=wFj0jbgSJmU",
+      "title": "How Ramp builds with AI",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "yt:f-D4266zN_U",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=f-D4266zN_U",
+      "title": "Mr. Amodei, tear down this wall",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#中朝交往史上具有特殊意义的年份#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#中朝交往史上具有特殊意义的年份#",
+      "title": "#中朝交往史上具有特殊意义的年份#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:华为6万员工工资升一等",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=华为6万员工工资升一等",
+      "title": "华为6万员工工资升一等",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:任正非 特朗普",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=任正非 特朗普",
+      "title": "任正非 特朗普",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#两办发文将探索延长义务教育年限#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#两办发文将探索延长义务教育年限#",
+      "title": "#两办发文将探索延长义务教育年限#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#沈晓明被查#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#沈晓明被查#",
+      "title": "#沈晓明被查#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:曝腾讯阿里字节转国产芯片",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=曝腾讯阿里字节转国产芯片",
+      "title": "曝腾讯阿里字节转国产芯片",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:黄仁勋被质询超10小时",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=黄仁勋被质询超10小时",
+      "title": "黄仁勋被质询超10小时",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#男子日本推人事件更多细节披露#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#男子日本推人事件更多细节披露#",
+      "title": "#男子日本推人事件更多细节披露#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#巴菲特去世给我们留下了什么#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#巴菲特去世给我们留下了什么#",
+      "title": "#巴菲特去世给我们留下了什么#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:巴菲特 A股",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=巴菲特 A股",
+      "title": "巴菲特 A股",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#段永平拍下巴菲特午餐时带上了黄峥#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#段永平拍下巴菲特午餐时带上了黄峥#",
+      "title": "#段永平拍下巴菲特午餐时带上了黄峥#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:深圳卫健委把性教育说明白了",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=深圳卫健委把性教育说明白了",
+      "title": "深圳卫健委把性教育说明白了",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#谢娜全平台删除争议AI图#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#谢娜全平台删除争议AI图#",
+      "title": "#谢娜全平台删除争议AI图#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#谢娜另一组图已标明AI生成#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#谢娜另一组图已标明AI生成#",
+      "title": "#谢娜另一组图已标明AI生成#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:张雪峰公司现状曝光",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=张雪峰公司现状曝光",
+      "title": "张雪峰公司现状曝光",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#巩俐张艺谋被指忘了初心#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#巩俐张艺谋被指忘了初心#",
+      "title": "#巩俐张艺谋被指忘了初心#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#吃席遇到的帅哥不是正缘#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#吃席遇到的帅哥不是正缘#",
+      "title": "#吃席遇到的帅哥不是正缘#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:无痕",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=无痕",
+      "title": "无痕",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:谁选郭士强当男篮主帅",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=谁选郭士强当男篮主帅",
+      "title": "谁选郭士强当男篮主帅",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#王一博新歌被指尺度大合理吗#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#王一博新歌被指尺度大合理吗#",
+      "title": "#王一博新歌被指尺度大合理吗#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:孙颖莎发球挑战30.28度失败",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=孙颖莎发球挑战30.28度失败",
+      "title": "孙颖莎发球挑战30.28度失败",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#杨超越直播唱歌掉在线人数#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#杨超越直播唱歌掉在线人数#",
+      "title": "#杨超越直播唱歌掉在线人数#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:郑渊洁为许飞发声",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=郑渊洁为许飞发声",
+      "title": "郑渊洁为许飞发声",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#郭晶晶名牌冠夫姓#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#郭晶晶名牌冠夫姓#",
+      "title": "#郭晶晶名牌冠夫姓#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:李靓蕾每月21万花哪了",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=李靓蕾每月21万花哪了",
+      "title": "李靓蕾每月21万花哪了",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:伊能静带恩利体验沈阳洗浴",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=伊能静带恩利体验沈阳洗浴",
+      "title": "伊能静带恩利体验沈阳洗浴",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:王曼昱单打发球回抛四次被罚",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=王曼昱单打发球回抛四次被罚",
+      "title": "王曼昱单打发球回抛四次被罚",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:杉杉来了重看像恐怖片",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=杉杉来了重看像恐怖片",
+      "title": "杉杉来了重看像恐怖片",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#苏醒自曝录前给许飞厉娜发微信#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#苏醒自曝录前给许飞厉娜发微信#",
+      "title": "#苏醒自曝录前给许飞厉娜发微信#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#赵本山潘长江打视频张嘴就是段子#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#赵本山潘长江打视频张嘴就是段子#",
+      "title": "#赵本山潘长江打视频张嘴就是段子#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#吴世勋在香港一直笑的原因#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#吴世勋在香港一直笑的原因#",
+      "title": "#吴世勋在香港一直笑的原因#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:网友担心杨毅被封杀",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=网友担心杨毅被封杀",
+      "title": "网友担心杨毅被封杀",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#杨毅说咱们确实就这水平#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#杨毅说咱们确实就这水平#",
+      "title": "#杨毅说咱们确实就这水平#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:阿森纳2比2曼城",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=阿森纳2比2曼城",
+      "title": "阿森纳2比2曼城",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#王仕鹏谈中国男篮处于低谷期#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#王仕鹏谈中国男篮处于低谷期#",
+      "title": "#王仕鹏谈中国男篮处于低谷期#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:北电老师对杨幂的评价",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=北电老师对杨幂的评价",
+      "title": "北电老师对杨幂的评价",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#曝后会友期回门宴变动#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#曝后会友期回门宴变动#",
+      "title": "#曝后会友期回门宴变动#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#刘涛杨紫私下聊养生#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#刘涛杨紫私下聊养生#",
+      "title": "#刘涛杨紫私下聊养生#",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2127763890771755264",
+      "type": "x",
+      "url": "https://x.com/i/trending/2127763890771755264",
+      "title": "X news summary: NSA Urges Immediate Shift to Post-Quantum Cryptography After AI Discoveries",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2128155080939475224",
+      "type": "x",
+      "url": "https://x.com/i/trending/2128155080939475224",
+      "title": "X news summary: Terence Tao Warns Congress on AI Outpacing Math Understanding",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:Spotify",
+      "type": "x",
+      "url": "https://x.com/search?q=Spotify",
+      "title": "Spotify (worldwide and US trend)",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:AR-15",
+      "type": "x",
+      "url": "https://x.com/search?q=AR-15",
+      "title": "AR-15 / SCOTUS / Second Amendment US trends",
+      "first_brief": "2026-12-03",
+      "last_brief": "2026-12-03",
       "status": "covered"
     }
   ]
