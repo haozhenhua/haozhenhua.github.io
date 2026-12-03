@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
-  "source_brief": "/2026/12/03/daily-brief/",
+  "updated": "2026-12-04",
+  "source_brief": "/2026/12/04/daily-brief/",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -72,7 +72,7 @@
       "title": "英伟达董事会宣布黄仁勋立即复任总裁、CEO 和董事",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo",
       "first_brief": "2026-11-16",
-      "last_brief": "2026-12-02",
+      "last_brief": "2026-12-04",
       "status": "update",
       "urls": [
         "https://www.theguardian.com/technology/2026/nov/16/megaspeed-company-breaks-slience-nvidia-jensen-huang-alice-huang",
@@ -97,7 +97,8 @@
         "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
         "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/simp",
         "https://x.com/VOAChinese/status/2127751948745200120",
-        "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E7%A9%BF%E8%A5%BF%E8%A3%85%E6%89%93%E9%A2%86%E5%B8%A6%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A"
+        "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E7%A9%BF%E8%A5%BF%E8%A3%85%E6%89%93%E9%A2%86%E5%B8%A6%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A",
+        "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
       ],
       "note": "2026-12-02 续报：12 月 1 日出席众议院两个委员会闭门质询，会前书面说明称不认为向黄乐提供敏感信息、不认为对方是间谍；计划 12 月 3 日出席参议院银行委员会公开听证。复任与调查传闻此前已写。"
     },
@@ -12206,7 +12207,7 @@
         "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad"
       ],
       "first_brief": "2026-12-01",
-      "last_brief": "2026-12-03",
+      "last_brief": "2026-12-04",
       "status": "update",
       "note": "2026-12-02 续报：国事访问首日会谈，习近平称坚定支持不会改变；欢迎仪式在人民大会堂举行。出发行程已于 12 月 1 日写过。"
     },
@@ -12846,8 +12847,11 @@
       "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
       "first_brief": "2026-12-02",
-      "last_brief": "2026-12-02",
-      "status": "covered"
+      "last_brief": "2026-12-04",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cmn907005893o",
@@ -13344,8 +13348,11 @@
       "title": "VOA Chinese on Jensen Huang closed-door congressional questioning",
       "url": "https://x.com/VOAChinese/status/2127751948745200120",
       "first_brief": "2026-12-02",
-      "last_brief": "2026-12-02",
-      "status": "covered"
+      "last_brief": "2026-12-04",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+      ]
     },
     {
       "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261202_4837910.shtml",
@@ -13446,11 +13453,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
       "urls": [
-        "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
+        "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+        "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
       ],
       "first_brief": "2026-12-03",
-      "last_brief": "2026-12-03",
-      "status": "covered"
+      "last_brief": "2026-12-04",
+      "status": "update"
     },
     {
       "id": "story:kyiv-strikes-german-embassy-2026-12-02",
@@ -13458,8 +13466,11 @@
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
       "title": "Russian strikes kill at least 25 across Ukraine; German embassy in Kyiv damaged",
       "first_brief": "2026-12-03",
-      "last_brief": "2026-12-03",
-      "status": "covered"
+      "last_brief": "2026-12-04",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o",
@@ -13893,8 +13904,11 @@
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "title": "NSA advises immediate transition to post-quantum cryptography for National Security Systems",
       "first_brief": "2026-12-03",
-      "last_brief": "2026-12-03",
-      "status": "covered"
+      "last_brief": "2026-12-04",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+      ]
     },
     {
       "id": "yt:78uR65ljtUU",
@@ -13947,8 +13961,8 @@
       "url": "https://s.weibo.com/weibo?q=任正非 特朗普",
       "title": "任正非 特朗普",
       "first_brief": "2026-12-03",
-      "last_brief": "2026-12-03",
-      "status": "covered"
+      "last_brief": "2026-12-04",
+      "status": "update"
     },
     {
       "id": "weibo:#两办发文将探索延长义务教育年限#",
@@ -13983,8 +13997,11 @@
       "url": "https://s.weibo.com/weibo?q=黄仁勋被质询超10小时",
       "title": "黄仁勋被质询超10小时",
       "first_brief": "2026-12-03",
-      "last_brief": "2026-12-03",
-      "status": "covered"
+      "last_brief": "2026-12-04",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+      ]
     },
     {
       "id": "weibo:#男子日本推人事件更多细节披露#",
@@ -14001,8 +14018,8 @@
       "url": "https://s.weibo.com/weibo?q=#巴菲特去世给我们留下了什么#",
       "title": "#巴菲特去世给我们留下了什么#",
       "first_brief": "2026-12-03",
-      "last_brief": "2026-12-03",
-      "status": "covered"
+      "last_brief": "2026-12-04",
+      "status": "update"
     },
     {
       "id": "weibo:巴菲特 A股",
@@ -14271,8 +14288,8 @@
       "url": "https://x.com/i/trending/2127763890771755264",
       "title": "X news summary: NSA Urges Immediate Shift to Post-Quantum Cryptography After AI Discoveries",
       "first_brief": "2026-12-03",
-      "last_brief": "2026-12-03",
-      "status": "covered"
+      "last_brief": "2026-12-04",
+      "status": "update"
     },
     {
       "id": "x:trending:2128155080939475224",
@@ -14299,6 +14316,920 @@
       "title": "AR-15 / SCOTUS / Second Amendment US trends",
       "first_brief": "2026-12-03",
       "last_brief": "2026-12-03",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261203_4838201.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261203_4838201.shtml",
+      "title": "中国共产党北京市海淀区第十四次代表大会隆重开幕",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "story:haidian-14th-party-congress-opening-2026-12",
+      "type": "story",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261203_4838201.shtml",
+      "title": "海淀区第十四次党代会开幕",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120221471618714/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120221471618714/index.html",
+      "title": "区委常委会召开会议，传达学习习近平总书记近期重要讲话精神，研究“十五五”规划纲要任务分工方案等有关事项",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120211071821876/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120211071821876/index.html",
+      "title": "区领导到中国移动通信集团终端有限公司、中国移动数智事业部（九天公司）走访座谈",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120219253019633/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120219253019633/index.html",
+      "title": "区领导与北京市药品监督管理局领导座谈交流",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120215135588238/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120215135588238/index.html",
+      "title": "文明交通 共启新程！昌平区开展122“全国交通安全日”主题活动",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "story:jensen-huang-senate-chip-smuggling-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+      "title": "Jensen Huang Senate hearing: chip smuggling admission",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "story:canada-carney-2030-climate-target-bill-c39-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
+      "title": "Carney says Canada will miss 2030 climate target; Bill C-39 advances",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "story:china-miit-human-robot-relationship-rules-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+      "title": "China MIIT draft rules on human-robot emotional companionship",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "story:syria-naval-chief-killed-saudi-exercise-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+      "title": "Syrian naval chief and officers killed in Saudi Arabia; conflicting accounts",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+      "title": "Winner of Venezuela's 2024 Presidential Vote, Edmundo González, Will Return Home",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ckx28y0zd5ero",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero",
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "story:gaza-dec-2026-floods-samir-alnajjar",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero",
+      "title": "Gaza flooding displaces thousands; five-year-old drowns",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c6d91e88kv40o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o",
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "story:india-modi-delimitation-parliament-expansion-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o",
+      "title": "India Rajya Sabha passes bills to expand Lok Sabha and redraw map",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cklyexwdev96o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o",
+      "title": "Ethiopia backs plans for Prime Minister Abiy Ahmed to become president",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50744609",
+      "type": "hn",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50744609"
+      ]
+    },
+    {
+      "id": "hn:50749376",
+      "type": "hn",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "title": "Prelude 9B open European model",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50749376"
+      ]
+    },
+    {
+      "id": "hn:50749139",
+      "type": "hn",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "title": "Rex is now available to everyone",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50749139"
+      ]
+    },
+    {
+      "id": "hn:50748168",
+      "type": "hn",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50748168"
+      ]
+    },
+    {
+      "id": "hn:50747624",
+      "type": "hn",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50747624"
+      ]
+    },
+    {
+      "id": "hn:50748433",
+      "type": "hn",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "title": "Laravel for COBOL",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50748433"
+      ]
+    },
+    {
+      "id": "hn:50751083",
+      "type": "hn",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "title": "NixOS 26.11",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50751083"
+      ]
+    },
+    {
+      "id": "hn:50742379",
+      "type": "hn",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50742379"
+      ]
+    },
+    {
+      "id": "hn:50750276",
+      "type": "hn",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50750276"
+      ]
+    },
+    {
+      "id": "hn:50752383",
+      "type": "hn",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50752383"
+      ]
+    },
+    {
+      "id": "hn:50706368",
+      "type": "hn",
+      "url": "https://playground.archlang.uk/",
+      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50706368"
+      ]
+    },
+    {
+      "id": "hn:50745164",
+      "type": "hn",
+      "url": "https://harmful.cat-v.org/software/",
+      "title": "All software sucks (2007)",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50745164"
+      ]
+    },
+    {
+      "id": "hn:50713045",
+      "type": "hn",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50713045"
+      ]
+    },
+    {
+      "id": "hn:50736311",
+      "type": "hn",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "title": "Launching S3 Wormhole",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50736311"
+      ]
+    },
+    {
+      "id": "hn:50745806",
+      "type": "hn",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50745806"
+      ]
+    },
+    {
+      "id": "hn:50736151",
+      "type": "hn",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50736151"
+      ]
+    },
+    {
+      "id": "hn:50746009",
+      "type": "hn",
+      "url": "https://github.com/giovantenne/nixorium",
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50746009"
+      ]
+    },
+    {
+      "id": "hn:50751970",
+      "type": "hn",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50751970"
+      ]
+    },
+    {
+      "id": "hn:50751763",
+      "type": "hn",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50751763"
+      ]
+    },
+    {
+      "id": "hn:50752861",
+      "type": "hn",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50752861"
+      ]
+    },
+    {
+      "id": "hn:50750293",
+      "type": "hn",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "title": "Flux 3.1 Image",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50750293"
+      ]
+    },
+    {
+      "id": "hn:50702816",
+      "type": "hn",
+      "url": "https://annekadet.substack.com/p/locavore",
+      "title": "This Lady Is Hitting Every Shop in NYC (2024)",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50702816"
+      ]
+    },
+    {
+      "id": "hn:50751730",
+      "type": "hn",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50751730"
+      ]
+    },
+    {
+      "id": "hn:50745638",
+      "type": "hn",
+      "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+      "title": "What Could Object Pascal Look Like in 2030?",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50745638"
+      ]
+    },
+    {
+      "id": "hn:50747426",
+      "type": "hn",
+      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50747426"
+      ]
+    },
+    {
+      "id": "hn:50753804",
+      "type": "hn",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "title": "Jensen Huang Bombs in the Senate",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50753804"
+      ]
+    },
+    {
+      "id": "hn:50749041",
+      "type": "hn",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50749041"
+      ]
+    },
+    {
+      "id": "hn:50752625",
+      "type": "hn",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "title": "Honeypots that hack the hacking agent back",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50752625"
+      ]
+    },
+    {
+      "id": "hn:50753330",
+      "type": "hn",
+      "url": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
+      "title": "Video-rate wavefront capture and replay: toward holographic telepresence",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50753330"
+      ]
+    },
+    {
+      "id": "hn:50752914",
+      "type": "hn",
+      "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+      "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50752914"
+      ]
+    },
+    {
+      "id": "yt:2q3hhDDmgpQ",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=2q3hhDDmgpQ",
+      "title": "Why ChatGPT and Claude Still Don’t Write Like Humans",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "yt:ml0IsJkoBsw",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
+      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "yt:lOqm7UGEbwo",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
+      "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#总书记常念的县委书记#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#总书记常念的县委书记#",
+      "title": "#总书记常念的县委书记#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#我国癌症从感染型向生活型转变#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#我国癌症从感染型向生活型转变#",
+      "title": "#我国癌症从感染型向生活型转变#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#长寿靠的是基因还是习惯#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#长寿靠的是基因还是习惯#",
+      "title": "#长寿靠的是基因还是习惯#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#日右翼去中国使馆闹事东京难辞其咎#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#日右翼去中国使馆闹事东京难辞其咎#",
+      "title": "#日右翼去中国使馆闹事东京难辞其咎#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#马克龙称要把俄罗斯赶回草原#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#马克龙称要把俄罗斯赶回草原#",
+      "title": "#马克龙称要把俄罗斯赶回草原#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#纽约市长回应华裔厨师遭围殴瘫痪#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#纽约市长回应华裔厨师遭围殴瘫痪#",
+      "title": "#纽约市长回应华裔厨师遭围殴瘫痪#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#GTA6被曝涉台错误标识后仍未修改#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#GTA6被曝涉台错误标识后仍未修改#",
+      "title": "#GTA6被曝涉台错误标识后仍未修改#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#GTA6把台湾地区旗帜混进主权国家#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#GTA6把台湾地区旗帜混进主权国家#",
+      "title": "#GTA6把台湾地区旗帜混进主权国家#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#教师轮岗学区房还买吗#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#教师轮岗学区房还买吗#",
+      "title": "#教师轮岗学区房还买吗#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#微信都适配了 抖音呢#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#微信都适配了 抖音呢#",
+      "title": "#微信都适配了 抖音呢#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#苹果用户暂不换机等iPhone20#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#苹果用户暂不换机等iPhone20#",
+      "title": "#苹果用户暂不换机等iPhone20#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#爱情公寓AI短片作者向娄艺潇道歉#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#爱情公寓AI短片作者向娄艺潇道歉#",
+      "title": "#爱情公寓AI短片作者向娄艺潇道歉#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#女童被60岁男子多次猥亵确诊抑郁#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#女童被60岁男子多次猥亵确诊抑郁#",
+      "title": "#女童被60岁男子多次猥亵确诊抑郁#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#金价翻盘了#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#金价翻盘了#",
+      "title": "#金价翻盘了#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#金正恩参观天津随行人员一路记笔记#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#金正恩参观天津随行人员一路记笔记#",
+      "title": "#金正恩参观天津随行人员一路记笔记#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#巴菲特语录#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#巴菲特语录#",
+      "title": "#巴菲特语录#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#2026网络执法成效主题宣传#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#2026网络执法成效主题宣传#",
+      "title": "#2026网络执法成效主题宣传#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#红楼梦的小戏骨们就这样暴力长开#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#红楼梦的小戏骨们就这样暴力长开#",
+      "title": "#红楼梦的小戏骨们就这样暴力长开#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:后会友期 变质",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=后会友期 变质",
+      "title": "后会友期 变质",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#没想到是我们冤枉了许飞#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#没想到是我们冤枉了许飞#",
+      "title": "#没想到是我们冤枉了许飞#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#中戏演员说600一天没法接#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#中戏演员说600一天没法接#",
+      "title": "#中戏演员说600一天没法接#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#那威去世#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#那威去世#",
+      "title": "#那威去世#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#杨洋拍完吻戏为啥擦嘴#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#杨洋拍完吻戏为啥擦嘴#",
+      "title": "#杨洋拍完吻戏为啥擦嘴#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#世界泳联回应张展硕夺冠#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#世界泳联回应张展硕夺冠#",
+      "title": "#世界泳联回应张展硕夺冠#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#睡前9分钟修复皮质醇快速入睡#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#睡前9分钟修复皮质醇快速入睡#",
+      "title": "#睡前9分钟修复皮质醇快速入睡#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#奶茶大战又要来了吗#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=#奶茶大战又要来了吗#",
+      "title": "#奶茶大战又要来了吗#",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:Huang",
+      "type": "x",
+      "url": "https://x.com/search?q=Huang",
+      "title": "Huang (worldwide and US trend; Jensen Huang Senate hearing)",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:Bitcoin",
+      "type": "x",
+      "url": "https://x.com/search?q=Bitcoin",
+      "title": "Bitcoin (worldwide and US trend)",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:Clean Air Act",
+      "type": "x",
+      "url": "https://x.com/search?q=Clean%20Air%20Act",
+      "title": "Clean Air Act (US trend; Trump pardons discussion)",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:Kennedy",
+      "type": "x",
+      "url": "https://x.com/search?q=Kennedy",
+      "title": "Kennedy (US and worldwide trend)",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:Elizabeth Warren",
+      "type": "x",
+      "url": "https://x.com/search?q=Elizabeth%20Warren",
+      "title": "Elizabeth Warren (US trend)",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2128372577399713895",
+      "type": "x",
+      "url": "https://x.com/i/trending/2128372577399713895",
+      "title": "X news summary: Bitcoin Dips Below $53,000 on Post-Quantum Crypto Warnings",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2128397104485921027",
+      "type": "x",
+      "url": "https://x.com/i/trending/2128397104485921027",
+      "title": "X news summary: Russian Drones Hit Kyiv Shopping Mall, Killing Four During Christmas Shopping",
+      "first_brief": "2026-12-04",
+      "last_brief": "2026-12-04",
       "status": "covered"
     }
   ]
