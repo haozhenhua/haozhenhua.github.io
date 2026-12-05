@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-05",
-  "source_brief": "2026-12-05",
+  "updated": "2026-12-06",
+  "source_brief": "2026-12-06",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -15305,8 +15305,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "first_brief": "2026-12-05",
-      "last_brief": "2026-12-05",
-      "status": "covered"
+      "last_brief": "2026-12-06",
+      "status": "update"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
@@ -15440,8 +15440,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
       "title": "Cuba condemns plane dropping leaflets for violation of its airspace",
       "first_brief": "2026-12-05",
-      "last_brief": "2026-12-05",
-      "status": "covered"
+      "last_brief": "2026-12-06",
+      "status": "update"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cm894q94xy08o",
@@ -15449,8 +15449,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
       "title": "Cuba condemns plane dropping leaflets for violation of its airspace",
       "first_brief": "2026-12-05",
-      "last_brief": "2026-12-05",
-      "status": "covered"
+      "last_brief": "2026-12-06",
+      "status": "update"
     },
     {
       "id": "story:us-november-2026-nonfarm-payrolls",
@@ -16278,6 +16278,735 @@
       "title": "ANI: Ex-Trump national security adviser John Bolton sentenced to 6 months",
       "first_brief": "2026-12-05",
       "last_brief": "2026-12-05",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120408290333998/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120408290333998/index.html",
+      "title": "全民参保，昌平区医保局在行动",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120408293498610/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120408293498610/index.html",
+      "title": "霍营街道霍家营社区：路面翻新除隐患 居民出行更踏实",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120408291186861/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120408291186861/index.html",
+      "title": "史各庄街道“史航计划”3.0构建“林木式”培育链条",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "story:shenhai-jikeng-tunnel-fire-2026-12-05",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmg46g5657e6o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:nidal-hasan-fort-hood-execution-2026-12-05",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:reko-diq-pakistan-mine-attack-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:us-f16-hormuz-downed-2026-12-05",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:huang-closed-door-transcript-i-do-not-recall-2026-12-05",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:mike-waltz-white-house-press-secretary-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cwvg2vqem094o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:hezbollah-political-movement-qassem-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+      "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:luigi-mangione-25-year-sentence-request-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:greece-tax-portal-cyber-attack-2026-12-05",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:trump-renames-san-bernardino-forest-john-wayne-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
+      "title": "Trump renames California forest after film star John Wayne",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c67423j09vwzo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
+      "title": "Trump renames California forest after film star John Wayne",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:china-miit-humanoid-robot-emotional-limits-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/simp",
+      "title": "中国提新规 拟限制人类与机器人建立情感关系",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/simp",
+      "title": "中国提新规 拟限制人类与机器人建立情感关系",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:africa-youth-survey-china-study-work-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/simp",
+      "title": "调查：越来越多非洲年轻人欲赴中国留学就业",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/simp",
+      "title": "调查：越来越多非洲年轻人欲赴中国留学就业",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+      "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:tianwen-2-asteroid-2016ho3-first-sampling-2026-12-05",
+      "type": "story",
+      "url": "https://politics.gmw.cn/2026-12/05/content_39140711.htm",
+      "title": "天问二号探测器首次成功开展小行星采样",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered",
+      "urls": [
+        "https://english.news.cn/20261205/75c8a0333aaa432285c2a2266ddd135a/c.html"
+      ]
+    },
+    {
+      "id": "news:https://politics.gmw.cn/2026-12/05/content_39140711.htm",
+      "type": "news",
+      "url": "https://politics.gmw.cn/2026-12/05/content_39140711.htm",
+      "title": "天问二号探测器首次成功开展小行星采样",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:bill-gates-open-letter-congress-ai-2026-12-04",
+      "type": "story",
+      "url": "https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation",
+      "title": "Bill Gates urges new Congress to pass sweeping AI regulations",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered",
+      "urls": [
+        "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495"
+      ]
+    },
+    {
+      "id": "news:https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation",
+      "type": "news",
+      "url": "https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation",
+      "title": "Bill Gates urges new Congress to pass sweeping AI regulations",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "story:anthropic-openai-joint-statement-cryptography-2026-12-05",
+      "type": "story",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.anthropic.com/news/joint-statement-cryptography",
+      "type": "news",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50775641",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50775641",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50775795",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50775795",
+      "title": "Yes, P-256 is probably cooked",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50777765",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50777765",
+      "title": "Cryptography rumors are getting more specific",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50772977",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50772977",
+      "title": "OpenSSH: switch default key type generated to ECDSA NISTP384",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50770970",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50770970",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50770612",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50770612",
+      "title": "FreeHand",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50774578",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50774578",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50773224",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50773224",
+      "title": "Why not rewrite ESLint in Rust?",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50772881",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50772881",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50773105",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50773105",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50777628",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50777628",
+      "title": "Anthropic is not living up to its ideals",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50778105",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50778105",
+      "title": "RSS Still Works",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50734761",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50734761",
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50776787",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50776787",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50777949",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50777949",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50773827",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50773827",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50773867",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50773867",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50778049",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50778049",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50773386",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50773386",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50772972",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50772972",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50773480",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50773480",
+      "title": "A growing number of heists target cargoes of kit for data centres",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50776982",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50776982",
+      "title": "The need for at least a third mobile OS option",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50777899",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50777899",
+      "title": "I'm Archiving the GTK Bindings",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50777858",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50777858",
+      "title": "Science Fiction for People Who Hate Science Fiction",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50776401",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50776401",
+      "title": "OpenIDEA – The IDE you know, rebuilt in Rust",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "yt:JxMjFeuXS3w",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#从张居正法之必行看总书记用典考量#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BB%8E%E5%BC%A0%E5%B1%85%E6%AD%A3%E6%B3%95%E4%B9%8B%E5%BF%85%E8%A1%8C%E7%9C%8B%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%94%A8%E5%85%B8%E8%80%83%E9%87%8F%23",
+      "title": "#从张居正法之必行看总书记用典考量#",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:沈海高速吉坑隧道火情处置最新通报",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E7%81%AB%E6%83%85%E5%A4%84%E7%BD%AE%E6%9C%80%E6%96%B0%E9%80%9A%E6%8A%A5",
+      "title": "沈海高速吉坑隧道火情处置最新通报",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:沈海高速隧道事故已致26人死亡",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E5%B7%B2%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+      "title": "沈海高速隧道事故已致26人死亡",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:沈海高速隧道事故客车货车被拖离",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E5%AE%A2%E8%BD%A6%E8%B4%A7%E8%BD%A6%E8%A2%AB%E6%8B%96%E7%A6%BB",
+      "title": "沈海高速隧道事故客车货车被拖离",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#天问二号首次成功开展小行星采样#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%97%AE%E4%BA%8C%E5%8F%B7%E9%A6%96%E6%AC%A1%E6%88%90%E5%8A%9F%E5%BC%80%E5%B1%95%E5%B0%8F%E8%A1%8C%E6%98%9F%E9%87%87%E6%A0%B7%23",
+      "title": "#天问二号首次成功开展小行星采样#",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:OpenAI Anthropic",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=OpenAI%20Anthropic",
+      "title": "OpenAI Anthropic",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:又有3550枚BTC被激活",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%88%E6%9C%893550%E6%9E%9ABTC%E8%A2%AB%E6%BF%80%E6%B4%BB",
+      "title": "又有3550枚BTC被激活",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:币圈继续崩盘",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%B8%81%E5%9C%88%E7%BB%A7%E7%BB%AD%E5%B4%A9%E7%9B%98",
+      "title": "币圈继续崩盘",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#比尔盖茨提议对AI征税#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E6%8F%90%E8%AE%AE%E5%AF%B9AI%E5%BE%81%E7%A8%8E%23",
+      "title": "#比尔盖茨提议对AI征税#",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:美官员证实黄仁勋安全许可被撤销",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%AE%98%E5%91%98%E8%AF%81%E5%AE%9E%E9%BB%84%E4%BB%81%E5%8B%8B%E5%AE%89%E5%85%A8%E8%AE%B8%E5%8F%AF%E8%A2%AB%E6%92%A4%E9%94%80",
+      "title": "美官员证实黄仁勋安全许可被撤销",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "x:status:2129265016436334731",
+      "type": "x",
+      "url": "https://x.com/OpenAI/status/2129265016436334731",
+      "title": "OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:Nidal Hasan",
+      "type": "x",
+      "url": "https://x.com/search?q=Nidal%20Hasan",
+      "title": "Nidal Hasan (US trend; Fort Hood execution)",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2128958089302880469",
+      "type": "x",
+      "url": "https://x.com/i/trending/2128958089302880469",
+      "title": "X news summary: Bitcoin Drops Below $42,000 on AI Quantum Fears",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2129160746630017210",
+      "type": "x",
+      "url": "https://x.com/i/trending/2129160746630017210",
+      "title": "X news summary: Rumor of OpenAI Quantum Breakthrough Crashes Bitcoin Before Denial",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2129274653579649155",
+      "type": "x",
+      "url": "https://x.com/i/trending/2129274653579649155",
+      "title": "X news summary: OpenAI, Google, and Anthropic Roll Out Faster AI Model Updates",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2129075228927988036",
+      "type": "x",
+      "url": "https://x.com/i/trending/2129075228927988036",
+      "title": "X news summary: Alibaba's Qwen4-35B-A3B Delivers Strong Local AI on Everyday Hardware",
+      "first_brief": "2026-12-06",
+      "last_brief": "2026-12-06",
       "status": "covered"
     }
   ]
