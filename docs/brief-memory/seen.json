@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
-  "source_brief": "2026-12-06",
+  "updated": "2026-12-07",
+  "source_brief": "2026-12-07",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -16619,8 +16619,8 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "first_brief": "2026-12-06",
-      "last_brief": "2026-12-06",
-      "status": "covered"
+      "last_brief": "2026-12-07",
+      "status": "update"
     },
     {
       "id": "news:https://www.anthropic.com/news/joint-statement-cryptography",
@@ -16628,8 +16628,8 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "first_brief": "2026-12-06",
-      "last_brief": "2026-12-06",
-      "status": "covered"
+      "last_brief": "2026-12-07",
+      "status": "update"
     },
     {
       "id": "hn:50775641",
@@ -17007,6 +17007,635 @@
       "title": "X news summary: Alibaba's Qwen4-35B-A3B Delivers Strong Local AI on Everyday Hardware",
       "first_brief": "2026-12-06",
       "last_brief": "2026-12-06",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120620312685664/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120620312685664/index.html",
+      "title": "以雪为令闻雪而动 史各庄街道全力开展扫雪铲冰 守护群众出行安全",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120620313617987/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120620313617987/index.html",
+      "title": "雪落十三陵 山水藏清韵",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "story:chuck-schumer-not-running-2028",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "story:bondi-beach-hanukkah-anniversary-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "story:liang-jie-cai-nyc-subway-attack-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "urls": [
+        "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/simp"
+      ],
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/simp",
+      "title": "华裔厨师在纽约地铁遭殴打后身亡 数千民众游行悼念",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "story:nafez-sabih-hamas-military-chief-killed-2026-12-06",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "story:iran-women-motorcycle-licenses-hijab-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "story:gambia-adama-barrow-third-term-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+      "title": "Gambian president wins third term in tight election",
+      "urls": [
+        "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html"
+      ],
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+      "title": "Gambian president wins third term in tight election",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+      "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "story:nigeria-plateau-village-attacks-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c6ewv711r4n0o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "story:drc-ebola-who-tedros-conflict-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c69vw0vj8v13o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "story:israel-eisenkot-ready-to-form-government-2026-12",
+      "type": "story",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/simp",
+      "title": "OpenAI与Anthropic表示，其研究发现促使美国发布加密技术警告",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "story:riemann-hypothesis-alpoge-claude-claim-2026-11",
+      "type": "story",
+      "url": "https://www.bbc.com/zhongwen/articles/crpdw62973w3o/simp",
+      "title": "AI人工智慧能破解数学界最大谜团，但谁有资格获得100万美元奖金呢？",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/crpdw62973w3o/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/crpdw62973w3o/simp",
+      "title": "AI人工智慧能破解数学界最大谜团，但谁有资格获得100万美元奖金呢？",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50783703",
+      "type": "hn",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "title": "LLM UI smells and how to avoid them",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50779419",
+      "type": "hn",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "title": "The bitter lesson for agent memory",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50783316",
+      "type": "hn",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "title": "Local models are good enough now",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50787332",
+      "type": "hn",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to the FBI",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50781892",
+      "type": "hn",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50716565",
+      "type": "hn",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "title": "How Hot Are Mitochondria?",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50784058",
+      "type": "hn",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50785772",
+      "type": "hn",
+      "url": "https://ecdlp.live/",
+      "title": "How fast can you break an elliptic curve?",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50785466",
+      "type": "hn",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50784883",
+      "type": "hn",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50785014",
+      "type": "hn",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50716851",
+      "type": "hn",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "title": "I randomly started caring about coconut water",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50728683",
+      "type": "hn",
+      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50737051",
+      "type": "hn",
+      "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+      "title": "Making It Easier to Build and Ship Games on Xbox",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50787563",
+      "type": "hn",
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50785118",
+      "type": "hn",
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50785178",
+      "type": "hn",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50788058",
+      "type": "hn",
+      "url": "https://raemond.com/enigma/",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50787125",
+      "type": "hn",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "title": "Learnings from running an LLM honeypot network",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50759372",
+      "type": "hn",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "title": "OpenAI trails internal targets in year-end push to increase revenue",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50785139",
+      "type": "hn",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50788769",
+      "type": "hn",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50788056",
+      "type": "hn",
+      "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50788025",
+      "type": "hn",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50762109",
+      "type": "hn",
+      "url": "https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html",
+      "title": "Chrome's P-256 CA distrust is about the intermediate's key, not your site key",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "yt:Xa6rrKzNTIg",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
+      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "yt:oXqDllZfe5g",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+      "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "yt:w-qJVSKI0zk",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#人民文艺为人民#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%96%87%E8%89%BA%E4%B8%BA%E4%BA%BA%E6%B0%91%23",
+      "title": "#人民文艺为人民#",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:北京积雪厚到盖住实拍相机",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%8C%97%E4%BA%AC%E7%A7%AF%E9%9B%AA%E5%8E%9A%E5%88%B0%E7%9B%96%E4%BD%8F%E5%AE%9E%E6%8B%8D%E7%9B%B8%E6%9C%BA",
+      "title": "北京积雪厚到盖住实拍相机",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:大雪",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E9%9B%AA",
+      "title": "大雪",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:12岁男孩踩死华人厨师最多只关18个月",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=12%E5%B2%81%E7%94%B7%E5%AD%A9%E8%B8%A9%E6%AD%BB%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%9C%80%E5%A4%9A%E5%8F%AA%E5%85%B318%E4%B8%AA%E6%9C%88",
+      "title": "12岁男孩踩死华人厨师最多只关18个月",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:莫斯科再遭大规模无人机袭击",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E8%8E%AB%E6%96%AF%E7%A7%91%E5%86%8D%E9%81%AD%E5%A4%A7%E8%A7%84%E6%A8%A1%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%A2%AD%E5%87%BB",
+      "title": "莫斯科再遭大规模无人机袭击",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:美股交易将与A股重合3.5小时",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%82%A1%E4%BA%A4%E6%98%93%E5%B0%86%E4%B8%8EA%E8%82%A1%E9%87%8D%E5%90%883.5%E5%B0%8F%E6%97%B6",
+      "title": "美股交易将与A股重合3.5小时",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:摩尔线程 MTTS5000",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%20MTTS5000",
+      "title": "摩尔线程 MTTS5000",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:国产旗舰总和不及iPhone18",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%BA%A7%E6%97%97%E8%88%B0%E6%80%BB%E5%92%8C%E4%B8%8D%E5%8F%8AiPhone18",
+      "title": "国产旗舰总和不及iPhone18",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:小米澎程N70闯1000辆电动车",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%BE%8E%E7%A8%8BN70%E9%97%AF1000%E8%BE%86%E7%94%B5%E5%8A%A8%E8%BD%A6",
+      "title": "小米澎程N70闯1000辆电动车",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:特朗普嘲笑伊朗总统穿棉衣办公",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E5%98%B2%E7%AC%91%E4%BC%8A%E6%9C%97%E6%80%BB%E7%BB%9F%E7%A9%BF%E6%A3%89%E8%A1%A3%E5%8A%9E%E5%85%AC",
+      "title": "特朗普嘲笑伊朗总统穿棉衣办公",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:比特币强劲反弹",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%AF%94%E7%89%B9%E5%B8%81%E5%BC%BA%E5%8A%B2%E5%8F%8D%E5%BC%B9",
+      "title": "比特币强劲反弹",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2129632873653412006",
+      "type": "x",
+      "url": "https://x.com/i/trending/2129632873653412006",
+      "title": "X news summary: NSA Weighs AI Curbs on Cryptography Research Amid Singularity Warnings",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2128747974859850090",
+      "type": "x",
+      "url": "https://x.com/i/trending/2128747974859850090",
+      "title": "X news summary: Chrome to Reject P-256 Keys Starting March 2027 Over AI-Discovered Crypto Weaknesses",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2129534987368358383",
+      "type": "x",
+      "url": "https://x.com/i/trending/2129534987368358383",
+      "title": "X news summary: Bitcoin Rebounds Above $46,000 After AI Fears Spark Weekend Drop",
+      "first_brief": "2026-12-07",
+      "last_brief": "2026-12-07",
       "status": "covered"
     }
   ]
