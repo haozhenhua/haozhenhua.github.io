@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
-  "source_brief": "2026-12-07",
+  "updated": "2026-12-08",
+  "source_brief": "2026-12-08",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -72,7 +72,7 @@
       "title": "英伟达董事会宣布黄仁勋立即复任总裁、CEO 和董事",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo",
       "first_brief": "2026-11-16",
-      "last_brief": "2026-12-04",
+      "last_brief": "2026-12-08",
       "status": "update",
       "urls": [
         "https://www.theguardian.com/technology/2026/nov/16/megaspeed-company-breaks-slience-nvidia-jensen-huang-alice-huang",
@@ -98,7 +98,8 @@
         "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/simp",
         "https://x.com/VOAChinese/status/2127751948745200120",
         "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E7%A9%BF%E8%A5%BF%E8%A3%85%E6%89%93%E9%A2%86%E5%B8%A6%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A",
-        "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+        "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+        "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
       ],
       "note": "2026-12-02 续报：12 月 1 日出席众议院两个委员会闭门质询，会前书面说明称不认为向黄乐提供敏感信息、不认为对方是间谍；计划 12 月 3 日出席参议院银行委员会公开听证。复任与调查传闻此前已写。"
     },
@@ -14334,10 +14335,11 @@
       "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261203_4838201.shtml",
       "title": "海淀区第十四次党代会开幕",
       "first_brief": "2026-12-04",
-      "last_brief": "2026-12-05",
+      "last_brief": "2026-12-08",
       "status": "update",
       "urls": [
-        "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261204_4838348.shtml"
+        "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261204_4838348.shtml",
+        "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261207_4838634.shtml"
       ]
     },
     {
@@ -15476,8 +15478,11 @@
       "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
       "title": "Wall Street to launch all-night share trading",
       "first_brief": "2026-12-05",
-      "last_brief": "2026-12-05",
-      "status": "covered"
+      "last_brief": "2026-12-08",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cm7025epy6n3o"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
@@ -16379,8 +16384,11 @@
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "first_brief": "2026-12-06",
-      "last_brief": "2026-12-06",
-      "status": "covered"
+      "last_brief": "2026-12-08",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cje39dnq1lplo"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
@@ -17071,11 +17079,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
       "title": "New Yorkers march to honour immigrant chef killed in subway attack",
       "urls": [
-        "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/simp"
+        "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/simp",
+        "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko"
       ],
       "first_brief": "2026-12-07",
-      "last_brief": "2026-12-07",
-      "status": "covered"
+      "last_brief": "2026-12-08",
+      "status": "update"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
@@ -17203,8 +17212,11 @@
       "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
       "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
       "first_brief": "2026-12-07",
-      "last_brief": "2026-12-07",
-      "status": "covered"
+      "last_brief": "2026-12-08",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o"
+      ]
     },
     {
       "id": "news:https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
@@ -17636,6 +17648,531 @@
       "title": "X news summary: Bitcoin Rebounds Above $46,000 After AI Fears Spark Weekend Drop",
       "first_brief": "2026-12-07",
       "last_brief": "2026-12-07",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261207_4838634.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261207_4838634.shtml",
+      "title": "中国共产党北京市海淀区第十四次代表大会胜利闭幕",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261207_4838629.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261207_4838629.shtml",
+      "title": "中国共产党北京市海淀区第十四届委员会第一次全体会议召开",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261207_4838626.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261207_4838626.shtml",
+      "title": "十四届区委常委会召开第一次会议",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261207_4838622.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261207_4838622.shtml",
+      "title": "新一届区委常委班子赴香山革命纪念馆开展党性教育活动",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261207_4838620.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261207_4838620.shtml",
+      "title": "海淀区“薪火共燃”计划第八期圆满结业",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120718230042497/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120718230042497/index.html",
+      "title": "中国共产党北京市昌平区第七次代表大会举行预备会议",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120718213411211/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120718213411211/index.html",
+      "title": "中共北京市昌平区第七次代表大会主席团举行第一次会议",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120710001727851/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120710001727851/index.html",
+      "title": "回龙观街道微创投让居民从“旁观者”变“合伙人”，三年95个项目撬动79支自治队伍",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120709475334194/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120709475334194/index.html",
+      "title": "冬季安全“不打烊”，回龙观街道严查地下室安全隐患",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120709424252537/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120709424252537/index.html",
+      "title": "闲置角落“变身”停车空间 三处微改造巧解停车难",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120618551921756/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120618551921756/index.html",
+      "title": "“新质南口 融通未来”北京科创新市镇推介暨两业融合示范区新质生产力发展成果发布会举行",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120709430642972/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120709430642972/index.html",
+      "title": "喜报！流村镇5个项目成功入选市级“京彩非遗游”",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "story:tesla-spacex-merger-talks-ended-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "story:mh370-search-resumes-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "story:belgium-lancini-prison-escape-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "story:trump-dc-settlement-funds-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cj20q3nvp01xo/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cj20q3nvp01xo/simp",
+      "title": "印度的晶片製造雄心正在起飛 能追上台灣或韓國嗎？",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cwe9kmxy37x0o/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cwe9kmxy37x0o/simp",
+      "title": "同一貼文、兩種留言：社群平台如何用AI製造兩套現實",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "story:navajo-code-talker-thomas-begay-death-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o",
+      "title": "One of last WW2 Navajo Code Talkers dies",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "story:notre-dame-stained-glass-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo",
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "story:nigeria-ebola-free-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo",
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+      "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50795676",
+      "type": "hn",
+      "url": "https://www.materia-ui.com/",
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50798828",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50793983",
+      "type": "hn",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50793627",
+      "type": "hn",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50792816",
+      "type": "hn",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "title": "So all software is free as in money now?",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50797510",
+      "type": "hn",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "title": "They are vibecoding in the field",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50799662",
+      "type": "hn",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50797321",
+      "type": "hn",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50792971",
+      "type": "hn",
+      "url": "https://wasmdroid.dev/",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50794287",
+      "type": "hn",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "title": "Tesla and SpaceX end talks over merger",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50800677",
+      "type": "hn",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50797973",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50797440",
+      "type": "hn",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "title": "GitHub needs collective moderation primitives",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50796259",
+      "type": "hn",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50797112",
+      "type": "hn",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50800830",
+      "type": "hn",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50799396",
+      "type": "hn",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "title": "Disruption with GitHub Actions",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2130020238909661340",
+      "type": "x",
+      "url": "https://x.com/i/trending/2130020238909661340",
+      "title": "X news summary: Faith Leaders and Tech Experts Oppose AI Personhood in New Statement",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2129970559194915296",
+      "type": "x",
+      "url": "https://x.com/i/trending/2129970559194915296",
+      "title": "X news summary: Nvidia Shares Drop 7% After Secret China Deal Revealed",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2129986389752324400",
+      "type": "x",
+      "url": "https://x.com/i/trending/2129986389752324400",
+      "title": "X news summary: Taiwan's Taiex Index Drops 5% After Nvidia Flags Shipment Review",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2130063967242633558",
+      "type": "x",
+      "url": "https://x.com/i/trending/2130063967242633558",
+      "title": "X news summary: OpenAI Cuts ChatGPT Pro to $20 a Month for Select Users",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#中共中央政治局召开会议#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E5%8F%AC%E5%BC%80%E4%BC%9A%E8%AE%AE%23",
+      "title": "#中共中央政治局召开会议#",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:纽约法官安慰17岁杀人嫌犯",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E6%B3%95%E5%AE%98%E5%AE%89%E6%85%B017%E5%B2%81%E6%9D%80%E4%BA%BA%E5%AB%8C%E7%8A%AF",
+      "title": "纽约法官安慰17岁杀人嫌犯",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:美国华人处境",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E5%A4%84%E5%A2%83",
+      "title": "美国华人处境",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:A股定心丸来了",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=A%E8%82%A1%E5%AE%9A%E5%BF%83%E4%B8%B8%E6%9D%A5%E4%BA%86",
+      "title": "A股定心丸来了",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:社保基金股票投资上限40%",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E8%82%A1%E7%A5%A8%E6%8A%95%E8%B5%84%E4%B8%8A%E9%99%9040%25",
+      "title": "社保基金股票投资上限40%",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:两名试飞员牺牲前说再做一遍一二三",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%90%8D%E8%AF%95%E9%A3%9E%E5%91%98%E7%89%BA%E7%89%B2%E5%89%8D%E8%AF%B4%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D%E4%B8%80%E4%BA%8C%E4%B8%89",
+      "title": "两名试飞员牺牲前说再做一遍一二三",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:中国天眼",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%A4%A9%E7%9C%BC",
+      "title": "中国天眼",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:不许这么用AI",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%8D%E8%AE%B8%E8%BF%99%E4%B9%88%E7%94%A8AI",
+      "title": "不许这么用AI",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:纽约地铁又发生一起命案",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E5%8F%91%E7%94%9F%E4%B8%80%E8%B5%B7%E5%91%BD%E6%A1%88",
+      "title": "纽约地铁又发生一起命案",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:殴打梁杰财的12岁少年今年已被捕六次",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%AE%B4%E6%89%93%E6%A2%81%E6%9D%B0%E8%B4%A2%E7%9A%8412%E5%B2%81%E5%B0%91%E5%B9%B4%E4%BB%8A%E5%B9%B4%E5%B7%B2%E8%A2%AB%E6%8D%95%E5%85%AD%E6%AC%A1",
+      "title": "殴打梁杰财的12岁少年今年已被捕六次",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:黄金又有重磅信号",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E9%87%91%E5%8F%88%E6%9C%89%E9%87%8D%E7%A3%85%E4%BF%A1%E5%8F%B7",
+      "title": "黄金又有重磅信号",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "yt:JPt21ArQ8Ec",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
+      "title": "Robotics Hype vs. Reality | YC Paper Club",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "yt:Ra9R_egIXLQ",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+      "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
+      "status": "covered"
+    },
+    {
+      "id": "yt:1F9aMrQKhA0",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=1F9aMrQKhA0",
+      "title": "LEGO: The Greatest Toy of All Time (Audio)",
+      "first_brief": "2026-12-08",
+      "last_brief": "2026-12-08",
       "status": "covered"
     }
   ]
