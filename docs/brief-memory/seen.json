@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
-  "source_brief": "2026-12-08",
+  "updated": "2026-12-09",
+  "source_brief": "2026-12-09",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -72,7 +72,7 @@
       "title": "英伟达董事会宣布黄仁勋立即复任总裁、CEO 和董事",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo",
       "first_brief": "2026-11-16",
-      "last_brief": "2026-12-08",
+      "last_brief": "2026-12-09",
       "status": "update",
       "urls": [
         "https://www.theguardian.com/technology/2026/nov/16/megaspeed-company-breaks-slience-nvidia-jensen-huang-alice-huang",
@@ -99,9 +99,12 @@
         "https://x.com/VOAChinese/status/2127751948745200120",
         "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E7%A9%BF%E8%A5%BF%E8%A3%85%E6%89%93%E9%A2%86%E5%B8%A6%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A",
         "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-        "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+        "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
+        "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+        "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+        "https://www.bbc.com/zhongwen/articles/c3dx1pr5vqjxo/simp"
       ],
-      "note": "2026-12-02 续报：12 月 1 日出席众议院两个委员会闭门质询，会前书面说明称不认为向黄乐提供敏感信息、不认为对方是间谍；计划 12 月 3 日出席参议院银行委员会公开听证。复任与调查传闻此前已写。"
+      "note": "2026-12-02 续报：12 月 1 日出席众议院两个委员会闭门质询，会前书面说明称不认为向黄乐提供敏感信息、不认为对方是间谍；计划 12 月 3 日出席参议院银行委员会公开听证。复任与调查传闻此前已写。 2026-12-09 续报：美国司法部公布起诉书，指控与 Megaspeed 相关的中国籍高管邵书伟与另外两人将装有英伟达芯片的服务器转运到中国；英伟达总法律顾问蒂姆·泰特 12 月 2 日闭门证词逐字稿公布，涉及 Mellanox 收购中的「non-public」条件。"
     },
     {
       "id": "story:iran-bahrain-attacks",
@@ -16156,8 +16159,12 @@
       "url": "https://s.weibo.com/weibo?q=%23VOGUE%E7%BC%96%E8%BE%91%E5%9B%9E%E5%BA%94%23",
       "title": "#VOGUE编辑回应#",
       "first_brief": "2026-12-05",
-      "last_brief": "2026-12-05",
-      "status": "covered"
+      "last_brief": "2026-12-09",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.com/zhongwen/articles/c620524p924no/simp"
+      ],
+      "note": "2026-12-09 续报：BBC 中文报道“扶贫中”风波经过与青年就业背景。"
     },
     {
       "id": "weibo:#业内认可杨紫咖位#",
@@ -17080,11 +17087,13 @@
       "title": "New Yorkers march to honour immigrant chef killed in subway attack",
       "urls": [
         "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/simp",
-        "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko"
+        "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
+        "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o"
       ],
       "first_brief": "2026-12-07",
-      "last_brief": "2026-12-08",
-      "status": "update"
+      "last_brief": "2026-12-09",
+      "status": "update",
+      "note": "2026-12-09 续报：法医认定死于他杀后，17 岁少年指控由谋杀未遂升级为谋杀；BBC 援引媒体报道称 13 岁男孩指控也升级为谋杀。"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
@@ -17212,11 +17221,13 @@
       "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
       "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
       "first_brief": "2026-12-07",
-      "last_brief": "2026-12-08",
+      "last_brief": "2026-12-09",
       "status": "update",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o"
-      ]
+        "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+        "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
+      ],
+      "note": "2026-12-09 一行续报线索：NYT RSS 摘要称艾森科特据报已与一个关键的极端正统派政党达成联合协议（正文 403，未展开）。"
     },
     {
       "id": "news:https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
@@ -18174,6 +18185,809 @@
       "first_brief": "2026-12-08",
       "last_brief": "2026-12-08",
       "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdyw/202612/t20261208_4838887.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdyw/202612/t20261208_4838887.shtml",
+      "title": "区领导围绕“落实区第十四次党代会精神，持续保障和改善民生，建设高品质民生幸福城区”开展调研",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hyxx/202612/t20261208_4838886.shtml",
+      "type": "news",
+      "district": "haidian",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hyxx/202612/t20261208_4838886.shtml",
+      "title": "区政府召开常务会议 传达学习中国共产党北京市海淀区第十四次代表大会等会议精神 区长许心超主持会议",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120818402611240/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120818402611240/index.html",
+      "title": "各代表团热烈讨论党代会报告",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "update",
+      "note": "2026-12-09 续报：昌平区第七次党代会开幕会后的分团讨论；此前已写预备会议与主席团第一次会议。"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120816021946725/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120816021946725/index.html",
+      "title": "地铁天通苑东站非机动车停车场正式投用 破解周边停车之围",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120814570578103/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120814570578103/index.html",
+      "title": "天通苑北街道打造创业暖心港湾 助力青年人才家门口逐梦",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120713390073995/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026120713390073995/index.html",
+      "title": "“聚科创合力 筑产业生态”中关村昌平园高品质空间推介活动举办",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120816013195391/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120816013195391/index.html",
+      "title": "冬寻一只蛹 守护一片林 北七家镇开展美国白蛾越冬蛹专项除治行动",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120814563577534/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120814563577534/index.html",
+      "title": "天通苑北街道扫雪除冰 暖心守护居民出行路",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120811142439767/index.html",
+      "type": "news",
+      "district": "changping",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026120811142439767/index.html",
+      "title": "街头有速度 家中有温度 寒潮风雪里 北七家镇织密民生保障网",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "story:germany-afd-saxony-anhalt-state-premier-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "urls": [
+        "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
+      ],
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "story:microsoft-brad-smith-ai-safety-borrowed-time-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "story:aoc-run-for-senate-2028",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "story:kenya-us-health-deal-unconstitutional-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko",
+      "title": "Kenya-US health deal: Court rules Trump's $2.5bn health agreement unconstitutional",
+      "urls": [
+        "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html"
+      ],
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko",
+      "title": "Kenya-US health deal: Court rules Trump's $2.5bn health agreement unconstitutional",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "story:pentagon-shutdown-ukraine-aid-europe-troops-plan-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "story:estonia-questions-nato-readiness-2030-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "story:australia-arrest-surveillance-hui-feng-hsu-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/simp",
+      "title": "澳洲华人涉监视许智峰被捕 警察：嫌犯主动接触中国国安",
+      "urls": [
+        "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html"
+      ],
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/simp",
+      "title": "澳洲华人涉监视许智峰被捕 警察：嫌犯主动接触中国国安",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "story:uk-more-storm-shadow-missiles-ukraine-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.com/zhongwen/articles/c35y18nqly8zo/simp",
+      "title": "英国将向乌克兰提供更多“风暴影”导弹",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/c35y18nqly8zo/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/c35y18nqly8zo/simp",
+      "title": "英国将向乌克兰提供更多“风暴影”导弹",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50805617",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50810966",
+      "type": "hn",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title": "Nano Banana 3",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50807594",
+      "type": "hn",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50809071",
+      "type": "hn",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50810882",
+      "type": "hn",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50808749",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "title": "Ask HN: I'm burned out",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50810899",
+      "type": "hn",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "State of AI, 2026",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50813095",
+      "type": "hn",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "title": "Vega",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50814491",
+      "type": "hn",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "title": "After the Lead Detonation in Iowa",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50811152",
+      "type": "hn",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "title": "Frank Miller has died",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50806994",
+      "type": "hn",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "title": "Local LLM development is here?",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50810573",
+      "type": "hn",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50807506",
+      "type": "hn",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50811663",
+      "type": "hn",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "title": "Copilot Fusion",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50813672",
+      "type": "hn",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50810265",
+      "type": "hn",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+      "title": "The Singularity",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50800730",
+      "type": "hn",
+      "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+      "title": "The War Thunder Forum Closure",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50810109",
+      "type": "hn",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "title": "Plasma physics progress towards fusion energy",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50811208",
+      "type": "hn",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50779353",
+      "type": "hn",
+      "url": "https://www.nature.com/articles/s43247-025-02904-y",
+      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50804628",
+      "type": "hn",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "title": "The New Autodidacts",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50745221",
+      "type": "hn",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50773150",
+      "type": "hn",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50808399",
+      "type": "hn",
+      "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+      "title": "Every infra tool eventually hosts a Minecraft server",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50809016",
+      "type": "hn",
+      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+      "title": "Measuring the impact of ads on Netflix",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50813038",
+      "type": "hn",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "title": "Why I worry about superhuman AI persuasion",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50777569",
+      "type": "hn",
+      "url": "https://github.com/olegantonyan/discfw",
+      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50729254",
+      "type": "hn",
+      "url": "https://shahidhussain.com/projects/platen-reader/",
+      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50814242",
+      "type": "hn",
+      "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+      "title": "What are OnlyFans creators really selling?",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50760154",
+      "type": "hn",
+      "url": "https://kaverennedy.substack.com/p/repair-vs-replace",
+      "title": "Repair vs. Replace",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#习近平同冰岛总统互致贺电#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E5%86%B0%E5%B2%9B%E6%80%BB%E7%BB%9F%E4%BA%92%E8%87%B4%E8%B4%BA%E7%94%B5%23",
+      "title": "#习近平同冰岛总统互致贺电#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#纽约又有2名亚裔遇袭#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8F%88%E6%9C%892%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD%23",
+      "title": "#纽约又有2名亚裔遇袭#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#梁杰财案15岁女嫌犯面带微笑出庭#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8815%E5%B2%81%E5%A5%B3%E5%AB%8C%E7%8A%AF%E9%9D%A2%E5%B8%A6%E5%BE%AE%E7%AC%91%E5%87%BA%E5%BA%AD%23",
+      "title": "#梁杰财案15岁女嫌犯面带微笑出庭#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#纽约地铁重大袭击案件五年增加88%#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E9%87%8D%E5%A4%A7%E8%A2%AD%E5%87%BB%E6%A1%88%E4%BB%B6%E4%BA%94%E5%B9%B4%E5%A2%9E%E5%8A%A088%25%23",
+      "title": "#纽约地铁重大袭击案件五年增加88%#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#音乐平台疯狂收费的代价#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9F%B3%E4%B9%90%E5%B9%B3%E5%8F%B0%E7%96%AF%E7%8B%82%E6%94%B6%E8%B4%B9%E7%9A%84%E4%BB%A3%E4%BB%B7%23",
+      "title": "#音乐平台疯狂收费的代价#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:腾讯音乐月活流失与披露策略调整",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E8%85%BE%E8%AE%AF%E9%9F%B3%E4%B9%90%E6%9C%88%E6%B4%BB%E6%B5%81%E5%A4%B1%E4%B8%8E%E6%8A%AB%E9%9C%B2%E7%AD%96%E7%95%A5%E8%B0%83%E6%95%B4",
+      "title": "腾讯音乐月活流失与披露策略调整",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#多部门介入顺丰货到付款乱象#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E9%83%A8%E9%97%A8%E4%BB%8B%E5%85%A5%E9%A1%BA%E4%B8%B0%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E4%B9%B1%E8%B1%A1%23",
+      "title": "#多部门介入顺丰货到付款乱象#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#一个小区41家幽灵药房#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E4%B8%AA%E5%B0%8F%E5%8C%BA41%E5%AE%B6%E5%B9%BD%E7%81%B5%E8%8D%AF%E6%88%BF%23",
+      "title": "#一个小区41家幽灵药房#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#什么校规容不下孩子多吃一碗米饭#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BB%80%E4%B9%88%E6%A0%A1%E8%A7%84%E5%AE%B9%E4%B8%8D%E4%B8%8B%E5%AD%A9%E5%AD%90%E5%A4%9A%E5%90%83%E4%B8%80%E7%A2%97%E7%B1%B3%E9%A5%AD%23",
+      "title": "#什么校规容不下孩子多吃一碗米饭#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#小米正式任命原特斯拉高管孔艳双#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E6%AD%A3%E5%BC%8F%E4%BB%BB%E5%91%BD%E5%8E%9F%E7%89%B9%E6%96%AF%E6%8B%89%E9%AB%98%E7%AE%A1%E5%AD%94%E8%89%B3%E5%8F%8C%23",
+      "title": "#小米正式任命原特斯拉高管孔艳双#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#美芯片新规对国产AI影响多大#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E8%8A%AF%E7%89%87%E6%96%B0%E8%A7%84%E5%AF%B9%E5%9B%BD%E4%BA%A7AI%E5%BD%B1%E5%93%8D%E5%A4%9A%E5%A4%A7%23",
+      "title": "#美芯片新规对国产AI影响多大#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#A股多重利好来袭#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E5%A4%9A%E9%87%8D%E5%88%A9%E5%A5%BD%E6%9D%A5%E8%A2%AD%23",
+      "title": "#A股多重利好来袭#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:谷爱凌称催发声是霸凌",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E7%A7%B0%E5%82%AC%E5%8F%91%E5%A3%B0%E6%98%AF%E9%9C%B8%E5%87%8C",
+      "title": "谷爱凌称催发声是霸凌",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#难怪柠萌老总一直感谢肖战#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9A%BE%E6%80%AA%E6%9F%A0%E8%90%8C%E8%80%81%E6%80%BB%E4%B8%80%E7%9B%B4%E6%84%9F%E8%B0%A2%E8%82%96%E6%88%98%23",
+      "title": "#难怪柠萌老总一直感谢肖战#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#戚薇直接用手捂住李承铉嘴不让亲#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%88%9A%E8%96%87%E7%9B%B4%E6%8E%A5%E7%94%A8%E6%89%8B%E6%8D%82%E4%BD%8F%E6%9D%8E%E6%89%BF%E9%93%89%E5%98%B4%E4%B8%8D%E8%AE%A9%E4%BA%B2%23",
+      "title": "#戚薇直接用手捂住李承铉嘴不让亲#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#张继科锤刘丁硕#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E7%BB%A7%E7%A7%91%E9%94%A4%E5%88%98%E4%B8%81%E7%A1%95%23",
+      "title": "#张继科锤刘丁硕#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:巴萨2比1曼城",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%90%A82%E6%AF%941%E6%9B%BC%E5%9F%8E",
+      "title": "巴萨2比1曼城",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#颖儿付辛博女儿拉丁舞比赛第一名#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A2%96%E5%84%BF%E4%BB%98%E8%BE%9B%E5%8D%9A%E5%A5%B3%E5%84%BF%E6%8B%89%E4%B8%81%E8%88%9E%E6%AF%94%E8%B5%9B%E7%AC%AC%E4%B8%80%E5%90%8D%23",
+      "title": "#颖儿付辛博女儿拉丁舞比赛第一名#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#李一桐给李昀锐夹菜#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E4%B8%80%E6%A1%90%E7%BB%99%E6%9D%8E%E6%98%80%E9%94%90%E5%A4%B9%E8%8F%9C%23",
+      "title": "#李一桐给李昀锐夹菜#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#王一博耐力赛赛程#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E8%80%90%E5%8A%9B%E8%B5%9B%E8%B5%9B%E7%A8%8B%23",
+      "title": "#王一博耐力赛赛程#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#刘宇宁的聪明毛翘起来了#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%AE%87%E5%AE%81%E7%9A%84%E8%81%AA%E6%98%8E%E6%AF%9B%E7%BF%98%E8%B5%B7%E6%9D%A5%E4%BA%86%23",
+      "title": "#刘宇宁的聪明毛翘起来了#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#李雪琴曝陈昊宇朋友圈误伤田曦薇#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E6%9B%9D%E9%99%88%E6%98%8A%E5%AE%87%E6%9C%8B%E5%8F%8B%E5%9C%88%E8%AF%AF%E4%BC%A4%E7%94%B0%E6%9B%A6%E8%96%87%23",
+      "title": "#李雪琴曝陈昊宇朋友圈误伤田曦薇#",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2130370023940329735",
+      "type": "x",
+      "url": "https://x.com/i/trending/2130370023940329735",
+      "title": "X news summary: Anthropic Bans Claude AI Use for Cracking Cryptography",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2130403502375788945",
+      "type": "x",
+      "url": "https://x.com/i/trending/2130403502375788945",
+      "title": "X news summary: Cloudflare CEO Warns AI Could Break Bitcoin Encryption",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2130353223840026832",
+      "type": "x",
+      "url": "https://x.com/i/trending/2130353223840026832",
+      "title": "X news summary: Open-Weight Kimi K3.1 Pro Matches Top Closed AI in Cyber Tests",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2130122718645551490",
+      "type": "x",
+      "url": "https://x.com/i/trending/2130122718645551490",
+      "title": "X news summary: Ex-Anthropic Researcher Warns of AI Catastrophe by Summer",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2130080042277552588",
+      "type": "x",
+      "url": "https://x.com/i/trending/2130080042277552588",
+      "title": "X news summary: Google DeepMind AI Swarms Self-Govern to Catch Cheaters",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2130386842851914215",
+      "type": "x",
+      "url": "https://x.com/i/trending/2130386842851914215",
+      "title": "X news summary: John Carmack Defends AI Tools in Creative Work",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "yt:ly7cXmnB1-Y",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
+      "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "yt:RgKcyG61-3Y",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "yt:kVrbqGu1NQM",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+      "title": "Ollama: How A 16 Person Team Serves 10 Million Developers",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+      "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+      "first_brief": "2026-12-09",
+      "last_brief": "2026-12-09",
+      "status": "covered",
+      "note": "仅据 NYT RSS 标题与摘要作一行线索。"
     }
   ]
 }

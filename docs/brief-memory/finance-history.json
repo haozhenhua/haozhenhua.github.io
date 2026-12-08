@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "notes": "每期早报写入一条 snapshot，供后一期计算涨跌。同一序列只与同源、同口径的上一期读数比较，不要跨接口混算。黄金与市场化参考汇率的接口通常不提供涨跌，必须以本档案的相邻快照计算，并在变化栏标明「较上一期早报」及上一期采集时间。人民币中间价和 A 股若来源已给出官方涨跌（上一发布日中间价、昨收），变化栏以官方口径为主，同时仍要把本期读数写入档案。若写稿时当日官方中间价或 A 股收盘尚未公布，快照必须写入最近一次已公布的官方读数（上一发布日中间价、最近一个交易日收盘价），并在 note 或 session 中标明，不要把尚未公布写成缺数字。",
   "series": {
     "xau_usd": {
@@ -1975,6 +1975,91 @@
           "low": 10517.69,
           "session": "previous_close_preopen",
           "note": "采集时尚在 12 月 8 日（星期二）常规开盘之前，本期采用 12 月 7 日（星期一）收盘价。腾讯财经与新浪财经价格一致；东方财富接口不可用。"
+        }
+      }
+    },
+    {
+      "brief_date": "2026-12-09",
+      "permalink": "/2026/12/09/daily-brief/",
+      "collected_at": "2026-12-09 07:41:00 Asia/Shanghai (UTC+8)",
+      "quotes": {
+        "xau_usd": {
+          "value": 3755.860107,
+          "display": "3,755.86",
+          "as_of": "2026-12-08T23:36:26Z",
+          "as_of_shanghai": "2026-12-09 07:36:26 Asia/Shanghai (UTC+8)",
+          "source": "Gold-API",
+          "url": "https://api.gold-api.com/price/XAU",
+          "change_from_previous_brief": {
+            "previous_brief_date": "2026-12-08",
+            "previous_value": 3794.040039,
+            "previous_as_of_shanghai": "2026-12-08 07:32:24 Asia/Shanghai (UTC+8)",
+            "delta": -38.18,
+            "change_pct": -1.0063133653714191
+          }
+        },
+        "usd_cny_cfets_mid": {
+          "value": 6.7062,
+          "display": "6.7062",
+          "date": "2026-12-08",
+          "as_of_shanghai": "2026-12-09 07:36:47 Asia/Shanghai (UTC+8)",
+          "source": "CFETS / ChinaMoney CCPR",
+          "url": "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=&endDate=&currency=USD/CNY&pageNum=1&pageSize=5",
+          "official_previous": {
+            "date": "2026-12-07",
+            "value": 6.7073,
+            "delta": -0.0011
+          },
+          "note": "采集时尚在 12 月 9 日 09:15 之前，当日中间价尚未公布，本条为 12 月 8 日（星期二）已公布的官方中间价。"
+        },
+        "usd_cny_midmarket": {
+          "value": 6.679703,
+          "display": "6.679703",
+          "as_of": "2026-12-08T00:02:31Z",
+          "as_of_shanghai": "2026-12-08 08:02:31 Asia/Shanghai (UTC+8)",
+          "source": "ExchangeRate-API",
+          "url": "https://open.er-api.com/v6/latest/USD",
+          "time_last_update_utc": "Tue, 08 Dec 2026 00:02:31 +0000",
+          "note": "接口日更为 12 月 8 日；time_next_update_utc 为 Wed, 09 Dec 2026 00:35:41 +0000，采集时尚未到达。",
+          "change_from_previous_brief": {
+            "previous_brief_date": "2026-12-08",
+            "previous_value": 6.674023,
+            "previous_as_of_shanghai": "2026-12-07 08:02:31 Asia/Shanghai (UTC+8)",
+            "delta": 0.00568,
+            "change_pct": 0.08510608968533533
+          }
+        },
+        "sse_000001": {
+          "value": 3639.59,
+          "display": "3,639.59",
+          "as_of_shanghai": "2026-12-09 07:36:49 Asia/Shanghai (UTC+8)",
+          "quote_timestamp": "20261208161427",
+          "source": "Tencent Finance, cross-checked with Sina Finance; Eastmoney returned 502",
+          "url": "https://qt.gtimg.cn/q=sh000001,sz399001",
+          "previous_close": 3600.62,
+          "change": 38.97,
+          "change_pct": 1.08,
+          "open": 3600.1,
+          "high": 3644.41,
+          "low": 3583.17,
+          "session": "previous_close_preopen",
+          "note": "采集时尚在 12 月 9 日（星期三）常规开盘之前，本期采用 12 月 8 日（星期二）收盘价。腾讯财经与新浪财经价格一致；东方财富接口返回 502，未能交叉核对。"
+        },
+        "szse_399001": {
+          "value": 10768.18,
+          "display": "10,768.18",
+          "as_of_shanghai": "2026-12-09 07:36:49 Asia/Shanghai (UTC+8)",
+          "quote_timestamp": "20261208161430",
+          "source": "Tencent Finance, cross-checked with Sina Finance; Eastmoney returned 502",
+          "url": "https://qt.gtimg.cn/q=sh000001,sz399001",
+          "previous_close": 10599.24,
+          "change": 168.94,
+          "change_pct": 1.59,
+          "open": 10590.28,
+          "high": 10823.07,
+          "low": 10502.2,
+          "session": "previous_close_preopen",
+          "note": "采集时尚在 12 月 9 日（星期三）常规开盘之前，本期采用 12 月 8 日（星期二）收盘价。腾讯财经与新浪财经价格一致；东方财富接口不可用。"
         }
       }
     }
