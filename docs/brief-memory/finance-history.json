@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "notes": "每期早报写入一条 snapshot，供后一期计算涨跌。同一序列只与同源、同口径的上一期读数比较，不要跨接口混算。黄金与市场化参考汇率的接口通常不提供涨跌，必须以本档案的相邻快照计算，并在变化栏标明「较上一期早报」及上一期采集时间。人民币中间价和 A 股若来源已给出官方涨跌（上一发布日中间价、昨收），变化栏以官方口径为主，同时仍要把本期读数写入档案。若写稿时当日官方中间价或 A 股收盘尚未公布，快照必须写入最近一次已公布的官方读数（上一发布日中间价、最近一个交易日收盘价），并在 note 或 session 中标明，不要把尚未公布写成缺数字。",
   "series": {
     "xau_usd": {
@@ -2486,6 +2486,91 @@
           "low": 10530.46,
           "session": "previous_close_before_open",
           "note": "采集日为 12 月 14 日（星期一），采集时早于 09:30 开盘，本期采用最近一个交易日 12 月 11 日（星期五）收盘价。腾讯财经与新浪财经价格一致；东方财富接口不可用。"
+        }
+      }
+    },
+    {
+      "brief_date": "2026-12-15",
+      "permalink": "/2026/12/15/daily-brief/",
+      "collected_at": "2026-12-15 07:33:00 Asia/Shanghai (UTC+8)",
+      "quotes": {
+        "xau_usd": {
+          "value": 3659.439941,
+          "display": "3,659.44",
+          "as_of": "2026-12-14T23:32:31Z",
+          "as_of_shanghai": "2026-12-15 07:32:31 Asia/Shanghai (UTC+8)",
+          "source": "Gold-API",
+          "url": "https://api.gold-api.com/price/XAU",
+          "change_from_previous_brief": {
+            "previous_brief_date": "2026-12-14",
+            "previous_value": 3735.219971,
+            "previous_as_of_shanghai": "2026-12-14 07:31:59 Asia/Shanghai (UTC+8)",
+            "delta": -75.78003,
+            "change_pct": -2.0287969809
+          }
+        },
+        "usd_cny_cfets_mid": {
+          "value": 6.7057,
+          "display": "6.7057",
+          "date": "2026-12-14",
+          "as_of_shanghai": "2026-12-15 07:33:01 Asia/Shanghai (UTC+8)",
+          "source": "CFETS / ChinaMoney CCPR",
+          "url": "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=&endDate=&currency=USD/CNY&pageNum=1&pageSize=8",
+          "official_previous": {
+            "date": "2026-12-11",
+            "value": 6.7088,
+            "delta": -0.0031
+          },
+          "note": "采集日为 12 月 15 日（星期二），采集时早于 09:15，当日官方中间价尚未公布，本条为上一发布日 12 月 14 日（星期一）已公布的官方中间价。"
+        },
+        "usd_cny_midmarket": {
+          "value": 6.687954,
+          "display": "6.687954",
+          "as_of": "2026-12-14T00:02:31Z",
+          "as_of_shanghai": "2026-12-14 08:02:31 Asia/Shanghai (UTC+8)",
+          "source": "ExchangeRate-API",
+          "url": "https://open.er-api.com/v6/latest/USD",
+          "time_last_update_utc": "Mon, 14 Dec 2026 00:02:31 +0000",
+          "note": "接口日更为 12 月 14 日；time_next_update_utc 为 Tue, 15 Dec 2026 00:35:41 +0000，采集时尚未到达。",
+          "change_from_previous_brief": {
+            "previous_brief_date": "2026-12-14",
+            "previous_value": 6.6956,
+            "previous_as_of_shanghai": "2026-12-13 08:02:32 Asia/Shanghai (UTC+8)",
+            "delta": -0.007646,
+            "change_pct": -0.1141943963
+          }
+        },
+        "sse_000001": {
+          "value": 3632.59,
+          "display": "3,632.59",
+          "as_of_shanghai": "2026-12-15 07:33:00 Asia/Shanghai (UTC+8)",
+          "quote_timestamp": "20261214161427",
+          "source": "Tencent Finance, cross-checked with Sina Finance; Eastmoney returned 502",
+          "url": "https://qt.gtimg.cn/q=sh000001,sz399001",
+          "previous_close": 3629.1,
+          "change": 3.49,
+          "change_pct": 0.1,
+          "open": 3630.06,
+          "high": 3648.41,
+          "low": 3622.7,
+          "session": "previous_close_before_open",
+          "note": "采集日为 12 月 15 日（星期二），采集时早于 09:30 开盘，本期采用最近一个交易日 12 月 14 日（星期一）收盘价。腾讯财经与新浪财经价格一致；东方财富接口返回 502，未能交叉核对。"
+        },
+        "szse_399001": {
+          "value": 10748.88,
+          "display": "10,748.88",
+          "as_of_shanghai": "2026-12-15 07:33:00 Asia/Shanghai (UTC+8)",
+          "quote_timestamp": "20261214161436",
+          "source": "Tencent Finance, cross-checked with Sina Finance; Eastmoney returned 502",
+          "url": "https://qt.gtimg.cn/q=sh000001,sz399001",
+          "previous_close": 10684.36,
+          "change": 64.52,
+          "change_pct": 0.6,
+          "open": 10753.41,
+          "high": 10859.45,
+          "low": 10681.53,
+          "session": "previous_close_before_open",
+          "note": "采集日为 12 月 15 日（星期二），采集时早于 09:30 开盘，本期采用最近一个交易日 12 月 14 日（星期一）收盘价。腾讯财经与新浪财经价格一致；东方财富接口不可用。"
         }
       }
     }
