@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
-  "source_brief": "2026-12-15",
+  "updated": "2026-12-16",
+  "source_brief": "2026-12-16",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -17101,12 +17101,13 @@
         "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
         "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
         "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
-        "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o"
+        "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o",
+        "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang"
       ],
       "first_brief": "2026-12-07",
-      "last_brief": "2026-12-15",
+      "last_brief": "2026-12-16",
       "status": "update",
-      "note": "2026-12-09 续报：法医认定死于他杀后，17 岁少年指控由谋杀未遂升级为谋杀；BBC 援引媒体报道称 13 岁男孩指控也升级为谋杀。 2026-12-14 续报：美国各地悼念集会，家人抵达美国并呼吁团结，预计出席葬礼。 2026-12-15 续报：涉案少年对谋杀指控表示不认罪。"
+      "note": "2026-12-09 续报：法医认定死于他杀后，17 岁少年指控由谋杀未遂升级为谋杀；BBC 援引媒体报道称 13 岁男孩指控也升级为谋杀。 2026-12-14 续报：美国各地悼念集会，家人抵达美国并呼吁团结，预计出席葬礼。 2026-12-15 续报：涉案少年对谋杀指控表示不认罪。 2026-12-16 续报：纽约州州长宣布投入 3.5 亿美元增设地铁闸机。"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
@@ -21408,8 +21409,9 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7%23",
       "title": "#坐飞机带充电宝要求再升级#",
       "first_brief": "2026-12-13",
-      "last_brief": "2026-12-13",
-      "status": "covered"
+      "last_brief": "2026-12-16",
+      "status": "update",
+      "note": "2026-12-16 续报：微博话题「新国标充电宝卖到400元」「充电宝新规旧产品过渡」，报道称新国标充电宝比旧国标贵 60 到 100 元左右。"
     },
     {
       "id": "weibo:充电宝 新国标",
@@ -21417,8 +21419,9 @@
       "url": "https://s.weibo.com/weibo?q=%E5%85%85%E7%94%B5%E5%AE%9D%20%E6%96%B0%E5%9B%BD%E6%A0%87",
       "title": "充电宝 新国标",
       "first_brief": "2026-12-13",
-      "last_brief": "2026-12-13",
-      "status": "covered"
+      "last_brief": "2026-12-16",
+      "status": "update",
+      "note": "2026-12-16 续报：微博话题「新国标充电宝卖到400元」「充电宝新规旧产品过渡」，报道称新国标充电宝比旧国标贵 60 到 100 元左右。"
     },
     {
       "id": "weibo:#塞尔维亚爆炸已超1000人受伤#",
@@ -22533,13 +22536,14 @@
       "url": "https://www.bbc.com/zhongwen/articles/c6grev7jgpdko/simp",
       "title": "G20邁亞密峰會登場 習特今年四度碰面 貝安德首亮相",
       "first_brief": "2026-12-15",
-      "last_brief": "2026-12-15",
+      "last_brief": "2026-12-16",
       "status": "update",
       "urls": [
         "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
-        "https://www.theguardian.com/world/live/2026/12/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+        "https://www.theguardian.com/world/live/2026/12/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+        "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
       ],
-      "note": "12 月 14 日早报写过习近平抵达迈阿密；本条是峰会开幕、习近平与特朗普今年第四度碰面、普京视频发言否认入侵。"
+      "note": "12 月 14 日早报写过习近平抵达迈阿密；本条是峰会开幕、习近平与特朗普今年第四度碰面、普京视频发言否认入侵。 2026-12-16 续报：《卫报》报道 G20 宣言未提及乌克兰战争，鲁比奥、万斯与拉夫罗夫交谈的照片引发批评。"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
@@ -23221,8 +23225,9 @@
       "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E6%8A%A4%E5%B7%A5%E5%9B%A0%E7%99%BE%E5%85%83%E5%AB%96%E8%B5%84%E6%9D%80%E5%AE%B353%E5%B2%81%E5%A5%B3%E5%AD%90",
       "title": "男护工因百元嫖资杀害53岁女子",
       "first_brief": "2026-12-15",
-      "last_brief": "2026-12-15",
-      "status": "covered"
+      "last_brief": "2026-12-16",
+      "status": "update",
+      "note": "2026-12-16 续报：微博话题「遇害母亲被曝近百万存款」。"
     },
     {
       "id": "weibo:因百元嫖资被害母亲曾担心影响孩子",
@@ -23230,8 +23235,9 @@
       "url": "https://s.weibo.com/weibo?q=%E5%9B%A0%E7%99%BE%E5%85%83%E5%AB%96%E8%B5%84%E8%A2%AB%E5%AE%B3%E6%AF%8D%E4%BA%B2%E6%9B%BE%E6%8B%85%E5%BF%83%E5%BD%B1%E5%93%8D%E5%AD%A9%E5%AD%90",
       "title": "因百元嫖资被害母亲曾担心影响孩子",
       "first_brief": "2026-12-15",
-      "last_brief": "2026-12-15",
-      "status": "covered"
+      "last_brief": "2026-12-16",
+      "status": "update",
+      "note": "2026-12-16 续报：微博话题「遇害母亲被曝近百万存款」。"
     },
     {
       "id": "weibo:女儿曾劝遇害母亲转行却未有出路",
@@ -23239,8 +23245,9 @@
       "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%84%BF%E6%9B%BE%E5%8A%9D%E9%81%87%E5%AE%B3%E6%AF%8D%E4%BA%B2%E8%BD%AC%E8%A1%8C%E5%8D%B4%E6%9C%AA%E6%9C%89%E5%87%BA%E8%B7%AF",
       "title": "女儿曾劝遇害母亲转行却未有出路",
       "first_brief": "2026-12-15",
-      "last_brief": "2026-12-15",
-      "status": "covered"
+      "last_brief": "2026-12-16",
+      "status": "update",
+      "note": "2026-12-16 续报：微博话题「遇害母亲被曝近百万存款」。"
     },
     {
       "id": "weibo:男子假死了19年",
@@ -23409,6 +23416,826 @@
       "last_brief": "2026-12-15",
       "status": "update",
       "note": "续报：TRACE Act 讨论的后续，见 hn:50852005。"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261215_4840313.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261215_4840313.shtml",
+      "title": "区领导参加区十八届人大一次会议人大代表团分团审议",
+      "district": "haidian",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261215_4840312.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261215_4840312.shtml",
+      "title": "区领导参加区政协十二届一次会议分组讨论",
+      "district": "haidian",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/ygk/202612/t20261215_4840549.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/ygk/202612/t20261215_4840549.shtml",
+      "title": "关于对《北京市海淀区2026—2028年零排放绿色车队与车辆智能监控设施建设以奖代补办法（试行）（征求意见稿）》公开征集意见的公告",
+      "district": "haidian",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121518491169660/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121518491169660/index.html",
+      "title": "北京市昌平区第七届人民代表大会第一次会议举行预备会议",
+      "district": "changping",
+      "urls": [
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121518594985880/index.html"
+      ],
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121518083175115/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121518083175115/index.html",
+      "title": "区政协七届一次会议主席团举行第二次会议",
+      "district": "changping",
+      "urls": [
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121516375451478/index.html",
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121519062553838/index.html"
+      ],
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121418335066853/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121418335066853/index.html",
+      "title": "法国外长巴罗到访北京昌平机器人企业",
+      "district": "changping",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121419394381415/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121419394381415/index.html",
+      "title": "区领导“四不两直”检查安全生产工作",
+      "district": "changping",
+      "urls": [
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121418550162857/index.html"
+      ],
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121511071650358/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121511071650358/index.html",
+      "title": "暖气管小孔惹麻烦 北七家镇冠雅苑社区火速处置",
+      "district": "changping",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "story:russia-ukraine-largest-pow-exchange-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "urls": [
+        "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
+      ],
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/simp",
+      "title": "英中关系：从北京到苏格兰王室行宫，英国是否正开启对华关系新篇章？",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+      "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+      "type": "news",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+      "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "urls": [
+        "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+      ],
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "urls": [
+        "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
+      ],
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cqly40gg0jglo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo",
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+      ],
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo",
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50906571",
+      "type": "hn",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50906074",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "title": "Ask HN: How do I stop getting dumber",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50903585",
+      "type": "hn",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "title": "Principles of Loop Engineering",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50909348",
+      "type": "hn",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "title": "OpenPilot 1.0",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50905666",
+      "type": "hn",
+      "url": "https://go.dev/blog/llm-era",
+      "title": "Go Contributions in the LLM Era",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50910525",
+      "type": "hn",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50908326",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50906148",
+      "type": "hn",
+      "url": "https://github.com/tenderlove/zruby",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50870037",
+      "type": "hn",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50906767",
+      "type": "hn",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50910683",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50907779",
+      "type": "hn",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50872035",
+      "type": "hn",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50905672",
+      "type": "hn",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "title": "This Weight Does Not Spark Joy",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50906969",
+      "type": "hn",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "title": "Sprites 2",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50905922",
+      "type": "hn",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "title": "Browser in the Agent API",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50905886",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50911482",
+      "type": "hn",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Decision 2",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50908817",
+      "type": "hn",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50901760",
+      "type": "hn",
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "title": "Why scientists can't recreate the sound of Stradivarius violins",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50877143",
+      "type": "hn",
+      "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+      "title": "I found a bird in Gaussian primes",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50909809",
+      "type": "hn",
+      "url": "https://rewind.haveibeenpwned.com/",
+      "title": "Pwned Rewind",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50906026",
+      "type": "hn",
+      "url": "https://github.com/cleett/amda",
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50906326",
+      "type": "hn",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50907564",
+      "type": "hn",
+      "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50857466",
+      "type": "hn",
+      "url": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
+      "title": "Why Devs Shouldn't Concatenate Translated Strings",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50910359",
+      "type": "hn",
+      "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+      "title": "Cornell-born detector that sees atoms now on the market",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50910904",
+      "type": "hn",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "title": "Statement on Blacklight Findings",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50870960",
+      "type": "hn",
+      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
+      "title": "Historic England's Vanishing Archive",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50878118",
+      "type": "hn",
+      "url": "https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5",
+      "title": "The Delian-Hyperborean Mythos (2023)",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trend:alex-pretti",
+      "type": "x",
+      "url": "https://x.com/search?q=Alex%20Pretti",
+      "title": "Alex Pretti (X worldwide/US trend)",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trend:minnesota",
+      "type": "x",
+      "url": "https://x.com/search?q=Minnesota",
+      "title": "Minnesota (X worldwide/US trend)",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trend:jesus-ochoa",
+      "type": "x",
+      "url": "https://x.com/search?q=Jesus%20Ochoa",
+      "title": "Jesus Ochoa (X worldwide/US trend)",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trend:border-patrol",
+      "type": "x",
+      "url": "https://x.com/search?q=Border%20Patrol",
+      "title": "Border Patrol (X worldwide/US trend)",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trend:cuba",
+      "type": "x",
+      "url": "https://x.com/search?q=Cuba",
+      "title": "Cuba (X worldwide trend)",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132635362560286853",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132635362560286853",
+      "title": "X news summary: OpenAI Rejects Full AI Self-Improvement to Prioritize Human Oversight",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132919197407773056",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132919197407773056",
+      "title": "X news summary: OpenAI Releases Enterprise Signals Report Highlighting AI Usage Gaps Between Frontier Firms, Typical Firms, and OpenAI Employees",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132891406046036270",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132891406046036270",
+      "title": "X news summary: Anthropic Releases Seven Principles Calling for Legislation to Mandate Embedded Independent Evaluators at Frontier AI Companies",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132869341854986500",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132869341854986500",
+      "title": "X news summary: The New York Times signs multiyear content-licensing deal with Google for AI products",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132819159792877594",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132819159792877594",
+      "title": "X news summary: Anthropic's AI Agents Outnumber Humans 8-to-1 in Internal Operations",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132929989603430721",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132929989603430721",
+      "title": "X news summary: Fei-Fei Li publishes essay 'Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now'",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132849724424364418",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132849724424364418",
+      "title": "X news summary: Anthropic co-founder Jack Clark states that the technological singularity began in summer 2026",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132902708843827362",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132902708843827362",
+      "title": "X news summary: Google DeepMind, Google, and MIT FutureTech publish research on scientists' AI usage",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132383582807298171",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132383582807298171",
+      "title": "X news summary: Slopaganda Named 2026 Word of the Year Amid AI Content Backlash",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#习主席迈阿密之行#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%A0%E4%B8%BB%E5%B8%AD%E8%BF%88%E9%98%BF%E5%AF%86%E4%B9%8B%E8%A1%8C%23",
+      "title": "#习主席迈阿密之行#",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:G20",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=G20",
+      "title": "G20",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:中国农产品进口的G20朋友圈",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%BA%A7%E5%93%81%E8%BF%9B%E5%8F%A3%E7%9A%84G20%E6%9C%8B%E5%8F%8B%E5%9C%88",
+      "title": "中国农产品进口的G20朋友圈",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:啥是G20",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%95%A5%E6%98%AFG20",
+      "title": "啥是G20",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:红果免广告月费30元",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C%E5%85%8D%E5%B9%BF%E5%91%8A%E6%9C%88%E8%B4%B930%E5%85%83",
+      "title": "红果免广告月费30元",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:红果免广告费变回原价谁还能用得起",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C%E5%85%8D%E5%B9%BF%E5%91%8A%E8%B4%B9%E5%8F%98%E5%9B%9E%E5%8E%9F%E4%BB%B7%E8%B0%81%E8%BF%98%E8%83%BD%E7%94%A8%E5%BE%97%E8%B5%B7",
+      "title": "红果免广告费变回原价谁还能用得起",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:红果免费模式被指变味",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C%E5%85%8D%E8%B4%B9%E6%A8%A1%E5%BC%8F%E8%A2%AB%E6%8C%87%E5%8F%98%E5%91%B3",
+      "title": "红果免费模式被指变味",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:原研药市场将发生哪些变化",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%8E%9F%E7%A0%94%E8%8D%AF%E5%B8%82%E5%9C%BA%E5%B0%86%E5%8F%91%E7%94%9F%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96",
+      "title": "原研药市场将发生哪些变化",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:高市早苗G20尴尬之行",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97G20%E5%B0%B4%E5%B0%AC%E4%B9%8B%E8%A1%8C",
+      "title": "高市早苗G20尴尬之行",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:普京呼吁G20效仿深圳发声",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%99%AE%E4%BA%AC%E5%91%BC%E5%90%81G20%E6%95%88%E4%BB%BF%E6%B7%B1%E5%9C%B3%E5%8F%91%E5%A3%B0",
+      "title": "普京呼吁G20效仿深圳发声",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:豆包APP图标更新",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E8%B1%86%E5%8C%85APP%E5%9B%BE%E6%A0%87%E6%9B%B4%E6%96%B0",
+      "title": "豆包APP图标更新",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:问界新M7老车主悔买早了",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E9%97%AE%E7%95%8C%E6%96%B0M7%E8%80%81%E8%BD%A6%E4%B8%BB%E6%82%94%E4%B9%B0%E6%97%A9%E4%BA%86",
+      "title": "问界新M7老车主悔买早了",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:特斯拉员工工作10年的奖励",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89%E5%91%98%E5%B7%A5%E5%B7%A5%E4%BD%9C10%E5%B9%B4%E7%9A%84%E5%A5%96%E5%8A%B1",
+      "title": "特斯拉员工工作10年的奖励",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:纽约华人男子开枪致非裔等劫匪死伤",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%E7%94%B7%E5%AD%90%E5%BC%80%E6%9E%AA%E8%87%B4%E9%9D%9E%E8%A3%94%E7%AD%89%E5%8A%AB%E5%8C%AA%E6%AD%BB%E4%BC%A4",
+      "title": "纽约华人男子开枪致非裔等劫匪死伤",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:AI或让癌症3年内迎来突破",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4",
+      "title": "AI或让癌症3年内迎来突破",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:水均益后悔把孩子送去加拿大读书",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%B0%B4%E5%9D%87%E7%9B%8A%E5%90%8E%E6%82%94%E6%8A%8A%E5%AD%A9%E5%AD%90%E9%80%81%E5%8E%BB%E5%8A%A0%E6%8B%BF%E5%A4%A7%E8%AF%BB%E4%B9%A6",
+      "title": "水均益后悔把孩子送去加拿大读书",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "yt:RCHv_id4yJU",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=RCHv_id4yJU",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "channel": "Latent Space",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "yt:cg-hhrSNXtg",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
+      "title": "AI Startups Need To Find Product Market Fit Every Quarter",
+      "channel": "Y Combinator",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "yt:1VSE7szTivg",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=1VSE7szTivg",
+      "title": "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom",
+      "channel": "a16z",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "yt:fWtz2rP38vs",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=fWtz2rP38vs",
+      "title": "How on earth does Google keep taking the AI lead?",
+      "channel": "Lenny's Podcast",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:新国标充电宝卖到400元",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E5%8D%96%E5%88%B0400%E5%85%83",
+      "title": "新国标充电宝卖到400元",
+      "status": "update",
+      "note": "续报：充电宝新国标与乘机规定征求意见稿的后续，价格讨论。",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16"
+    },
+    {
+      "id": "weibo:充电宝新规旧产品过渡",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84%E6%97%A7%E4%BA%A7%E5%93%81%E8%BF%87%E6%B8%A1",
+      "title": "充电宝新规旧产品过渡",
+      "status": "update",
+      "note": "续报：充电宝新国标与乘机规定征求意见稿的后续，价格讨论。",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16"
+    },
+    {
+      "id": "weibo:遇害母亲被曝近百万存款",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E9%81%87%E5%AE%B3%E6%AF%8D%E4%BA%B2%E8%A2%AB%E6%9B%9D%E8%BF%91%E7%99%BE%E4%B8%87%E5%AD%98%E6%AC%BE",
+      "title": "遇害母亲被曝近百万存款",
+      "status": "update",
+      "note": "续报：12 月 15 日「百元命案」的后续讨论。",
+      "first_brief": "2026-12-16",
+      "last_brief": "2026-12-16"
     }
   ]
 }
