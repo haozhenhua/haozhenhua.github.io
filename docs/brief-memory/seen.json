@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
-  "source_brief": "2026-12-16",
+  "updated": "2026-12-17",
+  "source_brief": "2026-12-17",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -21409,9 +21409,9 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7%23",
       "title": "#坐飞机带充电宝要求再升级#",
       "first_brief": "2026-12-13",
-      "last_brief": "2026-12-16",
+      "last_brief": "2026-12-17",
       "status": "update",
-      "note": "2026-12-16 续报：微博话题「新国标充电宝卖到400元」「充电宝新规旧产品过渡」，报道称新国标充电宝比旧国标贵 60 到 100 元左右。"
+      "note": "2026-12-16 续报：微博话题「新国标充电宝卖到400元」「充电宝新规旧产品过渡」，报道称新国标充电宝比旧国标贵 60 到 100 元左右。 2026-12-17 续报：微博话题「民航局回应充电宝新规」，民航局表示将预留合理过渡期，正式规定生效前安检仍按现行规定执行。"
     },
     {
       "id": "weibo:充电宝 新国标",
@@ -21419,9 +21419,9 @@
       "url": "https://s.weibo.com/weibo?q=%E5%85%85%E7%94%B5%E5%AE%9D%20%E6%96%B0%E5%9B%BD%E6%A0%87",
       "title": "充电宝 新国标",
       "first_brief": "2026-12-13",
-      "last_brief": "2026-12-16",
+      "last_brief": "2026-12-17",
       "status": "update",
-      "note": "2026-12-16 续报：微博话题「新国标充电宝卖到400元」「充电宝新规旧产品过渡」，报道称新国标充电宝比旧国标贵 60 到 100 元左右。"
+      "note": "2026-12-16 续报：微博话题「新国标充电宝卖到400元」「充电宝新规旧产品过渡」，报道称新国标充电宝比旧国标贵 60 到 100 元左右。 2026-12-17 续报：微博话题「民航局回应充电宝新规」，民航局表示将预留合理过渡期，正式规定生效前安检仍按现行规定执行。"
     },
     {
       "id": "weibo:#塞尔维亚爆炸已超1000人受伤#",
@@ -21640,9 +21640,14 @@
       "url": "https://hdzx.bjhd.gov.cn/2019/zt/zxdsejdychy/hyzx/202612/t20261213_4839908.shtml",
       "title": "政协北京市海淀区第十二届委员会第一次会议隆重开幕",
       "first_brief": "2026-12-14",
-      "last_brief": "2026-12-14",
-      "status": "covered",
-      "district": "haidian"
+      "last_brief": "2026-12-17",
+      "status": "update",
+      "district": "haidian",
+      "note": "2026-12-17 续报：区政协十二届一次会议 12 月 15 日下午举行大会发言并闭幕。",
+      "urls": [
+        "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840585.shtml",
+        "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840587.shtml"
+      ]
     },
     {
       "id": "local:haidian:https://c.m.163.com/news/a/LE2N640805340G59.html",
@@ -21661,15 +21666,16 @@
       "url": "http://hdrd.bjhd.gov.cn/ztzl/1801/",
       "title": "海淀区第十八届人民代表大会第一次会议开幕前的准备（代表报到、预备会）",
       "first_brief": "2026-12-14",
-      "last_brief": "2026-12-15",
+      "last_brief": "2026-12-17",
       "status": "update",
       "district": "haidian",
       "urls": [
         "http://hdrd.bjhd.gov.cn/ztzl/1801/yw/202612/t20261213_4839896.htm",
         "http://hdrd.bjhd.gov.cn/ztzl/1801/yw/202612/t20261213_4839898.htm",
-        "http://hdrd.bjhd.gov.cn/xwzx/jdxw/202612/t20261214_4840033.htm"
+        "http://hdrd.bjhd.gov.cn/xwzx/jdxw/202612/t20261214_4840033.htm",
+        "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840586.shtml"
       ],
-      "note": "2026-12-15 续报：区十八届人大一次会议 12 月 14 日开幕，主席团第二次会议听取各项候选人建议人选情况介绍并决定以主席团名义推荐。"
+      "note": "2026-12-15 续报：区十八届人大一次会议 12 月 14 日开幕，主席团第二次会议听取各项候选人建议人选情况介绍并决定以主席团名义推荐。 2026-12-17 续报：区十八届人大一次会议 12 月 15 日举行第二次全体会议。"
     },
     {
       "id": "local:changping:https://news.bjd.com.cn/2026/12/13/12066347.shtml",
@@ -22536,14 +22542,16 @@
       "url": "https://www.bbc.com/zhongwen/articles/c6grev7jgpdko/simp",
       "title": "G20邁亞密峰會登場 習特今年四度碰面 貝安德首亮相",
       "first_brief": "2026-12-15",
-      "last_brief": "2026-12-16",
+      "last_brief": "2026-12-17",
       "status": "update",
       "urls": [
         "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
         "https://www.theguardian.com/world/live/2026/12/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-        "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+        "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+        "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+        "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/simp"
       ],
-      "note": "12 月 14 日早报写过习近平抵达迈阿密；本条是峰会开幕、习近平与特朗普今年第四度碰面、普京视频发言否认入侵。 2026-12-16 续报：《卫报》报道 G20 宣言未提及乌克兰战争，鲁比奥、万斯与拉夫罗夫交谈的照片引发批评。"
+      "note": "12 月 14 日早报写过习近平抵达迈阿密；本条是峰会开幕、习近平与特朗普今年第四度碰面、普京视频发言否认入侵。 2026-12-16 续报：《卫报》报道 G20 宣言未提及乌克兰战争，鲁比奥、万斯与拉夫罗夫交谈的照片引发批评。 2026-12-17 续报：峰会闭幕，特朗普称相信普京想达成协议但不相信泽连斯基想；BBC 中文梳理六大看点。"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
@@ -23424,8 +23432,12 @@
       "title": "区领导参加区十八届人大一次会议人大代表团分团审议",
       "district": "haidian",
       "first_brief": "2026-12-16",
-      "last_brief": "2026-12-16",
-      "status": "covered"
+      "last_brief": "2026-12-17",
+      "status": "update",
+      "note": "2026-12-17 续报：区十八届人大一次会议 12 月 15 日举行第二次全体会议。",
+      "urls": [
+        "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840586.shtml"
+      ]
     },
     {
       "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261215_4840312.shtml",
@@ -23434,8 +23446,13 @@
       "title": "区领导参加区政协十二届一次会议分组讨论",
       "district": "haidian",
       "first_brief": "2026-12-16",
-      "last_brief": "2026-12-16",
-      "status": "covered"
+      "last_brief": "2026-12-17",
+      "status": "update",
+      "note": "2026-12-17 续报：区政协十二届一次会议 12 月 15 日下午举行大会发言并闭幕。",
+      "urls": [
+        "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840585.shtml",
+        "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840587.shtml"
+      ]
     },
     {
       "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/ygk/202612/t20261215_4840549.shtml",
@@ -23513,11 +23530,14 @@
       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
       "urls": [
-        "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
+        "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+        "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+        "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html"
       ],
       "first_brief": "2026-12-16",
-      "last_brief": "2026-12-16",
-      "status": "covered"
+      "last_brief": "2026-12-17",
+      "status": "update",
+      "note": "2026-12-17 续报：交换第二天双方各交换 502 人，两天合计 2,004 人，美国特使威特科夫和库什纳到场。"
     },
     {
       "id": "news:https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/simp",
@@ -23552,8 +23572,12 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
       "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
       "first_brief": "2026-12-16",
-      "last_brief": "2026-12-16",
-      "status": "covered"
+      "last_brief": "2026-12-17",
+      "status": "update",
+      "note": "2026-12-17 续报：明尼苏达州对奥乔亚签发全国通缉令，奥乔亚仍未被羁押。",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c8wy599yl94no"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
@@ -23585,11 +23609,13 @@
       "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo",
       "title": "UN decries Haiti raids that killed nearly 300 people",
       "urls": [
-        "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+        "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+        "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html"
       ],
       "first_brief": "2026-12-16",
-      "last_brief": "2026-12-16",
-      "status": "covered"
+      "last_brief": "2026-12-17",
+      "status": "update",
+      "note": "2026-12-17 续报：《纽约时报》报道卡尔富尔数千人从海上逃离。"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
@@ -24002,8 +24028,9 @@
       "url": "https://x.com/i/trending/2132849724424364418",
       "title": "X news summary: Anthropic co-founder Jack Clark states that the technological singularity began in summer 2026",
       "first_brief": "2026-12-16",
-      "last_brief": "2026-12-16",
-      "status": "covered"
+      "last_brief": "2026-12-17",
+      "status": "update",
+      "note": "2026-12-17 续报：微博话题「明年AI带来的冲击感将是今年十倍」。"
     },
     {
       "id": "x:trending:2132902708843827362",
@@ -24236,6 +24263,838 @@
       "note": "续报：12 月 15 日「百元命案」的后续讨论。",
       "first_brief": "2026-12-16",
       "last_brief": "2026-12-16"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840586.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840586.shtml",
+      "title": "区十八届人大一次会议举行第二次全体会议",
+      "district": "haidian",
+      "status": "update",
+      "note": "续报：海淀区十八届人大一次会议 12 月 15 日第二次全体会议。",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840587.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840587.shtml",
+      "title": "区政协十二届一次会议胜利闭幕",
+      "district": "haidian",
+      "status": "update",
+      "note": "续报：海淀区政协十二届一次会议 12 月 15 日下午闭幕。",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840585.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261216_4840585.shtml",
+      "title": "区政协十二届一次会议举行大会发言",
+      "district": "haidian",
+      "status": "update",
+      "note": "续报：海淀区政协十二届一次会议 12 月 15 日下午大会发言。",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/1022455/2026121608331886117/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/1022455/2026121608331886117/index.html",
+      "title": "中国人民政治协商会议北京市昌平区第七届委员会第一次会议开幕",
+      "district": "changping",
+      "status": "covered",
+      "urls": [
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121518262415093/index.html",
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121617053699691/index.html",
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618573554644/index.html"
+      ],
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618022511504/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618022511504/index.html",
+      "title": "北京市昌平区第七届人民代表大会第一次会议各代表团审议政府工作报告",
+      "district": "changping",
+      "status": "covered",
+      "urls": [
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618024257043/index.html",
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121620134144274/index.html",
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618143789165/index.html"
+      ],
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026121616103827332/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026121616103827332/index.html",
+      "title": "温榆河规划提升工程完工 筑牢昌平南部流域防洪安全屏障",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026121614593474352/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026121614593474352/index.html",
+      "title": "依托全市技术集成，打造昌平草莓“安优鲜” 示范基地",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618010171326/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618010171326/index.html",
+      "title": "龙泽园街道开展多业态综合体消防安全专项检查",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17"
+    },
+    {
+      "id": "story:israel-kills-four-un-peacekeepers-syria-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+        "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+      ],
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/simp",
+      "title": "G20峰会后美中关系走向何方？学者：不要抱有过多幻想",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cqvg200n0877o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+      "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ckj05l606jggo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo",
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "urls": [
+        "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html"
+      ],
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+      "type": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+      "title": "Israel approves new settlement expansion in occupied West Bank",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "type": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "type": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "urls": [
+        "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html"
+      ],
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+      "type": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+      "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmg46747990qo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
+      "title": "Latvian security guard jailed for spying for Russia",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/simp",
+      "title": "特斯拉自动驾驶系统获准在欧盟全境使用",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50924202",
+      "type": "hn",
+      "url": "https://annas-archive.gl/",
+      "title": "The end of Anna's Archive",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50921547",
+      "type": "hn",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Gemini Titanium",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50921426",
+      "type": "hn",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50925154",
+      "type": "hn",
+      "url": "https://www.ownyourphone.org/",
+      "title": "Own Your Phone Initiative",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50917360",
+      "type": "hn",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50920909",
+      "type": "hn",
+      "url": "https://github.com/saadkamal/opensky",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50920167",
+      "type": "hn",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50921788",
+      "type": "hn",
+      "url": "https://www.allstate.com/serviceupdate",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50921804",
+      "type": "hn",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "title": "AI undermines decades of research on effective problem solving",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50924548",
+      "type": "hn",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50918356",
+      "type": "hn",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50923985",
+      "type": "hn",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50919789",
+      "type": "hn",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50925298",
+      "type": "hn",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50924467",
+      "type": "hn",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50925118",
+      "type": "hn",
+      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "title": "Xorg-Server 26.1.0",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50897442",
+      "type": "hn",
+      "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+      "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50923155",
+      "type": "hn",
+      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "title": "SDR32 – A Modern RTL-SDR Alternative",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50925648",
+      "type": "hn",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "title": "Muse Ember 1.1",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50922922",
+      "type": "hn",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50921498",
+      "type": "hn",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "title": "What's using all my System Data on iOS?",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50924255",
+      "type": "hn",
+      "url": "https://tactile.earth/cloudburst/",
+      "title": "Show HN: A relief map you can pour water on",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50869337",
+      "type": "hn",
+      "url": "https://sushantdhiman.dev/blog/redis-decode-2/",
+      "title": "How Redis Stays Fast with a Single-Threaded Event Loop",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50924795",
+      "type": "hn",
+      "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50872453",
+      "type": "hn",
+      "url": "https://pgpony.app/",
+      "title": "PGPony: Real PGP encryption, in your pocket",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50926021",
+      "type": "hn",
+      "url": "https://opencode.ai/status/",
+      "title": "OpenCode – Degraded Performance",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50919927",
+      "type": "hn",
+      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "title": "Finding Shakespeare in a Haystack",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50925121",
+      "type": "hn",
+      "url": "https://www.php.net/archive/2026.php",
+      "title": "Upcoming Critical PHP Security Release",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50927560",
+      "type": "hn",
+      "url": "https://wisdomtable.ai/",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "hn:50922351",
+      "type": "hn",
+      "url": "https://www.workatastartup.com/jobs/130698",
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trend:annas-archive",
+      "type": "x",
+      "url": "https://x.com/search?q=Anna%27s%20Archive",
+      "title": "Anna's Archive (X worldwide/US trend)",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trend:muse-video-2",
+      "type": "x",
+      "url": "https://x.com/search?q=Muse%20Video%202",
+      "title": "Muse Video 2 (X worldwide/US trend)",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trend:jean-carroll",
+      "type": "x",
+      "url": "https://x.com/search?q=Jean%20Carroll",
+      "title": "Jean Carroll (X US trend)",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2133290921533812822",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133290921533812822",
+      "title": "X news summary: Anna's Archive Shuts Down After Server Lockout",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2133329673148895530",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133329673148895530",
+      "title": "X news summary: Meta Launches Muse Video 2 and Image 2 for Story Generation",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132754887008022743",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132754887008022743",
+      "title": "X news summary: OpenAI AI Model Proves Beal’s Conjecture with $1 Million Prize at Stake",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2133240543589364029",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133240543589364029",
+      "title": "X news summary: Google Launches Gemini Titanium for Advanced Cybersecurity Defense",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132782253738471737",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132782253738471737",
+      "title": "X news summary: Tech Leaders Declare AI Singularity Has Arrived",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132495151448658276",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132495151448658276",
+      "title": "X news summary: Elon Musk Declares We Are in the Singularity",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2133318604129194157",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133318604129194157",
+      "title": "X news summary: Experts May Underestimate AI's Boost to Scientific Progress",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132474855794630989",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132474855794630989",
+      "title": "X news summary: Anthropic CEO Warns of Rogue AI Internet Takeover by 2027",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132976543525941281",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132976543525941281",
+      "title": "X news summary: Anthropic Researcher Warns AI Could Obsolete Most Jobs in Three Years",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2133224490821976121",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133224490821976121",
+      "title": "X news summary: AI-Exposed Workers Grow More Pessimistic on Job Security",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132955894770184341",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132955894770184341",
+      "title": "X news summary: Sam Altman Proposes AI Tokens as Universal Basic Wealth",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2133340698967724248",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133340698967724248",
+      "title": "X news summary: Developers Debate Vibe Coding's Role in Software Creation",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2133209835965747317",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133209835965747317",
+      "title": "X news summary: College Students Skip Classes for Silicon Valley Jobs Using AI and 'Vibeschooling'",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2133251609689829656",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133251609689829656",
+      "title": "X news summary: Arm and Anthropic Team Up on Safer AI Hardware Standard",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132886037038825503",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132886037038825503",
+      "title": "X news summary: All Purpose Launches with $180M to Build Teams of AI Agents",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2133099034323681710",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133099034323681710",
+      "title": "X news summary: Junhan Sun Claims Breakthrough in Yann LeCun's JEPA Architecture",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2132886038074863838",
+      "type": "x",
+      "url": "https://x.com/i/trending/2132886038074863838",
+      "title": "X news summary: India Unveils Armed Humanoid Robot Taara at Army Event",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#习近平圆满结束出席G20峰会#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%86%E6%BB%A1%E7%BB%93%E6%9D%9F%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%23",
+      "title": "#习近平圆满结束出席G20峰会#",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:两场峰会中国主张如一",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80",
+      "title": "两场峰会中国主张如一",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:外卖员回应雪天别点外卖",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%E9%9B%AA%E5%A4%A9%E5%88%AB%E7%82%B9%E5%A4%96%E5%8D%96",
+      "title": "外卖员回应雪天别点外卖",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:华春莹再度出任外交部新闻发言人",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E6%98%A5%E8%8E%B9%E5%86%8D%E5%BA%A6%E5%87%BA%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E6%96%B0%E9%97%BB%E5%8F%91%E8%A8%80%E4%BA%BA",
+      "title": "华春莹再度出任外交部新闻发言人",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:印度公布军用人形机器人",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%B8%83%E5%86%9B%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA",
+      "title": "印度公布军用人形机器人",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:GPT6.3Astra读唇语",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=GPT6.3Astra%E8%AF%BB%E5%94%87%E8%AF%AD",
+      "title": "GPT6.3Astra读唇语",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:高市早苗被35分钟日美会谈泼冷水",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%A2%AB35%E5%88%86%E9%92%9F%E6%97%A5%E7%BE%8E%E4%BC%9A%E8%B0%88%E6%B3%BC%E5%86%B7%E6%B0%B4",
+      "title": "高市早苗被35分钟日美会谈泼冷水",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:台独遭当头暴击",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%B0%E7%8B%AC%E9%81%AD%E5%BD%93%E5%A4%B4%E6%9A%B4%E5%87%BB",
+      "title": "台独遭当头暴击",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:博主晒百万捐款截图实际捐一毛",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%9A%E4%B8%BB%E6%99%92%E7%99%BE%E4%B8%87%E6%8D%90%E6%AC%BE%E6%88%AA%E5%9B%BE%E5%AE%9E%E9%99%85%E6%8D%90%E4%B8%80%E6%AF%9B",
+      "title": "博主晒百万捐款截图实际捐一毛",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:女子带狗吃自助火锅门店永久关停",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%90%83%E8%87%AA%E5%8A%A9%E7%81%AB%E9%94%85%E9%97%A8%E5%BA%97%E6%B0%B8%E4%B9%85%E5%85%B3%E5%81%9C",
+      "title": "女子带狗吃自助火锅门店永久关停",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:圆明园出现罕见冰蝴蝶景观",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E5%86%B0%E8%9D%B4%E8%9D%B6%E6%99%AF%E8%A7%82",
+      "title": "圆明园出现罕见冰蝴蝶景观",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:明年AI带来的冲击感将是今年十倍",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%98%8E%E5%B9%B4AI%E5%B8%A6%E6%9D%A5%E7%9A%84%E5%86%B2%E5%87%BB%E6%84%9F%E5%B0%86%E6%98%AF%E4%BB%8A%E5%B9%B4%E5%8D%81%E5%80%8D",
+      "title": "明年AI带来的冲击感将是今年十倍",
+      "note": "Anthropic 联合创始人杰克·克拉克采访中的说法，12 月 16 日早报 X 一节写过同一说法。",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "yt:GYrXuzZLoP4",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
+      "title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
+      "channel": "a16z",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "yt:cvQpGNXe4kw",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=cvQpGNXe4kw",
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "channel": "All-In Podcast",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "yt:ASQOSHacnS8",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=ASQOSHacnS8",
+      "title": "Building AI agents with Angie Jones",
+      "channel": "The Pragmatic Engineer",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17",
+      "status": "covered"
+    },
+    {
+      "id": "story:afd-saxony-anhalt-government-2026-12",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "first_brief": "2026-12-16",
+      "status": "update",
+      "note": "补记：12 月 16 日早报写过但未写入 seen.json。 2026-12-17 续报：《纽约时报》报道 AfD 在该州投票决定取消与公共广播机构的合同。",
+      "urls": [
+        "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html"
+      ],
+      "last_brief": "2026-12-17"
+    },
+    {
+      "id": "weibo:民航局回应充电宝新规",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84",
+      "title": "民航局回应充电宝新规",
+      "status": "update",
+      "note": "续报：充电宝乘机规定征求意见稿的后续，民航局回应过渡期。",
+      "first_brief": "2026-12-17",
+      "last_brief": "2026-12-17"
     }
   ]
 }
