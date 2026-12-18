@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
-  "source_brief": "2026-12-18",
+  "updated": "2026-12-19",
+  "source_brief": "2026-12-19",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -1228,10 +1228,11 @@
       "url": "https://www.bbc.co.uk/news/articles/ckx27v6dpjz0o",
       "urls": [
         "https://www.nytimes.com/2026/11/16/world/europe/russia-ukraine-winter-campaign.html",
-        "https://www.bbc.co.uk/news/articles/c6x29gn4pdn9o"
+        "https://www.bbc.co.uk/news/articles/c6x29gn4pdn9o",
+        "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
       ],
       "first_brief": "2026-11-17",
-      "last_brief": "2026-11-22",
+      "last_brief": "2026-12-19",
       "status": "update"
     },
     {
@@ -16482,8 +16483,12 @@
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
       "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
       "first_brief": "2026-12-06",
-      "last_brief": "2026-12-06",
-      "status": "covered"
+      "last_brief": "2026-12-19",
+      "status": "update",
+      "note": "2026-12-19 续报：曼乔内被判处 35 年以上联邦监禁，另有 5 年监督释放；州级审判仍待进行。",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
@@ -17102,12 +17107,13 @@
         "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
         "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
         "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o",
-        "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang"
+        "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
+        "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/simp"
       ],
       "first_brief": "2026-12-07",
-      "last_brief": "2026-12-16",
+      "last_brief": "2026-12-19",
       "status": "update",
-      "note": "2026-12-09 续报：法医认定死于他杀后，17 岁少年指控由谋杀未遂升级为谋杀；BBC 援引媒体报道称 13 岁男孩指控也升级为谋杀。 2026-12-14 续报：美国各地悼念集会，家人抵达美国并呼吁团结，预计出席葬礼。 2026-12-15 续报：涉案少年对谋杀指控表示不认罪。 2026-12-16 续报：纽约州州长宣布投入 3.5 亿美元增设地铁闸机。"
+      "note": "2026-12-09 续报：法医认定死于他杀后，17 岁少年指控由谋杀未遂升级为谋杀；BBC 援引媒体报道称 13 岁男孩指控也升级为谋杀。 2026-12-14 续报：美国各地悼念集会，家人抵达美国并呼吁团结，预计出席葬礼。 2026-12-15 续报：涉案少年对谋杀指控表示不认罪。 2026-12-16 续报：纽约州州长宣布投入 3.5 亿美元增设地铁闸机。 2026-12-19 续报：法官下令释放涉案 15 岁少女；12 月 18 日在布鲁克林举行告别式并出殡。"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
@@ -23472,11 +23478,12 @@
       "title": "北京市昌平区第七届人民代表大会第一次会议举行预备会议",
       "district": "changping",
       "urls": [
-        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121518594985880/index.html"
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121518594985880/index.html",
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817204378802/index.html"
       ],
       "first_brief": "2026-12-16",
-      "last_brief": "2026-12-16",
-      "status": "covered"
+      "last_brief": "2026-12-19",
+      "status": "update"
     },
     {
       "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121518083175115/index.html",
@@ -24304,14 +24311,14 @@
       "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/1022455/2026121608331886117/index.html",
       "title": "中国人民政治协商会议北京市昌平区第七届委员会第一次会议开幕",
       "district": "changping",
-      "status": "covered",
+      "status": "update",
       "urls": [
         "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121518262415093/index.html",
         "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121617053699691/index.html",
         "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618573554644/index.html"
       ],
       "first_brief": "2026-12-17",
-      "last_brief": "2026-12-17"
+      "last_brief": "2026-12-19"
     },
     {
       "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618022511504/index.html",
@@ -24319,14 +24326,15 @@
       "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618022511504/index.html",
       "title": "北京市昌平区第七届人民代表大会第一次会议各代表团审议政府工作报告",
       "district": "changping",
-      "status": "covered",
+      "status": "update",
       "urls": [
         "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618024257043/index.html",
         "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121620134144274/index.html",
-        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618143789165/index.html"
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121618143789165/index.html",
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817204378802/index.html"
       ],
       "first_brief": "2026-12-17",
-      "last_brief": "2026-12-17"
+      "last_brief": "2026-12-19"
     },
     {
       "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026121616103827332/index.html",
@@ -24491,8 +24499,9 @@
       "url": "https://annas-archive.gl/",
       "title": "The end of Anna's Archive",
       "first_brief": "2026-12-17",
-      "last_brief": "2026-12-17",
-      "status": "covered"
+      "last_brief": "2026-12-19",
+      "status": "update",
+      "urls": []
     },
     {
       "id": "hn:50921547",
@@ -25294,9 +25303,12 @@
       "type": "news",
       "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
       "title": "At least 13 killed by mudslide in Peruvian Andes",
-      "status": "covered",
+      "status": "update",
       "first_brief": "2026-12-18",
-      "last_brief": "2026-12-18"
+      "last_brief": "2026-12-19",
+      "urls": [
+        "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
@@ -25903,6 +25915,1022 @@
       "status": "covered",
       "first_brief": "2026-12-18",
       "last_brief": "2026-12-18"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/zcwj/202612/t20261218_4840940.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/zcwj/202612/t20261218_4840940.shtml",
+      "title": "北京市海淀区人民政府关于印发《海淀区“十五五”时期城市更新规划》的通知",
+      "district": "haidian",
+      "urls": [
+        "https://zyk.bjhd.gov.cn/zwdt/zcjd/202612/t20261218_4840942.shtml"
+      ],
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/ygk/202612/t20261218_4841049.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/ygk/202612/t20261218_4841049.shtml",
+      "title": "关于对《海淀高质量孵化器管理办法（2026年修订）》公开征集意见的公告",
+      "district": "haidian",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261218_4840907.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261218_4840907.shtml",
+      "title": "区领导围绕“落实区第十四次党代会精神，以高质量党建引领高质量发展”调研社会工作",
+      "district": "haidian",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/bmdt/202612/t20261218_4840955.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/bmdt/202612/t20261218_4840955.shtml",
+      "title": "海淀探索大中小学艺术疗愈协同育人新路径",
+      "district": "haidian",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/jzdt/202612/t20261218_4840958.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/jzdt/202612/t20261218_4840958.shtml",
+      "title": "“长河共读”荣获2026年市、区两级“终身学习品牌项目”",
+      "district": "haidian",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121720252375615/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121720252375615/index.html",
+      "title": "中国人民政治协商会议北京市昌平区第七届委员会第一次会议闭幕",
+      "district": "changping",
+      "status": "update",
+      "note": "2026-12-19 续报：区政协七届一次会议 12 月 17 日闭幕并宣布选举结果。",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817204378802/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817204378802/index.html",
+      "title": "北京市昌平区第七届人民代表大会第一次会议主席团举行第七次会议",
+      "district": "changping",
+      "status": "update",
+      "note": "2026-12-19 续报：主席团确定选举结果，大会 12 月 18 日通过各项决议。",
+      "urls": [
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121820300980278/index.html",
+        "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121719325017869/index.html"
+      ],
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121714012727852/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121714012727852/index.html",
+      "title": "昌平合成生物制造产业收入，今年破百亿！",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026121809464735319/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026121809464735319/index.html",
+      "title": "17家！昌平新增一批北京市创新型中小企业",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121716455212337/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121716455212337/index.html",
+      "title": "东小口镇联合夜查渣土车 回应群众诉求",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817201360107/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817201360107/index.html",
+      "title": "从“追声”到“降噪” 北七家镇望都新地社区用心抚平邻里隔阂",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "story:crimea-bridge-strike-2026-12-18",
+      "type": "story",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "status": "update",
+      "note": "2026-12-19 续报：俄罗斯称乌克兰再次袭击克里米亚大桥，列车一度停运；11 月的克里米亚大桥遇袭此前已写过。",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "urls": [
+        "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html"
+      ],
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "urls": [
+        "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+        "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+      ],
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c64gnge034p7o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police"
+      ],
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/simp",
+      "title": "美国国会通过法案禁售中国汽车至2042年",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/simp",
+      "title": "美国人口成长率创有纪录以来最低 迁出移民首次超过迁入",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "story:japan-new-security-documents-record-defence-2026-12",
+      "type": "story",
+      "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+      "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+      "urls": [
+        "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+      ],
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "title": "Germany Gives Vast New Powers to Intelligence Agencies",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
+      "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
+      "status": "update",
+      "note": "2026-12-19：12 月初写过贝鲁特抗议，本条为夜间冲突后续。",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+      "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+      "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "type": "news",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "status": "update",
+      "note": "2026-12-19 续报：12 月 18 日写过至少 13 人死亡，本条标题为 21 人。",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "type": "news",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "story:dune-part-three-china-preview-cancelled-2026-12",
+      "type": "story",
+      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
+      "title": "US man who faced nine execution dates told by judge he can walk free from court",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50951237",
+      "type": "hn",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "title": "Long Live Anna's Archive",
+      "note": "Anna's Archive 关停（12 月 17 日已写）的后续。",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50955002",
+      "type": "hn",
+      "url": "https://project-elyx.github.io/ATor/",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "note": "Anna's Archive 关停（12 月 17 日已写）的后续。",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50953587",
+      "type": "hn",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "Gemini Helium",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50953345",
+      "type": "hn",
+      "url": "https://github.com/anthropics/rattle",
+      "title": "Anthropic's Rattle Language",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50948647",
+      "type": "hn",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50950000",
+      "type": "hn",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "title": "IP address retention by ISPs approved in Germany",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50953208",
+      "type": "hn",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50955223",
+      "type": "hn",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50951711",
+      "type": "hn",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50951802",
+      "type": "hn",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "title": "The Future of Libjpeg-Turbo",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50957123",
+      "type": "hn",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50954980",
+      "type": "hn",
+      "url": "https://github.com/emberian/swarmholler",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "note": "Anna's Archive 关停（12 月 17 日已写）的后续。",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50957517",
+      "type": "hn",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "title": "Muse Glimmer 1.5",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50956530",
+      "type": "hn",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50952346",
+      "type": "hn",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50955630",
+      "type": "hn",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50957554",
+      "type": "hn",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50954030",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50957204",
+      "type": "hn",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "note": "与 12 月 17 日写过的 Redis 安全事件为同一事件。",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50957790",
+      "type": "hn",
+      "url": "https://portwatch-vi.xyz/",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50942995",
+      "type": "hn",
+      "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50953837",
+      "type": "hn",
+      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50957839",
+      "type": "hn",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "title": "Immich v4.0",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50950472",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50956647",
+      "type": "hn",
+      "url": "https://bongo.cat/",
+      "title": "Bongo Cat",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50953555",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50953555",
+      "title": "Ask HN: Intentional Typos on HN?",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50903730",
+      "type": "hn",
+      "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
+      "title": "I Love APL and Tacit Programming [video]",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50957129",
+      "type": "hn",
+      "url": "https://subjective.work/blog/piskuit/en.html",
+      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50931992",
+      "type": "hn",
+      "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
+      "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "hn:50950255",
+      "type": "hn",
+      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trending:2134051559050715319",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134051559050715319",
+      "title": "X news summary: U.S. Adds 47 Entities to Trade Blacklist Over AI Chip Diversion to China",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trending:2134035953945596254",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134035953945596254",
+      "title": "X news summary: OpenAI Report Reveals Researchers Often Can't Explain AI Agents' Key Decisions",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trending:2133632302785994928",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133632302785994928",
+      "title": "X news summary: Claude Launches Quick Write for Dictation Across Desktop Apps",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trending:2134020370080391561",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134020370080391561",
+      "title": "X news summary: OpenAI Launches ChatGPT for Marketing Workspace",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trending:2134062127623414043",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134062127623414043",
+      "title": "X news summary: OpenAI Models Build Custom Chip Kernels in 28 Hours",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trending:2133777932321472704",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133777932321472704",
+      "title": "X news summary: US Banks Face AI-Driven Cyberattacks at DEFCON 1 Alert Level",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trending:2133774627939721280",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133774627939721280",
+      "title": "X news summary: Study Finds AI Homework Help Hurts Chinese Students' Exam Scores",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trending:2133838652128326131",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133838652128326131",
+      "title": "X news summary: Huawei Targets Over 2 Million AI Chip Shipments in 2027 Amid Memory Shortages",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trending:2134056818855043098",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134056818855043098",
+      "title": "X news summary: Anthropic CEO Compares AI Claude to Golden Retriever",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trending:2133752867605582295",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133752867605582295",
+      "title": "X news summary: Eric Raymond Calls AI Bans in Open Source Deeply Stupid",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trending:2133998534798241963",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133998534798241963",
+      "title": "X news summary: TLA-ts Tool Uncovers 1,000 Bugs in Top TypeScript Projects",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trend:luigi-mangione",
+      "type": "x",
+      "url": "https://x.com/search?q=Luigi%20Mangione",
+      "title": "Luigi Mangione (X worldwide/US trend)",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trend:gemini-helium",
+      "type": "x",
+      "url": "https://x.com/search?q=Gemini%20Helium",
+      "title": "Gemini Helium (X worldwide/US trend)",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "x:trend:muse-glimmer-1.5",
+      "type": "x",
+      "url": "https://x.com/search?q=Muse%20Glimmer%201.5",
+      "title": "Muse Glimmer 1.5 (X worldwide/US trend)",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:2027年三农工作怎么干",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=2027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2",
+      "title": "2027年三农工作怎么干",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:日本北海道7.2级地震",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%937.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
+      "title": "日本北海道7.2级地震",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:日本北海道7.2级地震现场画面",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%937.2%E7%BA%A7%E5%9C%B0%E9%9C%87%E7%8E%B0%E5%9C%BA%E7%94%BB%E9%9D%A2",
+      "title": "日本北海道7.2级地震现场画面",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:外交部连发4个严重",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%96%E4%BA%A4%E9%83%A8%E8%BF%9E%E5%8F%914%E4%B8%AA%E4%B8%A5%E9%87%8D",
+      "title": "外交部连发4个严重",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:章莹颖遇害近10年连头发都找不到",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B3%E8%BF%9110%E5%B9%B4%E8%BF%9E%E5%A4%B4%E5%8F%91%E9%83%BD%E6%89%BE%E4%B8%8D%E5%88%B0",
+      "title": "章莹颖遇害近10年连头发都找不到",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:章莹颖父亲想到女儿还在垃圾场就愧疚",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%88%B6%E4%BA%B2%E6%83%B3%E5%88%B0%E5%A5%B3%E5%84%BF%E8%BF%98%E5%9C%A8%E5%9E%83%E5%9C%BE%E5%9C%BA%E5%B0%B1%E6%84%A7%E7%96%9A",
+      "title": "章莹颖父亲想到女儿还在垃圾场就愧疚",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:917吨猪肉跨三省无人拦",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=917%E5%90%A8%E7%8C%AA%E8%82%89%E8%B7%A8%E4%B8%89%E7%9C%81%E6%97%A0%E4%BA%BA%E6%8B%A6",
+      "title": "917吨猪肉跨三省无人拦",
+      "note": "哈尔滨病死猪肉事件，12 月 18 日早报写过官方通报。",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:因男方是试管婴儿退婚合理吗",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%A0%E7%94%B7%E6%96%B9%E6%98%AF%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E9%80%80%E5%A9%9A%E5%90%88%E7%90%86%E5%90%97",
+      "title": "因男方是试管婴儿退婚合理吗",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:男子订婚后因是试管婴儿被退婚",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E8%AE%A2%E5%A9%9A%E5%90%8E%E5%9B%A0%E6%98%AF%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E8%A2%AB%E9%80%80%E5%A9%9A",
+      "title": "男子订婚后因是试管婴儿被退婚",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:劲牌AI转型不裁员还涨薪",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%8A%B2%E7%89%8CAI%E8%BD%AC%E5%9E%8B%E4%B8%8D%E8%A3%81%E5%91%98%E8%BF%98%E6%B6%A8%E8%96%AA",
+      "title": "劲牌AI转型不裁员还涨薪",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:沙丘3点映退票",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%B2%99%E4%B8%983%E7%82%B9%E6%98%A0%E9%80%80%E7%A5%A8",
+      "title": "沙丘3点映退票",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:大多数985高校已本研倒挂",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E5%A4%9A%E6%95%B0985%E9%AB%98%E6%A0%A1%E5%B7%B2%E6%9C%AC%E7%A0%94%E5%80%92%E6%8C%82",
+      "title": "大多数985高校已本研倒挂",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:网贷坦白金额只有实际十分之一",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E8%B4%B7%E5%9D%A6%E7%99%BD%E9%87%91%E9%A2%9D%E5%8F%AA%E6%9C%89%E5%AE%9E%E9%99%85%E5%8D%81%E5%88%86%E4%B9%8B%E4%B8%80",
+      "title": "网贷坦白金额只有实际十分之一",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:高学历不迁就低薪资是在救所有人",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E5%AD%A6%E5%8E%86%E4%B8%8D%E8%BF%81%E5%B0%B1%E4%BD%8E%E8%96%AA%E8%B5%84%E6%98%AF%E5%9C%A8%E6%95%91%E6%89%80%E6%9C%89%E4%BA%BA",
+      "title": "高学历不迁就低薪资是在救所有人",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:Anthropic砸1亿美元求科学家验AI猜想",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=Anthropic%E7%A0%B81%E4%BA%BF%E7%BE%8E%E5%85%83%E6%B1%82%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%AA%8CAI%E7%8C%9C%E6%83%B3",
+      "title": "Anthropic砸1亿美元求科学家验AI猜想",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:考研",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94",
+      "title": "考研",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:考研时间",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%97%B6%E9%97%B4",
+      "title": "考研时间",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:#习近平总书记心系乡村全面振兴#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BF%83%E7%B3%BB%E4%B9%A1%E6%9D%91%E5%85%A8%E9%9D%A2%E6%8C%AF%E5%85%B4%23",
+      "title": "#习近平总书记心系乡村全面振兴#",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:QQ音乐2026年度单曲播放量TOP50",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=QQ%E9%9F%B3%E4%B9%902026%E5%B9%B4%E5%BA%A6%E5%8D%95%E6%9B%B2%E6%92%AD%E6%94%BE%E9%87%8FTOP50",
+      "title": "QQ音乐2026年度单曲播放量TOP50",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:刘宇宁回丹东哭了",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%AE%87%E5%AE%81%E5%9B%9E%E4%B8%B9%E4%B8%9C%E5%93%AD%E4%BA%86",
+      "title": "刘宇宁回丹东哭了",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:虞书欣喝水出神图",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E8%99%9E%E4%B9%A6%E6%AC%A3%E5%96%9D%E6%B0%B4%E5%87%BA%E7%A5%9E%E5%9B%BE",
+      "title": "虞书欣喝水出神图",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:曝短剧演员赵早儿死因",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E7%9F%AD%E5%89%A7%E6%BC%94%E5%91%98%E8%B5%B5%E6%97%A9%E5%84%BF%E6%AD%BB%E5%9B%A0",
+      "title": "曝短剧演员赵早儿死因",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:孔刘宋慧乔新剧半裸镜头",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%AD%94%E5%88%98%E5%AE%8B%E6%85%A7%E4%B9%94%E6%96%B0%E5%89%A7%E5%8D%8A%E8%A3%B8%E9%95%9C%E5%A4%B4",
+      "title": "孔刘宋慧乔新剧半裸镜头",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:后会友期观众不满节目组",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%A7%82%E4%BC%97%E4%B8%8D%E6%BB%A1%E8%8A%82%E7%9B%AE%E7%BB%84",
+      "title": "后会友期观众不满节目组",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:樊振东3比0拉罗什",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%A8%8A%E6%8C%AF%E4%B8%9C3%E6%AF%940%E6%8B%89%E7%BD%97%E4%BB%80",
+      "title": "樊振东3比0拉罗什",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:刘德华与妻子低调同框十指紧扣",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%BE%B7%E5%8D%8E%E4%B8%8E%E5%A6%BB%E5%AD%90%E4%BD%8E%E8%B0%83%E5%90%8C%E6%A1%86%E5%8D%81%E6%8C%87%E7%B4%A7%E6%89%A3",
+      "title": "刘德华与妻子低调同框十指紧扣",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:TFBOYS 私下聚会",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=TFBOYS%20%E7%A7%81%E4%B8%8B%E8%81%9A%E4%BC%9A",
+      "title": "TFBOYS 私下聚会",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:泡泡玛特 星星人",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9%20%E6%98%9F%E6%98%9F%E4%BA%BA",
+      "title": "泡泡玛特 星星人",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:检疫犬发现香蕉高兴到打滚",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%A3%80%E7%96%AB%E7%8A%AC%E5%8F%91%E7%8E%B0%E9%A6%99%E8%95%89%E9%AB%98%E5%85%B4%E5%88%B0%E6%89%93%E6%BB%9A",
+      "title": "检疫犬发现香蕉高兴到打滚",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:牙线估计没有几个人能用对",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%99%E7%BA%BF%E4%BC%B0%E8%AE%A1%E6%B2%A1%E6%9C%89%E5%87%A0%E4%B8%AA%E4%BA%BA%E8%83%BD%E7%94%A8%E5%AF%B9",
+      "title": "牙线估计没有几个人能用对",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:在外裤里穿宽松的裤子才会暖和",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%9C%A8%E5%A4%96%E8%A3%A4%E9%87%8C%E7%A9%BF%E5%AE%BD%E6%9D%BE%E7%9A%84%E8%A3%A4%E5%AD%90%E6%89%8D%E4%BC%9A%E6%9A%96%E5%92%8C",
+      "title": "在外裤里穿宽松的裤子才会暖和",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "weibo:梁杰财葬礼",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2%E8%91%AC%E7%A4%BC",
+      "title": "梁杰财葬礼",
+      "status": "update",
+      "note": "2026-12-19 续报：梁杰财案。",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "yt:5AC_gIAjrtg",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
+      "title": "Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes | Latent Space",
+      "channel": "Latent Space",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
+    },
+    {
+      "id": "yt:TBuAG_EuwH4",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
+      "title": "How Blue Owl Went From Lending Money to Building Data Centers With Meta | a16z",
+      "channel": "a16z",
+      "status": "covered",
+      "first_brief": "2026-12-19",
+      "last_brief": "2026-12-19"
     }
   ]
 }
