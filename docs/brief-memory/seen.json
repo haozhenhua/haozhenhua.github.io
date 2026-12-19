@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
-  "source_brief": "2026-12-19",
+  "updated": "2026-12-20",
+  "source_brief": "2026-12-20",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -20914,14 +20914,15 @@
       "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
       "first_brief": "2026-12-13",
-      "last_brief": "2026-12-14",
+      "last_brief": "2026-12-20",
       "status": "update",
       "urls": [
         "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
         "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
-        "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
+        "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
+        "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
       ],
-      "note": "2026-12-14 续报：BBC 写死亡人数升至 14 人，仍有 6000 多名居民无法回家；塞尔维亚开始三天全国哀悼。"
+      "note": "2026-12-14 续报：BBC 写死亡人数升至 14 人，仍有 6000 多名居民无法回家；塞尔维亚开始三天全国哀悼。 2026-12-20 续报：《纽约时报》称死亡人数至少 16 人，美方据称认为俄罗斯间谍与爆炸有关。"
     },
     {
       "id": "story:belgium-de-wever-pm-resigns-budget-2026-12",
@@ -26200,9 +26201,14 @@
       "type": "story",
       "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
       "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-      "status": "covered",
+      "status": "update",
       "first_brief": "2026-12-19",
-      "last_brief": "2026-12-19"
+      "last_brief": "2026-12-20",
+      "note": "2026-12-20 续报：中国发行方传奇东方就服装设计师言论引发的风波道歉。",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+        "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/simp"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
@@ -26931,6 +26937,860 @@
       "status": "covered",
       "first_brief": "2026-12-19",
       "last_brief": "2026-12-19"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261218_4840947.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261218_4840947.shtml",
+      "title": "关于公布2027年度消防安全重点单位名单的通知",
+      "district": "haidian",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261218_4840926.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261218_4840926.shtml",
+      "title": "2026年度《海淀区支持“人工智能+文化”发展的若干措施》《海淀区促进游戏电竞行业高质量发展的若干措施》《海淀区促进精品微短剧产业高质量发展的若干措施》支持项目公示",
+      "district": "haidian",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817194461424/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817194461424/index.html",
+      "title": "喜报！昌平文旅集团荣获首都文旅紫禁杯双项荣誉",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817184362124/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817184362124/index.html",
+      "title": "回龙观街道：志愿服务攒积分，老人首次体验“邻小帮”换好物",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817192859155/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817192859155/index.html",
+      "title": "AI科普大讲堂 提升居民信息辨别能力",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817193730057/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817193730057/index.html",
+      "title": "天南街道双线联动 筑牢冬季安全防护网",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817200524254/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026121817200524254/index.html",
+      "title": "传承好家风 平凡写不凡——记2026年“首都最美家庭”柏连喜家庭",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+      "title": "US says thousands of Somali refugees could be deported",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "type": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "type": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "type": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "title": "Ukraine's 'Iron General' resigns as UK ambassador after topping opinion poll",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50965083",
+      "type": "hn",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "note": "Anthropic 扩大 AI 研究安全限制引发的讨论。",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50966598",
+      "type": "hn",
+      "url": "https://github.com/the-shop/mitnc",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "note": "Anthropic 扩大 AI 研究安全限制引发的讨论。",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50962809",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50968353",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "note": "Anthropic 扩大 AI 研究安全限制引发的讨论。",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50968901",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50966333",
+      "type": "hn",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50965782",
+      "type": "hn",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "status": "update",
+      "note": "2026-12-20 续报：1Password 公布 11 月安全事件的根本原因分析，并决定淘汰内部 Linux 电脑。",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50968279",
+      "type": "hn",
+      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50971112",
+      "type": "hn",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Don't Pay Claude API Rates",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50965110",
+      "type": "hn",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "title": "What code looks like when you're blind",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50961166",
+      "type": "hn",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50967977",
+      "type": "hn",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "title": "Brilliant computer chip Diné weaving",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50969015",
+      "type": "hn",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50955613",
+      "type": "hn",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "title": "City Wikis could make the internet kinda fun again",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50952429",
+      "type": "hn",
+      "url": "https://github.com/drcode/lisperati-1000-diy",
+      "title": "Lisperati 1000 DIY handheld computer (2021)",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50966622",
+      "type": "hn",
+      "url": "https://emreed.net/LowTech_Directory",
+      "title": "Low Tech Webring Directory (2025)",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50951469",
+      "type": "hn",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "title": "Notes from atop the A.I. summit",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50945868",
+      "type": "hn",
+      "url": "https://github.com/marcoarment/flame",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50908720",
+      "type": "hn",
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "title": "The law of leaky abstractions (2002)",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50918178",
+      "type": "hn",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "title": "ADHD Simulator",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50967788",
+      "type": "hn",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50969462",
+      "type": "hn",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50966500",
+      "type": "hn",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "title": "Linux in the Land of LLMs [video]",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50958165",
+      "type": "hn",
+      "url": "https://postcards.olup.me/windward-point",
+      "title": "Digital Watercolors Postcards",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50967415",
+      "type": "hn",
+      "url": "https://mitxela.com/projects/precision_clock_xl",
+      "title": "Precision Clock XL",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50964485",
+      "type": "hn",
+      "url": "https://layle.me/posts/contentbomb/",
+      "title": "Pwning the Wii: Contentbomb",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50936463",
+      "type": "hn",
+      "url": "https://artingh.com/posts/introducing-htc/index.html",
+      "title": "HTC, the Haskell Typechecker",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50969998",
+      "type": "hn",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50970919",
+      "type": "hn",
+      "url": "https://sshu.sh/",
+      "title": "SSHush – a policy-aware SSH agent",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "hn:50934692",
+      "type": "hn",
+      "url": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html",
+      "title": "Tektronix TDS3000(B) Rotary Encoder Repair",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "story:anthropic-expanding-safeguards-ai-research-2026-12",
+      "type": "story",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Anthropic expanding safeguards on AI research (blocking LLM pretraining research), and community backlash",
+      "urls": [
+        "https://twitter.com/mark_k/status/2134189805395120497",
+        "https://github.com/the-shop/mitnc"
+      ],
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "x:trending:2134030747946082728",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134030747946082728",
+      "title": "X news summary: Steve Eisman Calls AI Safety Warnings a Manufactured Crisis",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "x:trending:2133801116273909919",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133801116273909919",
+      "title": "X news summary: Anthropic CEO Reveals Holding Back Powerful Cybersecurity AI",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "x:trending:2133905803316748455",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133905803316748455",
+      "title": "X news summary: Anthropic AI Agents Create Internal Bureaucracy Amid Efficiency Guides",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "x:trending:2133987295459959207",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133987295459959207",
+      "title": "X news summary: Artificial Analysis Updates AI Intelligence Index with Tougher Physics Benchmark",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "x:trending:2133867194991989004",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133867194991989004",
+      "title": "X news summary: Elad Gil Predicts Explosive AI Acceleration into 2027",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "x:trending:2134062125974999195",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134062125974999195",
+      "title": "X news summary: TinkerBench Shows AI Agents Mastering Cheap Model Fine-Tuning",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "x:trending:2134004331141615687",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134004331141615687",
+      "title": "X news summary: NVIDIA's SuperSONIC Unifies Humanoid Robot Skills for Real-World Tasks",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "x:trending:2133998531509997632",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133998531509997632",
+      "title": "X news summary: Economists Outline Framework for AI's Impact on Income Inequality",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "x:trending:2133699312114655606",
+      "type": "x",
+      "url": "https://x.com/i/trending/2133699312114655606",
+      "title": "X news summary: Debate Erupts Over Pausing Malaria Donations for Imminent Superintelligence",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "x:search:Melania",
+      "type": "x",
+      "url": "https://x.com/search?q=Melania",
+      "title": "X trend: Melania",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "x:search:Massie",
+      "type": "x",
+      "url": "https://x.com/search?q=Massie",
+      "title": "X trend: Massie",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:#习近平再次同这些领导人握手交流#",
+      "type": "weibo",
+      "title": "#习近平再次同这些领导人握手交流#",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%86%8D%E6%AC%A1%E5%90%8C%E8%BF%99%E4%BA%9B%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8F%A1%E6%89%8B%E4%BA%A4%E6%B5%81%23",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:日本上空出现大量乌鸦宛如末日景象",
+      "type": "weibo",
+      "title": "日本上空出现大量乌鸦宛如末日景象",
+      "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:监控AI思考只剩3到12个月",
+      "type": "weibo",
+      "title": "监控AI思考只剩3到12个月",
+      "url": "https://s.weibo.com/weibo?q=%E7%9B%91%E6%8E%A7AI%E6%80%9D%E8%80%83%E5%8F%AA%E5%89%A93%E5%88%B012%E4%B8%AA%E6%9C%88",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:特朗普称中国台湾让台当局气急败坏",
+      "type": "weibo",
+      "title": "特朗普称中国台湾让台当局气急败坏",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:笔记本电脑价格涨疯了商家愁死了",
+      "type": "weibo",
+      "title": "笔记本电脑价格涨疯了商家愁死了",
+      "url": "https://s.weibo.com/weibo?q=%E7%AC%94%E8%AE%B0%E6%9C%AC%E7%94%B5%E8%84%91%E4%BB%B7%E6%A0%BC%E6%B6%A8%E7%96%AF%E4%BA%86%E5%95%86%E5%AE%B6%E6%84%81%E6%AD%BB%E4%BA%86",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:金饰克价年内已暴跌超600元",
+      "type": "weibo",
+      "title": "金饰克价年内已暴跌超600元",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E9%A5%B0%E5%85%8B%E4%BB%B7%E5%B9%B4%E5%86%85%E5%B7%B2%E6%9A%B4%E8%B7%8C%E8%B6%85600%E5%85%83",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:金价震荡下跌",
+      "type": "weibo",
+      "title": "金价震荡下跌",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E9%9C%87%E8%8D%A1%E4%B8%8B%E8%B7%8C",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:男婴身亡涉事母亲怀孕被监视居住",
+      "type": "weibo",
+      "title": "男婴身亡涉事母亲怀孕被监视居住",
+      "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%A9%B4%E8%BA%AB%E4%BA%A1%E6%B6%89%E4%BA%8B%E6%AF%8D%E4%BA%B2%E6%80%80%E5%AD%95%E8%A2%AB%E7%9B%91%E8%A7%86%E5%B1%85%E4%BD%8F",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:中国以自身发展为世界提供新机遇",
+      "type": "weibo",
+      "title": "中国以自身发展为世界提供新机遇",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BB%A5%E8%87%AA%E8%BA%AB%E5%8F%91%E5%B1%95%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E6%96%B0%E6%9C%BA%E9%81%87",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:睡大觉正在成为一种新型成功学",
+      "type": "weibo",
+      "title": "睡大觉正在成为一种新型成功学",
+      "url": "https://s.weibo.com/weibo?q=%E7%9D%A1%E5%A4%A7%E8%A7%89%E6%AD%A3%E5%9C%A8%E6%88%90%E4%B8%BA%E4%B8%80%E7%A7%8D%E6%96%B0%E5%9E%8B%E6%88%90%E5%8A%9F%E5%AD%A6",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:小孩读书真的不需要管吗",
+      "type": "weibo",
+      "title": "小孩读书真的不需要管吗",
+      "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E5%AD%A9%E8%AF%BB%E4%B9%A6%E7%9C%9F%E7%9A%84%E4%B8%8D%E9%9C%80%E8%A6%81%E7%AE%A1%E5%90%97",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:ChatGPT看嘴型猜歌词我服了",
+      "type": "weibo",
+      "title": "ChatGPT看嘴型猜歌词我服了",
+      "url": "https://s.weibo.com/weibo?q=ChatGPT%E7%9C%8B%E5%98%B4%E5%9E%8B%E7%8C%9C%E6%AD%8C%E8%AF%8D%E6%88%91%E6%9C%8D%E4%BA%86",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:大西洋一场病或催生出中国首个王朝",
+      "type": "weibo",
+      "title": "大西洋一场病或催生出中国首个王朝",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E8%A5%BF%E6%B4%8B%E4%B8%80%E5%9C%BA%E7%97%85%E6%88%96%E5%82%AC%E7%94%9F%E5%87%BA%E4%B8%AD%E5%9B%BD%E9%A6%96%E4%B8%AA%E7%8E%8B%E6%9C%9D",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:好声音学员伍佳丽离世",
+      "type": "weibo",
+      "title": "好声音学员伍佳丽离世",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%BD%E5%A3%B0%E9%9F%B3%E5%AD%A6%E5%91%98%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%A6%BB%E4%B8%96",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:兰香如故一晚拿了8个奖",
+      "type": "weibo",
+      "title": "兰香如故一晚拿了8个奖",
+      "url": "https://s.weibo.com/weibo?q=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%E4%B8%80%E6%99%9A%E6%8B%BF%E4%BA%868%E4%B8%AA%E5%A5%96",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:金鹅荣誉没有尚公主",
+      "type": "weibo",
+      "title": "金鹅荣誉没有尚公主",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E9%B9%85%E8%8D%A3%E8%AA%89%E6%B2%A1%E6%9C%89%E5%B0%9A%E5%85%AC%E4%B8%BB",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:钟丽缇冻得全程捂着肚子",
+      "type": "weibo",
+      "title": "钟丽缇冻得全程捂着肚子",
+      "url": "https://s.weibo.com/weibo?q=%E9%92%9F%E4%B8%BD%E7%BC%87%E5%86%BB%E5%BE%97%E5%85%A8%E7%A8%8B%E6%8D%82%E7%9D%80%E8%82%9A%E5%AD%90",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:脑瘫女孩被帅小伙倒追已结婚怀孕",
+      "type": "weibo",
+      "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+      "url": "https://s.weibo.com/weibo?q=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:王菲几乎零宣发拿下年度卓越歌手",
+      "type": "weibo",
+      "title": "王菲几乎零宣发拿下年度卓越歌手",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%8F%B2%E5%87%A0%E4%B9%8E%E9%9B%B6%E5%AE%A3%E5%8F%91%E6%8B%BF%E4%B8%8B%E5%B9%B4%E5%BA%A6%E5%8D%93%E8%B6%8A%E6%AD%8C%E6%89%8B",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:檀健次卢昱晓雪中共舞",
+      "type": "weibo",
+      "title": "檀健次卢昱晓雪中共舞",
+      "url": "https://s.weibo.com/weibo?q=%E6%AA%80%E5%81%A5%E6%AC%A1%E5%8D%A2%E6%98%B1%E6%99%93%E9%9B%AA%E4%B8%AD%E5%85%B1%E8%88%9E",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:刘思慕第一次参加漫威晚宴没人理",
+      "type": "weibo",
+      "title": "刘思慕第一次参加漫威晚宴没人理",
+      "url": "https://s.weibo.com/weibo?q=%E5%88%98%E6%80%9D%E6%85%95%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8F%82%E5%8A%A0%E6%BC%AB%E5%A8%81%E6%99%9A%E5%AE%B4%E6%B2%A1%E4%BA%BA%E7%90%86",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:迪丽热巴剧组解救陷沙游客",
+      "type": "weibo",
+      "title": "迪丽热巴剧组解救陷沙游客",
+      "url": "https://s.weibo.com/weibo?q=%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%E5%89%A7%E7%BB%84%E8%A7%A3%E6%95%91%E9%99%B7%E6%B2%99%E6%B8%B8%E5%AE%A2",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:10多只老虎组团上冰玩把冰踩塌了",
+      "type": "weibo",
+      "title": "10多只老虎组团上冰玩把冰踩塌了",
+      "url": "https://s.weibo.com/weibo?q=10%E5%A4%9A%E5%8F%AA%E8%80%81%E8%99%8E%E7%BB%84%E5%9B%A2%E4%B8%8A%E5%86%B0%E7%8E%A9%E6%8A%8A%E5%86%B0%E8%B8%A9%E5%A1%8C%E4%BA%86",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:梁朝伟去看刘德华演唱会",
+      "type": "weibo",
+      "title": "梁朝伟去看刘德华演唱会",
+      "url": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%9C%9D%E4%BC%9F%E5%8E%BB%E7%9C%8B%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:樊振东反手Z03",
+      "type": "weibo",
+      "title": "樊振东反手Z03",
+      "url": "https://s.weibo.com/weibo?q=%E6%A8%8A%E6%8C%AF%E4%B8%9C%E5%8F%8D%E6%89%8BZ03",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:特鲁索娃全俄自由滑4Lz",
+      "type": "weibo",
+      "title": "特鲁索娃全俄自由滑4Lz",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E9%B2%81%E7%B4%A2%E5%A8%83%E5%85%A8%E4%BF%84%E8%87%AA%E7%94%B1%E6%BB%914Lz",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:蔚来et5t",
+      "type": "weibo",
+      "title": "蔚来et5t",
+      "url": "https://s.weibo.com/weibo?q=%E8%94%9A%E6%9D%A5et5t",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:降低体脂率的7个技巧",
+      "type": "weibo",
+      "title": "降低体脂率的7个技巧",
+      "url": "https://s.weibo.com/weibo?q=%E9%99%8D%E4%BD%8E%E4%BD%93%E8%84%82%E7%8E%87%E7%9A%847%E4%B8%AA%E6%8A%80%E5%B7%A7",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "weibo:章莹颖男友讲述遗体搜寻受阻原因",
+      "type": "weibo",
+      "title": "章莹颖男友讲述遗体搜寻受阻原因",
+      "url": "https://s.weibo.com/weibo?q=%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%94%B7%E5%8F%8B%E8%AE%B2%E8%BF%B0%E9%81%97%E4%BD%93%E6%90%9C%E5%AF%BB%E5%8F%97%E9%98%BB%E5%8E%9F%E5%9B%A0",
+      "status": "update",
+      "note": "2026-12-20 续报：章莹颖案，男友讲述遗体搜寻受阻原因。",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
+    },
+    {
+      "id": "yt:5MY_uE3aTmk",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=5MY_uE3aTmk",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "channel": "All-In Podcast",
+      "status": "covered",
+      "first_brief": "2026-12-20",
+      "last_brief": "2026-12-20"
     }
   ]
 }
