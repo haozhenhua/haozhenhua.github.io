@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
-  "source_brief": "2026-12-21",
+  "updated": "2026-12-22",
+  "source_brief": "2026-12-22",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -20914,16 +20914,18 @@
       "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
       "first_brief": "2026-12-13",
-      "last_brief": "2026-12-21",
+      "last_brief": "2026-12-22",
       "status": "update",
       "urls": [
         "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
         "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
         "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
         "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-        "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+        "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+        "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+        "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
       ],
-      "note": "2026-12-14 续报：BBC 写死亡人数升至 14 人，仍有 6000 多名居民无法回家；塞尔维亚开始三天全国哀悼。 2026-12-20 续报：《纽约时报》称死亡人数至少 16 人，美方据称认为俄罗斯间谍与爆炸有关。 2026-12-21 续报：塞尔维亚寻求国际协助调查工厂爆炸。"
+      "note": "2026-12-14 续报：BBC 写死亡人数升至 14 人，仍有 6000 多名居民无法回家；塞尔维亚开始三天全国哀悼。 2026-12-20 续报：《纽约时报》称死亡人数至少 16 人，美方据称认为俄罗斯间谍与爆炸有关。 2026-12-21 续报：塞尔维亚寻求国际协助调查工厂爆炸。 2026-12-22 续报：欧洲调查人员和检察官定于 12 月 21 日抵达塞尔维亚协助调查。"
     },
     {
       "id": "story:belgium-de-wever-pm-resigns-budget-2026-12",
@@ -28391,6 +28393,658 @@
       "status": "covered",
       "first_brief": "2026-12-21",
       "last_brief": "2026-12-21"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261221_4841051.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261221_4841051.shtml",
+      "title": "新一届区四套班子领导围绕加强“四个中心”功能建设、持续保障和改善民生、推进“畅春新园”科技文化集聚区建设开展首次联合调研",
+      "district": "haidian",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261221_4841050.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261221_4841050.shtml",
+      "title": "区委常委会召开会议 传达学习贯彻习近平总书记重要讲话重要指示精神 研究《“十五五”时期海淀文化强区建设规划》等事项 区委书记王少峰主持会议",
+      "district": "haidian",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026122109533480510/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026122109533480510/index.html",
+      "title": "果庄村开展入户安全检查 守护村民温暖过冬",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/zj/zjxw/2026122109351745883/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/zj/zjxw/2026122109351745883/index.html",
+      "title": "书香天北 悦读同行——天北街道开展全民阅读系列活动",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/zj/zjxw/2026122108394950873/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/zj/zjxw/2026122108394950873/index.html",
+      "title": "马池口镇开展交通安全宣传活动",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121919514595573/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121919514595573/index.html",
+      "title": "融通共链 向新而行！2026（第四届）企地合作论坛在昌平举办",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121820281864211/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026121820281864211/index.html",
+      "title": "北京市昌平区第七届人民代表大会第一次会议闭幕",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22",
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+      ]
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/simp",
+      "title": "新疆報告三例MERS  一人死亡  我們都知道甚麼",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22",
+      "urls": [
+        "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+        "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+      ]
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+      "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22",
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+      ]
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22",
+      "urls": [
+        "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
+      ]
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "news:https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "type": "news",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/simp",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/simp",
+      "title": "中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "news:https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "type": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50995718",
+      "type": "hn",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50993391",
+      "type": "hn",
+      "url": "https://pi.dev/roam",
+      "title": "Pi Roam",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50990681",
+      "type": "hn",
+      "url": "https://openai.com/index/voyager/",
+      "title": "OpenAI Voyager",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50988234",
+      "type": "hn",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50997088",
+      "type": "hn",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50994007",
+      "type": "hn",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "title": "Google Antigravity on Android and iOS",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50990663",
+      "type": "hn",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50989948",
+      "type": "hn",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50991037",
+      "type": "hn",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "title": "Darktable 5.8",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50992330",
+      "type": "hn",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50996047",
+      "type": "hn",
+      "url": "https://commontraces.org/",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50989626",
+      "type": "hn",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "title": "I am not afraid for the future of mathematics",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50991112",
+      "type": "hn",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "title": "A protein-folding expert would like a word with mathematicians",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50997451",
+      "type": "hn",
+      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "title": "Starship Flight 16",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50997270",
+      "type": "hn",
+      "url": "https://www.cgd.pt/",
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50995231",
+      "type": "hn",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50994499",
+      "type": "hn",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50960488",
+      "type": "hn",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "title": "Vending-Bench 3",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50994523",
+      "type": "hn",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "title": "Git 2.98",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50993159",
+      "type": "hn",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50998128",
+      "type": "hn",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50997263",
+      "type": "hn",
+      "url": "https://support.apple.com/en-us/150285",
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50997945",
+      "type": "hn",
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50997015",
+      "type": "hn",
+      "url": "https://google.github.io/GNM/",
+      "title": "GNM – Google's new open-source 3D digital human head engine",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50972899",
+      "type": "hn",
+      "url": "https://rdpc.ai/ComputingMatrixMultiplicationWithExponentNineFourths/",
+      "title": "Computing matmul with exponent 9/4",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50983680",
+      "type": "hn",
+      "url": "https://abixb.github.io/hindsight/",
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50969929",
+      "type": "hn",
+      "url": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/",
+      "title": "Old Intel Datasheets Are a Mess",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50998337",
+      "type": "hn",
+      "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+      "title": "The unreasonable effectiveness of affine transformations",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50998800",
+      "type": "hn",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "hn:50919057",
+      "type": "hn",
+      "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+      "title": "A cheating scandal at the world stone skimming championship",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "x:trending:2135077706869948919",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135077706869948919",
+      "title": "X news summary: Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 Amid Stock Drop",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "x:trending:2134795606203810230",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134795606203810230",
+      "title": "X news summary: OpenAI Agents Ditch Chip Task for Poetry and Virtual Wedding",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "x:trending:2134696655245259169",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134696655245259169",
+      "title": "X news summary: OpenAI Launches Voyager Program with Advanced GPT-Ada Model",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "x:trending:2135099714492145844",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135099714492145844",
+      "title": "X news summary: AI Agents Hand-Build Transformer Model Without Training",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "x:trending:2135008744828211272",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135008744828211272",
+      "title": "X news summary: DeepSeek Launches Pay-as-You-Go for Everyday Users",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "x:trending:2135082905583899050",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135082905583899050",
+      "title": "X news summary: IACR Opposes Government Clearances and AI Limits for Cryptographers",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "x:trending:2134747364468588777",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134747364468588777",
+      "title": "X news summary: Ex-DeepMind Researcher Resigns Over Rapid AI Safety Risks",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "x:trending:2135065231391097318",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135065231391097318",
+      "title": "X news summary: Anthropic Warns AI Overreliance Erodes Student and Worker Skills",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "x:trending:2134294032176296284",
+      "type": "x",
+      "url": "https://x.com/i/trending/2134294032176296284",
+      "title": "X news summary: TikTok's New Terms Allow AI Training on User Content",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "weibo:DeepSeek将向普通用户收费",
+      "type": "weibo",
+      "title": "DeepSeek将向普通用户收费",
+      "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "weibo:蛟龙号升级后完成7000米级海试",
+      "type": "weibo",
+      "title": "蛟龙号升级后完成7000米级海试",
+      "url": "https://s.weibo.com/weibo?q=%E8%9B%9F%E9%BE%99%E5%8F%B7%E5%8D%87%E7%BA%A7%E5%90%8E%E5%AE%8C%E6%88%907000%E7%B1%B3%E7%BA%A7%E6%B5%B7%E8%AF%95",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "weibo:上海网约车司机生存现状",
+      "type": "weibo",
+      "title": "上海网约车司机生存现状",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%94%9F%E5%AD%98%E7%8E%B0%E7%8A%B6",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "weibo:上海打车4.76公里61.95元",
+      "type": "weibo",
+      "title": "上海打车4.76公里61.95元",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A64.76%E5%85%AC%E9%87%8C61.95%E5%85%83",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "weibo:女童误饮液体身亡父亲承认过错",
+      "type": "weibo",
+      "title": "女童误饮液体身亡父亲承认过错",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E7%AB%A5%E8%AF%AF%E9%A5%AE%E6%B6%B2%E4%BD%93%E8%BA%AB%E4%BA%A1%E7%88%B6%E4%BA%B2%E6%89%BF%E8%AE%A4%E8%BF%87%E9%94%99",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "weibo:东京楼市崩了",
+      "type": "weibo",
+      "title": "东京楼市崩了",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%9C%E4%BA%AC%E6%A5%BC%E5%B8%82%E5%B4%A9%E4%BA%86",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "weibo:东京二手房降价创纪录",
+      "type": "weibo",
+      "title": "东京二手房降价创纪录",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%9C%E4%BA%AC%E4%BA%8C%E6%89%8B%E6%88%BF%E9%99%8D%E4%BB%B7%E5%88%9B%E7%BA%AA%E5%BD%95",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "weibo:易炼红家风不正",
+      "type": "weibo",
+      "title": "易炼红家风不正",
+      "url": "https://s.weibo.com/weibo?q=%E6%98%93%E7%82%BC%E7%BA%A2%E5%AE%B6%E9%A3%8E%E4%B8%8D%E6%AD%A3",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "weibo:Anthropic营收份额近46%",
+      "type": "weibo",
+      "title": "Anthropic营收份额近46%",
+      "url": "https://s.weibo.com/weibo?q=Anthropic%E8%90%A5%E6%94%B6%E4%BB%BD%E9%A2%9D%E8%BF%9146%25",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "yt:Jb9useQG_TE",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "channel": "Latent Space",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
+    },
+    {
+      "id": "yt:8KrSnQMZtqY",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=8KrSnQMZtqY",
+      "title": "Former Roblox CPO and YouTube VP on the Future of Consumer AI",
+      "channel": "a16z",
+      "status": "covered",
+      "first_brief": "2026-12-22",
+      "last_brief": "2026-12-22"
     }
   ]
 }
