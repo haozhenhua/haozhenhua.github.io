@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-23",
-  "source_brief": "2026-12-23",
+  "updated": "2026-12-24",
+  "source_brief": "2026-12-24",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -10339,8 +10339,12 @@
       "title": "Sheikh Hasina plans to return to Bangladesh on 16 December",
       "url": "https://www.bbc.co.uk/news/articles/cx30g71rev23o",
       "first_brief": "2026-11-28",
-      "last_brief": "2026-11-28",
-      "status": "covered"
+      "last_brief": "2026-12-24",
+      "status": "update",
+      "note": "2026-12-24 续报：哈西娜宣布计划在 12 月 25 日至 27 日之间回国；此前 11 月报道的计划回国日期为 12 月 16 日。",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo"
+      ]
     },
     {
       "id": "news:https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
@@ -26171,11 +26175,13 @@
       "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
       "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
       "status": "update",
-      "note": "2026-12-19：12 月初写过贝鲁特抗议，本条为夜间冲突后续。 2026-12-21 续报：真主党支持者在贝鲁特大规模抗议，至少一人死亡。",
+      "note": "2026-12-19：12 月初写过贝鲁特抗议，本条为夜间冲突后续。 2026-12-21 续报：真主党支持者在贝鲁特大规模抗议，至少一人死亡。 2026-12-24 续报：真主党支持者封锁贝鲁特道路，机场通道受阻，总理萨拉姆下令采取更强硬措施。",
       "first_brief": "2026-12-19",
-      "last_brief": "2026-12-21",
+      "last_brief": "2026-12-24",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+        "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+        "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+        "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
       ]
     },
     {
@@ -27059,9 +27065,13 @@
       "type": "news",
       "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
       "title": "US says thousands of Somali refugees could be deported",
-      "status": "covered",
+      "status": "update",
       "first_brief": "2026-12-20",
-      "last_brief": "2026-12-20"
+      "last_brief": "2026-12-24",
+      "note": "2026-12-24 续报：波士顿联邦法官暂时阻止遣返 4,400 多名索马里难民，禁令持续到 1 月 8 日。",
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
@@ -28528,11 +28538,12 @@
       "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
       "status": "update",
       "first_brief": "2026-12-22",
-      "last_brief": "2026-12-23",
-      "note": "2026-12-23 续报：俄乌在圣诞停火前加强对桥梁的攻击，扎波罗热周二遭袭 6 人死亡；乌克兰称用国产弹道导弹 FP-7 打击俄军基地。",
+      "last_brief": "2026-12-24",
+      "note": "2026-12-23 续报：俄乌在圣诞停火前加强对桥梁的攻击，扎波罗热周二遭袭 6 人死亡；乌克兰称用国产弹道导弹 FP-7 打击俄军基地。 2026-12-24 续报：圣诞停火开始前俄军空袭基辅、扎波罗热和尼普罗，BBC 称至少 14 人死亡，《卫报》称至少 19 人死亡；基辅 36 万户断电，红十字国际委员会代表团办公室遇袭。",
       "urls": [
         "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-        "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+        "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
       ]
     },
     {
@@ -29124,12 +29135,15 @@
       "type": "news",
       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
       "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "status": "covered",
+      "status": "update",
       "first_brief": "2026-12-23",
-      "last_brief": "2026-12-23",
+      "last_brief": "2026-12-24",
       "urls": [
-        "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
-      ]
+        "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+        "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+        "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+      ],
+      "note": "2026-12-24 续报：特朗普在与艾森科特会谈后表示没有对伊朗采取进一步军事行动的即时计划；《卫报》称布伦特原油下跌约 3% 至每桶 91.01 美元。"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
@@ -29741,6 +29755,677 @@
       "status": "covered",
       "first_brief": "2026-12-23",
       "last_brief": "2026-12-23"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hyxx/202612/t20261223_4841350.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hyxx/202612/t20261223_4841350.shtml",
+      "title": "区委常委会召开扩大会议 传达学习贯彻市委十三届十次全会精神 区委书记王少峰主持会议",
+      "district": "haidian",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hyxx/202612/t20261223_4841349.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hyxx/202612/t20261223_4841349.shtml",
+      "title": "海淀区工商业联合会（商会）第十二次代表大会召开",
+      "district": "haidian",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122216592611588/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122216592611588/index.html",
+      "title": "昌平明年将推进一批乡村振兴项目，鼓励农房自主更新",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122216592093936/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122216592093936/index.html",
+      "title": "以AI为笔续写千年文脉，首届锦衣黑客松大赛在昌平圆满收官",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122208374688466/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122208374688466/index.html",
+      "title": "加快建设“轨道上的昌平”，11个轨道微中心正在推进",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122208373551380/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122208373551380/index.html",
+      "title": "昌平区首家紧密型城市医疗集团启动",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122216590749830/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122216590749830/index.html",
+      "title": "区应急管理局推出安全生产“服务管家”制度 柔性监管靠前服务护航企业发展",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24",
+      "urls": [
+        "https://yle.fi/a/74-20263893"
+      ]
+    },
+    {
+      "id": "news:https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+      "type": "news",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+      "title": "US and China agree to extend trade truce for another six months",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "news:https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "type": "news",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c8755641ylxeo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24",
+      "urls": [
+        "https://www.bbc.com/zhongwen/articles/cmwyyelg0rgzo/trad"
+      ]
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+      "type": "news",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+      "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51025885",
+      "type": "hn",
+      "url": "https://eieio.games/shellvetica/",
+      "title": "Shellvetica",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51022690",
+      "type": "hn",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "title": "Undocumented Hacker News Features",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51019176",
+      "type": "hn",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51019482",
+      "type": "hn",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "title": "Baldur's Gate II",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51027707",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51026332",
+      "type": "hn",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51022963",
+      "type": "hn",
+      "url": "https://github.com/erfanzar/inferrex",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51023153",
+      "type": "hn",
+      "url": "https://yle.fi/a/74-20263893",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51025260",
+      "type": "hn",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:50999769",
+      "type": "hn",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "title": "We are entering the software singularity",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51001215",
+      "type": "hn",
+      "url": "https://aartaka.me/curl.html",
+      "title": "C Appreciation: Curl",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51028704",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51028704",
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51022194",
+      "type": "hn",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51022222",
+      "type": "hn",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51026488",
+      "type": "hn",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "title": "What happened to SkyMall's IP addresses?",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51028154",
+      "type": "hn",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51006769",
+      "type": "hn",
+      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51028780",
+      "type": "hn",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "title": "Paged Out Issue #10 [pdf]",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51025904",
+      "type": "hn",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "title": "Inference engineering for decision models",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51028083",
+      "type": "hn",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51023871",
+      "type": "hn",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "title": "Is technological stagnation behind construction's poor productivity?",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51011192",
+      "type": "hn",
+      "url": "https://github.com/manurueda/dardo",
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51027650",
+      "type": "hn",
+      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+      "title": "The Technobenedictine Way",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51028661",
+      "type": "hn",
+      "url": "https://hexagonmath.org/2612.06298v1",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51028871",
+      "type": "hn",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51029028",
+      "type": "hn",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51028620",
+      "type": "hn",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "title": "Perplexity for Engineering",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51029408",
+      "type": "hn",
+      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+      "title": "Ironies of Automation [pdf]",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51029680",
+      "type": "hn",
+      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "title": "The Tragedy of WebRTC",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "hn:51030392",
+      "type": "hn",
+      "url": "https://runbeyondreality.com/",
+      "title": "Ono-Sendai Model 7",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135788438230364335",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135788438230364335",
+      "title": "X news summary: Oracle Weighs Cutting Over 41,000 Jobs to Fund AI Data Centers",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135849929478160664",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135849929478160664",
+      "title": "X news summary: Sam Altman Calls for Federal Agency to Regulate Advanced AI",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135868744442531885",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135868744442531885",
+      "title": "X news summary: OpenAI Launches Three Prebuilt Agents for CI, Code, and Security Reviews",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135810447706296649",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135810447706296649",
+      "title": "X news summary: Anthropic Stock Surges 10% Back Above $150, Hits $2 Trillion Valuation",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135688057294561332",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135688057294561332",
+      "title": "X news summary: SpaceX Set to Buy $250 Billion in Nvidia Chips for 2027",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135804931458138463",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135804931458138463",
+      "title": "X news summary: Nvidia Shares Climb Near $139 Despite Recent Credit Downgrade",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135494944588804100",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135494944588804100",
+      "title": "X news summary: Nvidia Chips Found in Iranian Drones Attacking U.S. Forces",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135020140333056274",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135020140333056274",
+      "title": "X news summary: Top Democrats Urge Scrutiny of NVIDIA's $13 Billion Hugging Face Acquisition",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135849931155894722",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135849931155894722",
+      "title": "X news summary: Google AI Cracks Molecular Structures from NMR Spectra with 95% Accuracy",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135116007261827458",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135116007261827458",
+      "title": "X news summary: Meta Launches Muse Network for AI Agents to Team Up",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135318270601282017",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135318270601282017",
+      "title": "X news summary: Israel Signs $780 Million AI Compute Deal with Nebius",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135713470465167745",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135713470465167745",
+      "title": "X news summary: Anthropic Doubles Claude Usage Limits Through Early January",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135417053683282241",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135417053683282241",
+      "title": "X news summary: AI Exposes Programmers Most to Task Automation in Shifting Job Market",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "x:trending:2135835563639120035",
+      "type": "x",
+      "url": "https://x.com/i/trending/2135835563639120035",
+      "title": "X news summary: Meta's Muse AI Agents Now Talk to Each Other for Shared Tasks",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:山西运城一厂区爆炸",
+      "type": "weibo",
+      "title": "山西运城一厂区爆炸",
+      "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E7%88%86%E7%82%B8",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:新绛化工厂爆炸现场航拍画面",
+      "type": "weibo",
+      "title": "新绛化工厂爆炸现场航拍画面",
+      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E7%BB%9B%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E7%8E%B0%E5%9C%BA%E8%88%AA%E6%8B%8D%E7%94%BB%E9%9D%A2",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:新绛爆炸至少造成2人死亡",
+      "type": "weibo",
+      "title": "新绛爆炸至少造成2人死亡",
+      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E7%BB%9B%E7%88%86%E7%82%B8%E8%87%B3%E5%B0%91%E9%80%A0%E6%88%902%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:山西新绛化工厂爆炸村民发声",
+      "type": "weibo",
+      "title": "山西新绛化工厂爆炸村民发声",
+      "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E8%A5%BF%E6%96%B0%E7%BB%9B%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E6%9D%91%E6%B0%91%E5%8F%91%E5%A3%B0",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:山西新绛化工厂爆炸5人失联",
+      "type": "weibo",
+      "title": "山西新绛化工厂爆炸5人失联",
+      "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E8%A5%BF%E6%96%B0%E7%BB%9B%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B85%E4%BA%BA%E5%A4%B1%E8%81%94",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:程序员被AI烤到0.74",
+      "type": "weibo",
+      "title": "程序员被AI烤到0.74",
+      "url": "https://s.weibo.com/weibo?q=%E7%A8%8B%E5%BA%8F%E5%91%98%E8%A2%ABAI%E7%83%A4%E5%88%B00.74",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:以制度确定性提振民企信心",
+      "type": "weibo",
+      "title": "以制度确定性提振民企信心",
+      "url": "https://s.weibo.com/weibo?q=%E4%BB%A5%E5%88%B6%E5%BA%A6%E7%A1%AE%E5%AE%9A%E6%80%A7%E6%8F%90%E6%8C%AF%E6%B0%91%E4%BC%81%E4%BF%A1%E5%BF%83",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:DeepSeek开到1000万招人",
+      "type": "weibo",
+      "title": "DeepSeek开到1000万招人",
+      "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%BC%80%E5%88%B01000%E4%B8%87%E6%8B%9B%E4%BA%BA",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:丰田全固态电池进入生产线准备阶段",
+      "type": "weibo",
+      "title": "丰田全固态电池进入生产线准备阶段",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%B0%E7%94%B0%E5%85%A8%E5%9B%BA%E6%80%81%E7%94%B5%E6%B1%A0%E8%BF%9B%E5%85%A5%E7%94%9F%E4%BA%A7%E7%BA%BF%E5%87%86%E5%A4%87%E9%98%B6%E6%AE%B5",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:A股 芯片",
+      "type": "weibo",
+      "title": "A股 芯片",
+      "url": "https://s.weibo.com/weibo?q=A%E8%82%A1%20%E8%8A%AF%E7%89%87",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:英伟达 标普",
+      "type": "weibo",
+      "title": "英伟达 标普",
+      "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%20%E6%A0%87%E6%99%AE",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:红果短剧严管AI短剧",
+      "type": "weibo",
+      "title": "红果短剧严管AI短剧",
+      "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E4%B8%A5%E7%AE%A1AI%E7%9F%AD%E5%89%A7",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
+    },
+    {
+      "id": "weibo:Anthropic宣布将对人类实施知识禁运",
+      "type": "weibo",
+      "title": "Anthropic宣布将对人类实施知识禁运",
+      "url": "https://s.weibo.com/weibo?q=Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90",
+      "note": "与 2026-12-20 已写的 Anthropic 限制预训练研究为同一事件，本期只记话题再次上榜。",
+      "status": "covered",
+      "first_brief": "2026-12-24",
+      "last_brief": "2026-12-24"
     }
   ]
 }
