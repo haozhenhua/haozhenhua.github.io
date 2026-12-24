@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
-  "source_brief": "2026-12-24",
+  "updated": "2026-12-25",
+  "source_brief": "2026-12-25",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -7611,10 +7611,11 @@
       "title": "US Commerce Department intends to add Megaspeed Ltd and Speedmatrix to entity list",
       "url": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo",
       "first_brief": "2026-11-24",
-      "last_brief": "2026-11-25",
+      "last_brief": "2026-12-25",
       "status": "update",
       "urls": [
-        "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo"
+        "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo",
+        "https://x.com/i/trending/2135993913257189485"
       ],
       "note": "2026-11-25 在司法部长答问中再次被提及，无新的清单决定。"
     },
@@ -20235,11 +20236,14 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
       "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
       "first_brief": "2026-12-12",
-      "last_brief": "2026-12-15",
+      "last_brief": "2026-12-25",
       "status": "update",
       "urls": [
         "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-        "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+        "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
+        "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+        "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+        "https://www.bbc.co.uk/news/articles/cmd77n2q87qno"
       ],
       "note": "2026-12-15 续报：BBC 称俄方确认圣诞和新年停火。"
     },
@@ -28481,11 +28485,12 @@
       "type": "news",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "status": "covered",
+      "status": "update",
       "first_brief": "2026-12-22",
-      "last_brief": "2026-12-22",
+      "last_brief": "2026-12-25",
       "urls": [
-        "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+        "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+        "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
       ]
     },
     {
@@ -28563,9 +28568,12 @@
       "type": "news",
       "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
       "title": "Why Canada is asking citizens to keep cash on hand",
-      "status": "covered",
+      "status": "update",
       "first_brief": "2026-12-22",
-      "last_brief": "2026-12-22"
+      "last_brief": "2026-12-25",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
+      ]
     },
     {
       "id": "news:https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
@@ -29879,9 +29887,12 @@
       "type": "news",
       "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
       "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "status": "covered",
+      "status": "update",
       "first_brief": "2026-12-24",
-      "last_brief": "2026-12-24"
+      "last_brief": "2026-12-25",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
@@ -30426,6 +30437,660 @@
       "status": "covered",
       "first_brief": "2026-12-24",
       "last_brief": "2026-12-24"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/mtbd/202612/t20261218_4840974.shtml",
+      "type": "news",
+      "title": "北京日报：中关村综保区产业空间二期预计明年投用",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/mtbd/202612/t20261218_4840974.shtml",
+      "district": "haidian",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122314453399093/index.html",
+      "type": "news",
+      "title": "2027年回天地区再安排96项重点项目，计划投资69亿元",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122314453399093/index.html",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/1022455/2026122408502124037/index.html",
+      "type": "news",
+      "title": "区委常委会召开议军会，传达学习习近平总书记近期重要讲话精神，研究昌平区创建新一届全国双拥模范城实施方案等事项",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/1022455/2026122408502124037/index.html",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026122414360646815/index.html",
+      "type": "news",
+      "title": "昌平区首个鲜食玉米类全国特质农品“京小糯玉米” 登录成功",
+      "url": "https://www.bjchp.gov.cn/cpqzf/315734/bmdt/2026122414360646815/index.html",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026122417110246877/index.html",
+      "type": "news",
+      "title": "流村镇举办乡村文旅冬季运营沙龙，共话文旅农商体融合发展新路径",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026122417110246877/index.html",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026122315032033465/index.html",
+      "type": "news",
+      "title": "霍家营社区补装67个摄像头 升级安防监控",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026122315032033465/index.html",
+      "district": "changping",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+      "type": "news",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+      "type": "news",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+      "type": "news",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+      "type": "news",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "news:https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "type": "news",
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
+      "type": "news",
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cw0779pndgngo",
+      "type": "news",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad",
+      "type": "news",
+      "title": "中國「想你」路牌遭官媒批評 網紅打卡能否真正帶動旅遊？",
+      "url": "https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cm2ll9ew20eqo/trad",
+      "type": "news",
+      "title": "伊朗威脅列BBC為「軍事目標」 管理層向聯合國請願",
+      "url": "https://www.bbc.com/zhongwen/articles/cm2ll9ew20eqo/trad",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad",
+      "type": "news",
+      "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
+      "url": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "type": "news",
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51036170",
+      "type": "hn",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51027595",
+      "type": "hn",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51039205",
+      "type": "hn",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51036098",
+      "type": "hn",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:50991550",
+      "type": "hn",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51042083",
+      "type": "hn",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51039008",
+      "type": "hn",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51035653",
+      "type": "hn",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51035998",
+      "type": "hn",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51041924",
+      "type": "hn",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51040075",
+      "type": "hn",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51028540",
+      "type": "hn",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "url": "https://adam.am/saysans/",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51030842",
+      "type": "hn",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51028723",
+      "type": "hn",
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51032936",
+      "type": "hn",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51041097",
+      "type": "hn",
+      "title": "An Ode to Header Files",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51035762",
+      "type": "hn",
+      "title": "I built a live commentator for my kids' table hockey game",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51042528",
+      "type": "hn",
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51040683",
+      "type": "hn",
+      "title": "The App Store and the end of software scarcity",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51043148",
+      "type": "hn",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51043296",
+      "type": "hn",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51019439",
+      "type": "hn",
+      "title": "How Paul Dirac Discovered His Famous Equation",
+      "url": "https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51023662",
+      "type": "hn",
+      "title": "I spent three months investigating Pangram's false positives",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51041036",
+      "type": "hn",
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51031019",
+      "type": "hn",
+      "title": "A surgery could help prosthetics feel like a natural extension of the body",
+      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51021064",
+      "type": "hn",
+      "title": "Cutting files is a broken abstraction",
+      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51018893",
+      "type": "hn",
+      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+      "url": "https://news.ycombinator.com/item?id=51018893",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51024401",
+      "type": "hn",
+      "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+      "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "hn:51043687",
+      "type": "hn",
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "url": "https://github.com/ombrine/ombrine",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "x:trending:2136108962189549785",
+      "type": "x",
+      "title": "X news summary: Micron Posts Record Earnings as AI Drives Memory Demand Surge",
+      "url": "https://x.com/i/trending/2136108962189549785",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "x:trending:2135433521585963515",
+      "type": "x",
+      "title": "X news summary: Micron Locks In Memory Chip Sales Through 2028 Amid AI Boom",
+      "url": "https://x.com/i/trending/2135433521585963515",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "x:trending:2135941488303321173",
+      "type": "x",
+      "title": "X news summary: Software Engineers Debate AI Replacing Coding Skills",
+      "url": "https://x.com/i/trending/2135941488303321173",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "x:trending:2136131653911425509",
+      "type": "x",
+      "title": "X news summary: India Pushes Cross-App Messaging Interoperability for WhatsApp and Local Platforms",
+      "url": "https://x.com/i/trending/2136131653911425509",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "x:trending:2135272181357830460",
+      "type": "x",
+      "title": "X news summary: Chinese Tech Giants Commit to 2 Million Intel AI Chips in $16-22 Billion Deal",
+      "url": "https://x.com/i/trending/2135272181357830460",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "x:trending:2136211916292829288",
+      "type": "x",
+      "title": "X news summary: Outrage Grows Over AI Replacing Suicide Hotline Humans",
+      "url": "https://x.com/i/trending/2136211916292829288",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "x:trending:2135384015264006562",
+      "type": "x",
+      "title": "X news summary: Users Mourn Retirement of Beloved AI Companions GPT-4o and 5.6 Sol",
+      "url": "https://x.com/i/trending/2135384015264006562",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "x:trending:2136145082575130751",
+      "type": "x",
+      "title": "X news summary: Loyal AI Releases Tiny 30B Model for Everyday Laptops",
+      "url": "https://x.com/i/trending/2136145082575130751",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:#总书记心系科技自立自强#",
+      "type": "weibo",
+      "title": "#总书记心系科技自立自强#",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BF%83%E7%B3%BB%E7%A7%91%E6%8A%80%E8%87%AA%E7%AB%8B%E8%87%AA%E5%BC%BA%23",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:卫健局介入15岁少年做CT摔落后身亡",
+      "type": "weibo",
+      "title": "卫健局介入15岁少年做CT摔落后身亡",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%AB%E5%81%A5%E5%B1%80%E4%BB%8B%E5%85%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:吴永辉将离开字节跳动",
+      "type": "weibo",
+      "title": "吴永辉将离开字节跳动",
+      "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E6%B0%B8%E8%BE%89%E5%B0%86%E7%A6%BB%E5%BC%80%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:芯片法案暂缓签署",
+      "type": "weibo",
+      "title": "芯片法案暂缓签署",
+      "url": "https://s.weibo.com/weibo?q=%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88%E6%9A%82%E7%BC%93%E7%AD%BE%E7%BD%B2",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:特朗普暗示否决芯片管制法案",
+      "type": "weibo",
+      "title": "特朗普暗示否决芯片管制法案",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%9A%97%E7%A4%BA%E5%90%A6%E5%86%B3%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:小鹏副董事长套现6800万",
+      "type": "weibo",
+      "title": "小鹏副董事长套现6800万",
+      "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E9%B9%8F%E5%89%AF%E8%91%A3%E4%BA%8B%E9%95%BF%E5%A5%97%E7%8E%B06800%E4%B8%87",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:长沙一立体停车场车辆坠落",
+      "type": "weibo",
+      "title": "长沙一立体停车场车辆坠落",
+      "url": "https://s.weibo.com/weibo?q=%E9%95%BF%E6%B2%99%E4%B8%80%E7%AB%8B%E4%BD%93%E5%81%9C%E8%BD%A6%E5%9C%BA%E8%BD%A6%E8%BE%86%E5%9D%A0%E8%90%BD",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:央视起底社保挂靠代缴",
+      "type": "weibo",
+      "title": "央视起底社保挂靠代缴",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E8%B5%B7%E5%BA%95%E7%A4%BE%E4%BF%9D%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:退休副总两次申请返岗被拒",
+      "type": "weibo",
+      "title": "退休副总两次申请返岗被拒",
+      "url": "https://s.weibo.com/weibo?q=%E9%80%80%E4%BC%91%E5%89%AF%E6%80%BB%E4%B8%A4%E6%AC%A1%E7%94%B3%E8%AF%B7%E8%BF%94%E5%B2%97%E8%A2%AB%E6%8B%92",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:印度 歼10CE",
+      "type": "weibo",
+      "title": "印度 歼10CE",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%20%E6%AD%BC10CE",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:中国女子印尼遭快艇螺旋桨切断身亡",
+      "type": "weibo",
+      "title": "中国女子印尼遭快艇螺旋桨切断身亡",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%AD%90%E5%8D%B0%E5%B0%BC%E9%81%AD%E5%BF%AB%E8%89%87%E8%9E%BA%E6%97%8B%E6%A1%A8%E5%88%87%E6%96%AD%E8%BA%AB%E4%BA%A1",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:AI一天 人间一年",
+      "type": "weibo",
+      "title": "AI一天 人间一年",
+      "url": "https://s.weibo.com/weibo?q=AI%E4%B8%80%E5%A4%A9%20%E4%BA%BA%E9%97%B4%E4%B8%80%E5%B9%B4",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:女员工转正怀孕个体户承担高额社保",
+      "type": "weibo",
+      "title": "女员工转正怀孕个体户承担高额社保",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%91%98%E5%B7%A5%E8%BD%AC%E6%AD%A3%E6%80%80%E5%AD%95%E4%B8%AA%E4%BD%93%E6%88%B7%E6%89%BF%E6%8B%85%E9%AB%98%E9%A2%9D%E7%A4%BE%E4%BF%9D",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:和父母同住免费的才是最贵的",
+      "type": "weibo",
+      "title": "和父母同住免费的才是最贵的",
+      "url": "https://s.weibo.com/weibo?q=%E5%92%8C%E7%88%B6%E6%AF%8D%E5%90%8C%E4%BD%8F%E5%85%8D%E8%B4%B9%E7%9A%84%E6%89%8D%E6%98%AF%E6%9C%80%E8%B4%B5%E7%9A%84",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:2026年这些纪录被刷新",
+      "type": "weibo",
+      "title": "2026年这些纪录被刷新",
+      "url": "https://s.weibo.com/weibo?q=2026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "weibo:22岁女生痛经连吃6年布洛芬肾坏了",
+      "type": "weibo",
+      "title": "22岁女生痛经连吃6年布洛芬肾坏了",
+      "url": "https://s.weibo.com/weibo?q=22%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "yt:-qR0XiuQCDo",
+      "type": "youtube",
+      "title": "Latent Space: The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
+    },
+    {
+      "id": "yt:22RCfIWi4-Y",
+      "type": "youtube",
+      "title": "All-In Podcast: Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "url": "https://www.youtube.com/watch?v=22RCfIWi4-Y",
+      "status": "covered",
+      "first_brief": "2026-12-25",
+      "last_brief": "2026-12-25"
     }
   ]
 }
