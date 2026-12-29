@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
-  "source_brief": "2026-12-29",
+  "updated": "2026-12-30",
+  "source_brief": "2026-12-30",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -29869,12 +29869,13 @@
       "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
       "status": "update",
       "first_brief": "2026-12-24",
-      "last_brief": "2026-12-27",
+      "last_brief": "2026-12-30",
       "urls": [
         "https://yle.fi/a/74-20263893",
-        "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+        "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+        "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"
       ],
-      "note": "2026-12-26 续报：芬兰总统斯图布称 12 月 23 日被击落的物体很可能是俄罗斯巡航导弹，芬兰召见俄罗斯大使。"
+      "note": "2026-12-26 续报：芬兰总统斯图布称 12 月 23 日被击落的物体很可能是俄罗斯巡航导弹，芬兰召见俄罗斯大使。 2026-12-30 续报：芬兰总统称普京就俄罗斯巡航导弹进入芬兰领空道歉。"
     },
     {
       "id": "news:https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
@@ -32262,12 +32263,17 @@
         "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
         "https://www.nytimes.com/2026/12/28/world/americas/satellite-imagery-shows-at-least-eight-buildings-in-naval-facility-were-damaged-or-destroyed.html",
         "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html",
-        "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says"
+        "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+        "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+        "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+        "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+        "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+        "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
       ],
       "status": "update",
       "first_brief": "2026-12-27",
-      "last_brief": "2026-12-29",
-      "note": "2026-12-28 续报：《卫报》援引报道称，特朗普周日说「我们有机会解放古巴」，并称古巴正在建造更多无人机和导弹；加勒比共同体提出斡旋。是否采取军事行动仍是猜测。 2026-12-29 续报：特朗普 12 月 28 日（星期一）宣布，美军对古巴首都哈瓦那实施「精确打击」，摧毁一处军事设施和海军造船厂。"
+      "last_brief": "2026-12-30",
+      "note": "2026-12-28 续报：《卫报》援引报道称，特朗普周日说「我们有机会解放古巴」，并称古巴正在建造更多无人机和导弹；加勒比共同体提出斡旋。是否采取军事行动仍是猜测。 2026-12-29 续报：特朗普 12 月 28 日（星期一）宣布，美军对古巴首都哈瓦那实施「精确打击」，摧毁一处军事设施和海军造船厂。 2026-12-30 续报：联合国安理会紧急会议上，中国和俄罗斯批评美国打击古巴，美方为袭击辩护；民主党人准备提出终止军事行动的决议。"
     },
     {
       "id": "hn:51061881",
@@ -33160,9 +33166,13 @@
       "type": "news",
       "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
       "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
-      "status": "covered",
+      "status": "update",
       "first_brief": "2026-12-28",
-      "last_brief": "2026-12-28"
+      "last_brief": "2026-12-30",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cqkggny12j9ro"
+      ],
+      "note": "2026-12-30 续报：联合国对苏丹东部加达里夫州平民伤亡和民众逃离表示担忧。"
     },
     {
       "id": "news:https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
@@ -34412,6 +34422,779 @@
       "url": "https://www.youtube.com/watch?v=2hVMu9GBxDA",
       "first_brief": "2026-12-29",
       "last_brief": "2026-12-29",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://news.qq.com/rain/a/20261229A0CNDM00",
+      "type": "news",
+      "title": "2026年度北京海淀区网络传播发展大会举办",
+      "url": "https://news.qq.com/rain/a/20261229A0CNDM00",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered",
+      "district": "haidian"
+    },
+    {
+      "id": "local:haidian:https://www.163.com/dy/article/LFBOSU9305340G59.html",
+      "type": "news",
+      "title": "海淀·上新｜书法+美术+摄影+篆刻！这场艺术展免费开放至——",
+      "url": "https://www.163.com/dy/article/LFBOSU9305340G59.html",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered",
+      "district": "haidian"
+    },
+    {
+      "id": "local:haidian:https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuvve9835448.shtml",
+      "type": "news",
+      "title": "北京海淀：免费冰雪体验券“上新”！第二批拟于1月1日发放",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuvve9835448.shtml",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered",
+      "district": "haidian"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122817095188989/index.html",
+      "type": "news",
+      "title": "场景牵线、供需聚力，“向新而行”AI+机器人场景推介及供需对接会成功举办",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122817095188989/index.html",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122817062790371/index.html",
+      "type": "news",
+      "title": "把工作站建到产业一线 让企业来“出题”",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122817062790371/index.html",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122817071211696/index.html",
+      "type": "news",
+      "title": "科技赋能草莓绿色健康生产 我区探索功能性草莓栽培新技术",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122817071211696/index.html",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122810590660911/index.html",
+      "type": "news",
+      "title": "中关村（昌平）智能眼科医工产业园成果汇报暨中国眼健康产业园联盟会议举办",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122810590660911/index.html",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026122914540449823/index.html",
+      "type": "news",
+      "title": "党建引领聚邻里 楼顶花园嘉年华举办",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026122914540449823/index.html",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+      "type": "news",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+      "type": "news",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+      "type": "news",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/videos/cjy55nglq72vo",
+      "type": "news",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+      "type": "news",
+      "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+      "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/trad",
+      "type": "news",
+      "title": "音樂劇《漢密爾頓》中國巡演未獲批，談推翻專制成禁忌？",
+      "url": "https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/trad",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "type": "news",
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "type": "news",
+      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "type": "news",
+      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "type": "news",
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51104011",
+      "type": "hn",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51106419",
+      "type": "hn",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51109070",
+      "type": "hn",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51105330",
+      "type": "hn",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51102377",
+      "type": "hn",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51106023",
+      "type": "hn",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51109767",
+      "type": "hn",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51107070",
+      "type": "hn",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51108394",
+      "type": "hn",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51109304",
+      "type": "hn",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51106581",
+      "type": "hn",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51110905",
+      "type": "hn",
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51104263",
+      "type": "hn",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51099258",
+      "type": "hn",
+      "title": "EWM – Emacs Wayland Manager",
+      "url": "https://codeberg.org/ezemtsov/ewm",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51109261",
+      "type": "hn",
+      "title": "5.4M Solar Panels",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51108351",
+      "type": "hn",
+      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51099219",
+      "type": "hn",
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51105149",
+      "type": "hn",
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51098273",
+      "type": "hn",
+      "title": "Using Merkle trees as a final line of defense and a challenge",
+      "url": "https://blog.magnolia-ca.eu/signer/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51110347",
+      "type": "hn",
+      "title": "String operations are evil, pick a better data structure instead",
+      "url": "https://boppreh.com/strings",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51098506",
+      "type": "hn",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51094921",
+      "type": "hn",
+      "title": "NTP Pool: Overserved and underserved countries",
+      "url": "https://news.ntppool.org/2026/12/country-capacity/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51106701",
+      "type": "hn",
+      "title": "TexFont: A font that typesets LaTeX",
+      "url": "https://theblazehen.github.io/texfont/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51104864",
+      "type": "hn",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51102137",
+      "type": "hn",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51109285",
+      "type": "hn",
+      "title": "How Postgres Gets Developed",
+      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51103200",
+      "type": "hn",
+      "title": "Building a Statically Typed Shell",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51095675",
+      "type": "hn",
+      "title": "REMspace founder Michael Raduga's experiments with lucid dreaming",
+      "url": "https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51109911",
+      "type": "hn",
+      "title": "Simulation of Gravitation",
+      "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51098743",
+      "type": "hn",
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2137940970591412468",
+      "type": "x",
+      "title": "X news summary: Top AI Leaders to Testify on Safety Before Congress",
+      "url": "https://x.com/i/trending/2137940970591412468",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2137909240828239923",
+      "type": "x",
+      "title": "X news summary: Google Search Console Adds AI Traffic Tracking for Site Owners",
+      "url": "https://x.com/i/trending/2137909240828239923",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2137821633297744340",
+      "type": "x",
+      "title": "X news summary: Citrix Confirms Attacker Breached Endpoint Management Cloud Service",
+      "url": "https://x.com/i/trending/2137821633297744340",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2138020107024785492",
+      "type": "x",
+      "title": "X news summary: ASUS Urges Owners of 239 Older Laptops to Stop Using Them Over Touchpad Flaw",
+      "url": "https://x.com/i/trending/2138020107024785492",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2137932092595925380",
+      "type": "x",
+      "title": "X news summary: Ohio State Pushes AI into Every Undergraduate Class",
+      "url": "https://x.com/i/trending/2137932092595925380",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2138020105888129488",
+      "type": "x",
+      "title": "X news summary: Meta AI Chief's Leaked Audio Calls Humans 'Retards' AI Will Replace",
+      "url": "https://x.com/i/trending/2138020105888129488",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#总书记强调防止新官不理旧账#",
+      "type": "weibo",
+      "title": "#总书记强调防止新官不理旧账#",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BC%BA%E8%B0%83%E9%98%B2%E6%AD%A2%E6%96%B0%E5%AE%98%E4%B8%8D%E7%90%86%E6%97%A7%E8%B4%A6%23",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:谭秦东去世妻子发讣告",
+      "type": "weibo",
+      "title": "谭秦东去世妻子发讣告",
+      "url": "https://s.weibo.com/weibo?q=%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8E%BB%E4%B8%96%E5%A6%BB%E5%AD%90%E5%8F%91%E8%AE%A3%E5%91%8A",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:谭秦东曾说当年是被校友举报",
+      "type": "weibo",
+      "title": "谭秦东曾说当年是被校友举报",
+      "url": "https://s.weibo.com/weibo?q=%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%9B%BE%E8%AF%B4%E5%BD%93%E5%B9%B4%E6%98%AF%E8%A2%AB%E6%A0%A1%E5%8F%8B%E4%B8%BE%E6%8A%A5",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:网友疯狂转账致敬谭秦东医生",
+      "type": "weibo",
+      "title": "网友疯狂转账致敬谭秦东医生",
+      "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E5%8F%8B%E7%96%AF%E7%8B%82%E8%BD%AC%E8%B4%A6%E8%87%B4%E6%95%AC%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:2027燃油车退出国补",
+      "type": "weibo",
+      "title": "2027燃油车退出国补",
+      "url": "https://s.weibo.com/weibo?q=2027%E7%87%83%E6%B2%B9%E8%BD%A6%E9%80%80%E5%87%BA%E5%9B%BD%E8%A1%A5",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:国补",
+      "type": "weibo",
+      "title": "国补",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%A1%A5",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:2027年手机国补正式退出",
+      "type": "weibo",
+      "title": "2027年手机国补正式退出",
+      "url": "https://s.weibo.com/weibo?q=2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:优化消费品以旧换新实施方式",
+      "type": "weibo",
+      "title": "优化消费品以旧换新实施方式",
+      "url": "https://s.weibo.com/weibo?q=%E4%BC%98%E5%8C%96%E6%B6%88%E8%B4%B9%E5%93%81%E4%BB%A5%E6%97%A7%E6%8D%A2%E6%96%B0%E5%AE%9E%E6%96%BD%E6%96%B9%E5%BC%8F",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:央企增持股票稳市",
+      "type": "weibo",
+      "title": "央企增持股票稳市",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%AE%E4%BC%81%E5%A2%9E%E6%8C%81%E8%82%A1%E7%A5%A8%E7%A8%B3%E5%B8%82",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:被举报吃空饷教师旷工58天",
+      "type": "weibo",
+      "title": "被举报吃空饷教师旷工58天",
+      "url": "https://s.weibo.com/weibo?q=%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%90%83%E7%A9%BA%E9%A5%B7%E6%95%99%E5%B8%88%E6%97%B7%E5%B7%A558%E5%A4%A9",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:一组数据感知中国经济发展活力",
+      "type": "weibo",
+      "title": "一组数据感知中国经济发展活力",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:古巴问题或成中俄美关系新变量",
+      "type": "weibo",
+      "title": "古巴问题或成中俄美关系新变量",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%A4%E5%B7%B4%E9%97%AE%E9%A2%98%E6%88%96%E6%88%90%E4%B8%AD%E4%BF%84%E7%BE%8E%E5%85%B3%E7%B3%BB%E6%96%B0%E5%8F%98%E9%87%8F",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:鲁比奥因古巴军事行动被传唤",
+      "type": "weibo",
+      "title": "鲁比奥因古巴军事行动被传唤",
+      "url": "https://s.weibo.com/weibo?q=%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9B%A0%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E8%A2%AB%E4%BC%A0%E5%94%A4",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:浓眉勇士",
+      "type": "weibo",
+      "title": "浓眉勇士",
+      "url": "https://s.weibo.com/weibo?q=%E6%B5%93%E7%9C%89%E5%8B%87%E5%A3%AB",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:内娱拍不出的上位感AI短剧给了",
+      "type": "weibo",
+      "title": "内娱拍不出的上位感AI短剧给了",
+      "url": "https://s.weibo.com/weibo?q=%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:王天辰郭晓婷吻戏激烈",
+      "type": "weibo",
+      "title": "王天辰郭晓婷吻戏激烈",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%A4%A9%E8%BE%B0%E9%83%AD%E6%99%93%E5%A9%B7%E5%90%BB%E6%88%8F%E6%BF%80%E7%83%88",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:周杰伦单曲摇滚圣徒上线",
+      "type": "weibo",
+      "title": "周杰伦单曲摇滚圣徒上线",
+      "url": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%9D%B0%E4%BC%A6%E5%8D%95%E6%9B%B2%E6%91%87%E6%BB%9A%E5%9C%A3%E5%BE%92%E4%B8%8A%E7%BA%BF",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:金晨路人缘",
+      "type": "weibo",
+      "title": "金晨路人缘",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E8%B7%AF%E4%BA%BA%E7%BC%98",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:演员袁某某被判赔补拍损失2489万",
+      "type": "weibo",
+      "title": "演员袁某某被判赔补拍损失2489万",
+      "url": "https://s.weibo.com/weibo?q=%E6%BC%94%E5%91%98%E8%A2%81%E6%9F%90%E6%9F%90%E8%A2%AB%E5%88%A4%E8%B5%94%E8%A1%A5%E6%8B%8D%E6%8D%9F%E5%A4%B12489%E4%B8%87",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:肖战直播狂飙东北话",
+      "type": "weibo",
+      "title": "肖战直播狂飙东北话",
+      "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E7%9B%B4%E6%92%AD%E7%8B%82%E9%A3%99%E4%B8%9C%E5%8C%97%E8%AF%9D",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:喜羊羊为何没成春晚吉祥物",
+      "type": "weibo",
+      "title": "喜羊羊为何没成春晚吉祥物",
+      "url": "https://s.weibo.com/weibo?q=%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%BA%E4%BD%95%E6%B2%A1%E6%88%90%E6%98%A5%E6%99%9A%E5%90%89%E7%A5%A5%E7%89%A9",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:周深四个月把橘猫养成橘猪",
+      "type": "weibo",
+      "title": "周深四个月把橘猫养成橘猪",
+      "url": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%B7%B1%E5%9B%9B%E4%B8%AA%E6%9C%88%E6%8A%8A%E6%A9%98%E7%8C%AB%E5%85%BB%E6%88%90%E6%A9%98%E7%8C%AA",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:长白头发可能是身体在保护你",
+      "type": "weibo",
+      "title": "长白头发可能是身体在保护你",
+      "url": "https://s.weibo.com/weibo?q=%E9%95%BF%E7%99%BD%E5%A4%B4%E5%8F%91%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E4%BF%9D%E6%8A%A4%E4%BD%A0",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:AI越来越聪明我们咋越来越忙",
+      "type": "weibo",
+      "title": "AI越来越聪明我们咋越来越忙",
+      "url": "https://s.weibo.com/weibo?q=AI%E8%B6%8A%E6%9D%A5%E8%B6%8A%E8%81%AA%E6%98%8E%E6%88%91%E4%BB%AC%E5%92%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%BF%99",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "yt:Qsw8ZwEOick",
+      "type": "youtube",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "yt:I0FtrWmzwQg",
+      "type": "youtube",
+      "title": "3 Founder Journeys From Taipei To Silicon Valley",
+      "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:鸿茅药酒巅峰1年卖出1600万瓶",
+      "type": "weibo",
+      "title": "鸿茅药酒巅峰1年卖出1600万瓶",
+      "url": "https://s.weibo.com/weibo?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E5%B7%85%E5%B3%B01%E5%B9%B4%E5%8D%96%E5%87%BA1600%E4%B8%87%E7%93%B6",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:鸿茅药酒事件后谭秦东接受精神治疗",
+      "type": "weibo",
+      "title": "鸿茅药酒事件后谭秦东接受精神治疗",
+      "url": "https://s.weibo.com/weibo?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%BA%8B%E4%BB%B6%E5%90%8E%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%8E%A5%E5%8F%97%E7%B2%BE%E7%A5%9E%E6%B2%BB%E7%96%97",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:AI黑客打穿50多家银企通道",
+      "type": "weibo",
+      "title": "AI黑客打穿50多家银企通道",
+      "url": "https://s.weibo.com/weibo?q=AI%E9%BB%91%E5%AE%A2%E6%89%93%E7%A9%BF50%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E9%80%9A%E9%81%93",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:鸿茅官方店铺恢复商品链接",
+      "type": "weibo",
+      "title": "鸿茅官方店铺恢复商品链接",
+      "url": "https://s.weibo.com/weibo?q=%E9%B8%BF%E8%8C%85%E5%AE%98%E6%96%B9%E5%BA%97%E9%93%BA%E6%81%A2%E5%A4%8D%E5%95%86%E5%93%81%E9%93%BE%E6%8E%A5",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:谭秦东被羁押97天",
+      "type": "weibo",
+      "title": "谭秦东被羁押97天",
+      "url": "https://s.weibo.com/weibo?q=%E8%B0%AD%E7%A7%A6%E4%B8%9C%E8%A2%AB%E7%BE%81%E6%8A%BC97%E5%A4%A9",
+      "first_brief": "2026-12-30",
+      "last_brief": "2026-12-30",
       "status": "covered"
     }
   ]
