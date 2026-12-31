@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
-  "source_brief": "2026-12-31",
+  "updated": "2027-01-01",
+  "source_brief": "2027-01-01",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -20243,7 +20243,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
       "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
       "first_brief": "2026-12-12",
-      "last_brief": "2026-12-31",
+      "last_brief": "2027-01-01",
       "status": "update",
       "urls": [
         "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
@@ -34164,8 +34164,8 @@
       "title": "X news summary: China Submits First Comprehensive National AI Law Draft",
       "url": "https://x.com/i/trending/2137397291535499336",
       "first_brief": "2026-12-29",
-      "last_brief": "2026-12-29",
-      "status": "covered"
+      "last_brief": "2027-01-01",
+      "status": "update"
     },
     {
       "id": "x:trending:2137630295801401468",
@@ -35305,11 +35305,11 @@
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
       "type": "news",
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
       "first_brief": "2026-12-31",
-      "last_brief": "2026-12-31",
-      "status": "covered"
+      "last_brief": "2027-01-01",
+      "status": "update"
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
@@ -35831,6 +35831,582 @@
       "url": "https://www.youtube.com/watch?v=jCzAQb0EQgE",
       "first_brief": "2026-12-31",
       "last_brief": "2026-12-31",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261231_4842415.shtml",
+      "type": "news",
+      "title": "全区领导干部会议召开",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261231_4842415.shtml",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered",
+      "district": "haidian"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261231_4842413.shtml",
+      "type": "news",
+      "title": "区委常委会召开会议 传达学习贯彻习近平总书记重要讲话精神 研究《海淀区『十五五』时期民政事业发展规划》等事项",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202612/t20261231_4842413.shtml",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered",
+      "district": "haidian"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/zcwj/202612/t20261231_4842416.shtml",
+      "type": "news",
+      "title": "2026年中关村科学城人工智能企业算力补贴申报指南",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/zcwj/202612/t20261231_4842416.shtml",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered",
+      "district": "haidian"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/zcwj/202612/t20261231_4842441.shtml",
+      "type": "news",
+      "title": "2026年中关村科学城关键核心技术“揭榜挂帅”专项（第二批）申报指南",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/zcwj/202612/t20261231_4842441.shtml",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered",
+      "district": "haidian"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123023283943355/index.html",
+      "type": "news",
+      "title": "新一届区领导班子赴生命科学园三期调研",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123023283943355/index.html",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123020310382157/index.html",
+      "type": "news",
+      "title": "昌平织密元旦交通保障网 护航群众平安迎新",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123020310382157/index.html",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123020305355049/index.html",
+      "type": "news",
+      "title": "中央公益金项目为果农增产增收“打底” 昌平千亩果园改造",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123020305355049/index.html",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/315734/tzgg27/2026123109444092920/index.html",
+      "type": "news",
+      "title": "北京市昌平区交通局关于地面公交站点更名征求意见的公告",
+      "url": "https://www.bjchp.gov.cn/cpqzf/315734/tzgg27/2026123109444092920/index.html",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026123119560254374/index.html",
+      "type": "news",
+      "title": "朝阳有托、夕阳有护：回龙观街道织密“一老一小”幸福网",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/zwxmt/apptt/2026123119560254374/index.html",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+      "type": "news",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+      "type": "news",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+      "type": "news",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+      "type": "news",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+      "type": "news",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+      "type": "news",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+      "type": "news",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad",
+      "type": "news",
+      "title": "習近平新年賀詞  冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」",
+      "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
+      "type": "news",
+      "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
+      "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+      "type": "news",
+      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "type": "news",
+      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51133672",
+      "type": "hn",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51130763",
+      "type": "hn",
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51134890",
+      "type": "hn",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51138528",
+      "type": "hn",
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51136885",
+      "type": "hn",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51133483",
+      "type": "hn",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51131787",
+      "type": "hn",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51129807",
+      "type": "hn",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51138850",
+      "type": "hn",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51132881",
+      "type": "hn",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51133629",
+      "type": "hn",
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51132740",
+      "type": "hn",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51135159",
+      "type": "hn",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51103500",
+      "type": "hn",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51088569",
+      "type": "hn",
+      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51137522",
+      "type": "hn",
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51139415",
+      "type": "hn",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51139671",
+      "type": "hn",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51138194",
+      "type": "hn",
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51139409",
+      "type": "hn",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51139625",
+      "type": "hn",
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51105134",
+      "type": "hn",
+      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
+      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51139180",
+      "type": "hn",
+      "title": "Fil-C Forks",
+      "url": "https://fil-c.org/forks",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51138678",
+      "type": "hn",
+      "title": "No One Knows What's Coming",
+      "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51134572",
+      "type": "hn",
+      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "url": "https://alexalejandre.com/interviews/doug-moen/",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51099077",
+      "type": "hn",
+      "title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
+      "url": "https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51139488",
+      "type": "hn",
+      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51139410",
+      "type": "hn",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51102844",
+      "type": "hn",
+      "title": "Eliminating Dead Code: Strategies and Risks",
+      "url": "https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:2027新年贺词",
+      "type": "weibo",
+      "title": "2027新年贺词",
+      "url": "https://s.weibo.com/weibo?q=2027新年贺词",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#2027新年贺词全文#",
+      "type": "weibo",
+      "title": "#2027新年贺词全文#",
+      "url": "https://s.weibo.com/weibo?q=#2027新年贺词全文#",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:国防部回应南天门计划",
+      "type": "weibo",
+      "title": "国防部回应南天门计划",
+      "url": "https://s.weibo.com/weibo?q=国防部回应南天门计划",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:旧版iPhone零点击攻击",
+      "type": "weibo",
+      "title": "旧版iPhone零点击攻击",
+      "url": "https://s.weibo.com/weibo?q=旧版iPhone零点击攻击",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:美联储明年1月加息概率大增",
+      "type": "weibo",
+      "title": "美联储明年1月加息概率大增",
+      "url": "https://s.weibo.com/weibo?q=美联储明年1月加息概率大增",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:地平线单月28.2万颗超英伟达",
+      "type": "weibo",
+      "title": "地平线单月28.2万颗超英伟达",
+      "url": "https://s.weibo.com/weibo?q=地平线单月28.2万颗超英伟达",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:腾讯混元合作论文因数据污染撤稿",
+      "type": "weibo",
+      "title": "腾讯混元合作论文因数据污染撤稿",
+      "url": "https://s.weibo.com/weibo?q=腾讯混元合作论文因数据污染撤稿",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:跨年演唱会各卫视收视率",
+      "type": "weibo",
+      "title": "跨年演唱会各卫视收视率",
+      "url": "https://s.weibo.com/weibo?q=跨年演唱会各卫视收视率",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:斋藤飞鸟结婚",
+      "type": "weibo",
+      "title": "斋藤飞鸟结婚",
+      "url": "https://s.weibo.com/weibo?q=斋藤飞鸟结婚",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2137772752492781849",
+      "type": "x",
+      "title": "Grok 5 Enters Beta with Top Scores on Engineering Benchmarks",
+      "url": "https://x.com/i/trending/2137772752492781849",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2138692221855781032",
+      "type": "x",
+      "title": "The Economist Warns of Plausible 'AI Chernobyl' Risk",
+      "url": "https://x.com/i/trending/2138692221855781032",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2138722931819917355",
+      "type": "x",
+      "title": "Kalshi Market Prices 63% Chance of AGI Announcement by 2028",
+      "url": "https://x.com/i/trending/2138722931819917355",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2138605328673751155",
+      "type": "x",
+      "title": "Žižek Quote on AI and Human Desire Fuels Debate",
+      "url": "https://x.com/i/trending/2138605328673751155",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "yt:NljjYWP_4g0",
+      "type": "youtube",
+      "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+      "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+      "first_brief": "2027-01-01",
+      "last_brief": "2027-01-01",
       "status": "covered"
     }
   ]
