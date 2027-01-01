@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2027-01-01",
-  "source_brief": "2027-01-01",
+  "updated": "2027-01-02",
+  "source_brief": "2027-01-02",
   "rules": {
     "skip_if_seen": true,
     "material_update_as_followup": true,
@@ -35308,8 +35308,11 @@
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
       "first_brief": "2026-12-31",
-      "last_brief": "2027-01-01",
-      "status": "update"
+      "last_brief": "2027-01-02",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
@@ -35947,8 +35950,11 @@
       "title": "Trump says US working to get stranded Americans out of Cuba",
       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
       "first_brief": "2027-01-01",
-      "last_brief": "2027-01-01",
-      "status": "covered"
+      "last_brief": "2027-01-02",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c94ggked2rzjo"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
@@ -35956,8 +35962,11 @@
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
       "first_brief": "2027-01-01",
-      "last_brief": "2027-01-01",
-      "status": "covered"
+      "last_brief": "2027-01-02",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmx22q790zl6o"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
@@ -35965,8 +35974,11 @@
       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
       "first_brief": "2027-01-01",
-      "last_brief": "2027-01-01",
-      "status": "covered"
+      "last_brief": "2027-01-02",
+      "status": "update",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
+      ]
     },
     {
       "id": "news:https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
@@ -36407,6 +36419,544 @@
       "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
       "first_brief": "2027-01-01",
       "last_brief": "2027-01-01",
+      "status": "covered"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202701/t20270101_4842548.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202701/t20270101_4842548.shtml",
+      "title": "区领导检查安全生产、城市运行、市场保供及跨年活动服务保障等工作",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered",
+      "district": "haidian"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/ywdt/hdywx/202701/t20270101_4842547.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202701/t20270101_4842547.shtml",
+      "title": "开展经济工作“大盘点” 为二〇二七年发展“把脉定向” 区领导慰问综合经济部门",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered",
+      "district": "haidian"
+    },
+    {
+      "id": "local:haidian:https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261231_4842481.shtml",
+      "type": "news",
+      "url": "https://zyk.bjhd.gov.cn/zwdt/xxgk/tzgg/202612/t20261231_4842481.shtml",
+      "title": "中关村科学城管委会关于兑现《海淀区支持科技中小企业创新发展的若干措施》拟支持企业名单公示",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered",
+      "district": "haidian"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123020312361177/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123020312361177/index.html",
+      "title": "昌平区志愿服务统筹协调机制全体会议召开 推动志愿服务融入基层治理",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123020311430236/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123020311430236/index.html",
+      "title": "精准督导+全域攻坚！东小口镇持续擦亮宜居底色",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123020305761552/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026123020305761552/index.html",
+      "title": "昌平城管开展节前燃气安全执法检查",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "local:changping:https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122914535615882/index.html",
+      "type": "news",
+      "url": "https://www.bjchp.gov.cn/cpqzf/ywdt26/cpkx/2026122914535615882/index.html",
+      "title": "岗位进商圈 乐业在家门 “英才聚昌”专场招聘会走进乐多港万达广场",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered",
+      "district": "changping"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "update"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad",
+      "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad",
+      "title": "廣州法院宣告恆大地產破產",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad",
+      "type": "news",
+      "url": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad",
+      "title": "英國18歲或以下終身禁煙令元旦日實施",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+      "type": "news",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+      "title": "Truck explosion in New York City injures eight people",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "news:https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+      "type": "news",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+      "title": "Virginia governor declares state of emergency to tackle cyber threats",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "yt:yqnEXp6Zsi0",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=yqnEXp6Zsi0",
+      "title": "Creating Luck and Latent Space ft @pragmaticengineer and 2026 Greatest Hits (Year in Review)",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51146184",
+      "type": "hn",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "title": "localhost has automatic subdomains",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51148915",
+      "type": "hn",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "title": "TRELLIS.3",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51147917",
+      "type": "hn",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51146328",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51150413",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51147905",
+      "type": "hn",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "title": "The frustrations of Show HN in the AI age",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51148557",
+      "type": "hn",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51148479",
+      "type": "hn",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51146566",
+      "type": "hn",
+      "url": "https://ooopsie.dev/",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51151577",
+      "type": "hn",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51111830",
+      "type": "hn",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51152038",
+      "type": "hn",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51147014",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51149801",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "title": "Ask HN: Print magazines worth supporting?",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51151467",
+      "type": "hn",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "title": "Fil-C's Legacy Capability Models",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51092557",
+      "type": "hn",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51150548",
+      "type": "hn",
+      "url": "https://danwang.co/2026-letter/",
+      "title": "2026 Letter",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51144935",
+      "type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51144935",
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51148415",
+      "type": "hn",
+      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "title": "6K Monitors",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51153027",
+      "type": "hn",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51142435",
+      "type": "hn",
+      "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+      "title": "We got a copy of a scammer's computer drive",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51147904",
+      "type": "hn",
+      "url": "https://nihilarity.com/reconstructing-rock-time/",
+      "title": "Italian Radio 1983: A technical discussion",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51125096",
+      "type": "hn",
+      "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
+      "title": "How to squeeze a ballet into 64KiB",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51148809",
+      "type": "hn",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51152947",
+      "type": "hn",
+      "url": "https://weirdstuff.com/",
+      "title": "Weirdstuff Warehouse Reopens",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51148106",
+      "type": "hn",
+      "url": "https://playbigdill.com/",
+      "title": "Show HN: Big Dill – Pickleball in the browser",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51148101",
+      "type": "hn",
+      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+      "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51147715",
+      "type": "hn",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3856960",
+      "title": "BigTime – Characterizing Large Time Service Providers",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51148930",
+      "type": "hn",
+      "url": "https://github.com/calebj0seph/yonder",
+      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "hn:51152127",
+      "type": "hn",
+      "url": "https://www.heliosinc.ai/engineer",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:美国对伊朗发动大规模空袭",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
+      "title": "美国对伊朗发动大规模空袭",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:美军空袭伊朗前的一幕再现",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%86%9B%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%9C%97%E5%89%8D%E7%9A%84%E4%B8%80%E5%B9%95%E5%86%8D%E7%8E%B0",
+      "title": "美军空袭伊朗前的一幕再现",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:3.5亿台iPhone或面临威胁",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81",
+      "title": "3.5亿台iPhone或面临威胁",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:苹果手机尽快升级",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E5%B0%BD%E5%BF%AB%E5%8D%87%E7%BA%A7",
+      "title": "苹果手机尽快升级",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:129万抗癌针纳入医保后患者自付10万",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87",
+      "title": "129万抗癌针纳入医保后患者自付10万",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:国际油价暴涨",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E9%99%85%E6%B2%B9%E4%BB%B7%E6%9A%B4%E6%B6%A8",
+      "title": "国际油价暴涨",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "weibo:#跟着习近平总书记奔赴2027#",
+      "type": "weibo",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%9F%E7%9D%80%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A5%94%E8%B5%B42027%23",
+      "title": "#跟着习近平总书记奔赴2027#",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2138766743757820388",
+      "type": "x",
+      "url": "https://x.com/i/trending/2138766743757820388",
+      "title": "Trump Iran Strike Reports Trigger Bitcoin Plunge Below $48,000",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2138741151574438321",
+      "type": "x",
+      "url": "https://x.com/i/trending/2138741151574438321",
+      "title": "Claude Opus 5.6 Faces Backlash Over Broad Safety Refusals",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2137572536762118606",
+      "type": "x",
+      "url": "https://x.com/i/trending/2137572536762118606",
+      "title": "Anthropic Researcher Tao Lin's Jobless AI Forecast Draws Backlash",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2138736820296769641",
+      "type": "x",
+      "url": "https://x.com/i/trending/2138736820296769641",
+      "title": "Anthropic Launches Free AI Tool for Immigration Legal Aid",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2139115548671951356",
+      "type": "x",
+      "url": "https://x.com/i/trending/2139115548671951356",
+      "title": "AI Video Resurrects Suicidal Son to Apologize to Mother",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
+      "status": "covered"
+    },
+    {
+      "id": "x:trending:2138923820123627964",
+      "type": "x",
+      "url": "https://x.com/i/trending/2138923820123627964",
+      "title": "AI Job Exposure Tools Reveal Claude's Reach Across Professions",
+      "first_brief": "2027-01-02",
+      "last_brief": "2027-01-02",
       "status": "covered"
     }
   ]
